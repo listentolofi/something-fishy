@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Nov 28, 2026 20:40 UTC",
+  "updatedAt": "Nov 29, 2026 00:50 UTC",
   "items": [
+    {
+      "id": "auto-fb3337cebf-0",
+      "date": "NOV 29, 2026",
+      "region": "EUROPE",
+      "location": "SILCHESTER",
+      "subject": "HISTORY & ARCHAEOLOGY",
+      "coincidenceLevel": 84,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 65,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily NOV 29, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Verica Revision: Iron Age King Reclassified as Female",
+      "plainEnglish": "A ruler we thought was a man for 2,000 years might have actually been a woman. This changes everything we know about the person who supposedly triggered the Roman invasion of Britain.",
+      "publicRecord": "New archaeological analysis of the Iron Age ruler Verica suggests the monarch was female. Historically, Verica's exile and appeal to Rome served as the primary legal justification for Emperor Claudius's invasion of Britain in AD 43.",
+      "altHypothesis": "The sudden re-identification of a foundational monarch aligns too perfectly with current institutional funding priorities for gender-revisionist history. It raises the possibility that evidence is being reinterpreted to provide ancient precedents for modern social structures."
+    },
+    {
+      "id": "auto-11747b5ea5-1",
+      "date": "NOV 29, 2026",
+      "region": "EUROPE",
+      "location": "MANCHESTER",
+      "subject": "SPORTS",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 94,
+        "timing": 85,
+        "multiSource": 75,
+        "opacity": 88
+      },
+      "evidenceGrade": "Regulatory / Market Data",
+      "citationSource": "BBC Sport NOV 29, 2026",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+      "mediaType": "image",
+      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3612/live/98295210-eb4d-11f1-99b6-a35a62fa4264.jpg",
+      "mediaCredit": "BBC Sport",
+      "headline": "Old Trafford Fortress Crumbles: Brentford's First Win Since 1937",
+      "plainEnglish": "Manchester United is doing so poorly they are at risk of being kicked out of the top league. They just lost at home to a team that hasn't won there in nearly 90 years.",
+      "publicRecord": "Brentford secured a historic 2-0 victory at Old Trafford, marking their first win at the stadium in 89 years. The result leaves Manchester United in the relegation zone, facing their worst competitive season in modern history.",
+      "altHypothesis": "The statistical improbability of a 90-year streak ending exactly as the club's valuation hits a decade-low suggests institutional sabotage. This collapse appears engineered to facilitate a low-ball private equity buyout by clearing out expensive legacy contracts."
+    },
     {
       "id": "auto-6bb5bf442d-0",
       "date": "NOV 28, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "While the government says they just 'turned things off,' a former top tech official says it looks like a real hack. Someone is lying about how much control they actually have over our data.",
       "publicRecord": "The UK's former chief technology officer suggested that the ongoing DWP service outage is likely the result of a successful external breach. The government continues to use the term 'incident' without confirming a hack, despite services remaining offline.",
       "altHypothesis": "By refusing to use the word 'hacked,' the government avoids triggering mandatory disclosure laws that would reveal exactly how much citizen biometric data was exfiltrated during the breach."
-    },
-    {
-      "id": "auto-fada20273f-5",
-      "date": "NOV 28, 2026",
-      "region": "AMERICAS",
-      "location": "SILICON VALLEY",
-      "subject": "TECHNOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 88,
-        "multiSource": 75,
-        "opacity": 80
-      },
-      "evidenceGrade": "Regulatory / Market Data",
-      "citationSource": "BBC NOV 28, 2026",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "mediaType": "image",
-      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg",
-      "mediaCredit": "BBC",
-      "headline": "Shadow GTA: The AI-Powered IP Heist",
-      "plainEnglish": "People are using artificial intelligence and stolen files to build their own version of the world's biggest video game before it even comes out. It's a massive theft of digital property happening in plain sight.",
-      "publicRecord": "Impatient fans are utilizing leaked source code and generative AI tools to recreate assets for Grand Theft Auto 6. These 'clones' are appearing on underground forums ahead of the official PC release, bypassing traditional development cycles.",
-      "altHypothesis": "This isn't just 'impatient fans'; it's a stress test for AI-driven industrial espionage, proving that any digital product can be reverse-engineered and replicated in weeks by decentralized actors."
-    },
-    {
-      "id": "auto-f73153d927-0",
-      "date": "NOV 28, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "ISTANBUL",
-      "subject": "POLITICS",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 90,
-        "multiSource": 85,
-        "opacity": 95
-      },
-      "evidenceGrade": "Regulatory / Market Data",
-      "citationSource": "BBC NOV 28, 2026",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "mediaType": "image",
-      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
-      "mediaCredit": "BBC",
-      "headline": "Media Blackout: Systematic Dismantling of Opposition Airwaves",
-      "plainEnglish": "Imagine if the government could just walk into a TV station and break all the equipment because they didn't like the news. This is happening now, effectively silencing anyone who disagrees with the people in power.",
-      "publicRecord": "Halk TV headquarters were raided following a series of government crackdowns on independent media. The owner alleges that officials physically destroyed equipment to prevent further broadcasts.",
-      "altHypothesis": "This isn't just censorship; it's a stress test for a total information blockade ahead of upcoming policy shifts. By physically destroying hardware, they ensure the opposition cannot easily resurrect their digital presence."
     }
   ]
 }
