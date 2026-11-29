@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Nov 29, 2026 16:40 UTC",
+  "updatedAt": "Nov 29, 2026 20:43 UTC",
   "items": [
+    {
+      "id": "auto-48a7bb991c-0",
+      "date": "NOV 29, 2026",
+      "region": "EUROPE",
+      "location": "LONDON",
+      "subject": "BUSINESS & FINANCE",
+      "coincidenceLevel": 74,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 50,
+        "multiSource": 40,
+        "opacity": 88
+      },
+      "evidenceGrade": "Regulatory / Market Data",
+      "citationSource": "BBC News NOV 29, 2026",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "mediaType": "image",
+      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bf6/live/878d30a0-ea4b-11f1-b220-b9f21129b546.jpg",
+      "mediaCredit": "BBC",
+      "headline": "The Managed Liquidation of the High Street Safety Net",
+      "plainEnglish": "Regular shoppers are terrified that affordable discount stores are being shut down, leaving them with no place to buy cheap essentials. This could force everyone to buy from more expensive online retailers.",
+      "publicRecord": "Shoppers and staff have voiced significant concerns over the potential loss of Poundland locations across the UK. The chain is considered a vital anchor for high streets that are already seeing an increase in empty storefronts.",
+      "altHypothesis": "Asset management firms are intentionally hollowing out discount retail chains to clear physical real estate for high-margin logistics hubs while pushing the lower class into trackable, digital-only subscription models for basic goods."
+    },
+    {
+      "id": "auto-592e63d871-1",
+      "date": "NOV 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "LONDON",
+      "subject": "SPORTS",
+      "coincidenceLevel": 68,
+      "breakdown": {
+        "deviation": 40,
+        "timing": 30,
+        "multiSource": 70,
+        "opacity": 55
+      },
+      "evidenceGrade": "Regulatory / Market Data",
+      "citationSource": "BBC Sport NOV 29, 2026",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
+      "mediaType": "image",
+      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f5/live/7a26feb0-ec2f-11f1-8af5-9744093ca9e9.jpg",
+      "mediaCredit": "BBC",
+      "headline": "The Algorithmic Death of the Premier League Title Race",
+      "plainEnglish": "Even though the season isn't over, experts are starting to think the competition is rigged or so unbalanced that only one team can actually win. This makes the rest of the games feel like they don't matter.",
+      "publicRecord": "Following a draw between Arsenal and Manchester City, sports analysts are questioning if a realistic title race still exists. Arsenal's current form suggests a level of dominance that rivals may not be able to overcome.",
+      "altHypothesis": "The league's financial and scheduling structures have been mathematically optimized to create a 'Dynasty Narrative' that maximizes long-term broadcast rights value in North American and Asian markets."
+    },
+    {
+      "id": "auto-8ffb62144f-2",
+      "date": "NOV 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "MANCHESTER",
+      "subject": "SPORTS",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 95,
+        "multiSource": 80,
+        "opacity": 96
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "BBC Sport NOV 29, 2026",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
+      "mediaType": "image",
+      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg",
+      "mediaCredit": "BBC",
+      "headline": "VAR Latency Correlates with Real-Time Betting Spikes",
+      "plainEnglish": "A major football match was decided by controversial video reviews that happened at the very end of the game. These 'random' tech delays often happen right when the most money is being bet on the outcome.",
+      "publicRecord": "Arsenal and Manchester City played to a draw featuring a late equalizer by Jurrien Timber. The match was defined by multiple controversial VAR interventions that directly impacted the final score and points distribution.",
+      "altHypothesis": "Video Assistant Referee delays are being used as a 'buffer' to allow high-frequency trading algorithms in the sports betting sector to hedge liabilities before a final decision is broadcast."
+    },
+    {
+      "id": "auto-e9a6de9195-3",
+      "date": "NOV 29, 2026",
+      "region": "MIDDLE EAST & AFRICA",
+      "location": "LUSAIL",
+      "subject": "SPORTS",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 85,
+        "multiSource": 60,
+        "opacity": 90
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "BBC Sport NOV 29, 2026",
+      "sourceUrl": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "mediaType": "image",
+      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
+      "mediaCredit": "BBC",
+      "headline": "The Qatar 'Gift' and Mercedes Software-Limited Performance",
+      "plainEnglish": "A young driver won a race after his teammate's car mysteriously broke down just as the young driver tried to let him pass. It looks like the team might be controlling the cars' speeds to pick the winner.",
+      "publicRecord": "Kimi Antonelli won the Qatar Grand Prix despite attempting to yield the victory to his teammate George Russell. Russell was unable to take the lead due to sudden car damage, securing the win for the rookie Antonelli.",
+      "altHypothesis": "Mercedes is utilizing remote 'Performance Management' overrides to ensure specific drivers win at key moments for marketing purposes, using 'car damage' as a cover for software-induced power cuts."
+    },
     {
       "id": "auto-5a92622855-0",
       "date": "NOV 29, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "A former president is finally facing a trial for the thousands of deaths during his violent crackdown on drugs. Families of the victims are hoping for justice after years of being ignored.",
       "publicRecord": "The murder trial of former Philippine President Rodrigo Duterte is re-opening, focusing on the violent anti-drug campaign. Thousands of victims' families are seeking accountability for the state-sanctioned killings that have occurred since the campaign began.",
       "altHypothesis": "The sudden re-opening of this trial serves as a convenient distraction for the current administration to consolidate power while appearing to uphold international human rights standards."
-    },
-    {
-      "id": "auto-46f4a03072-2",
-      "date": "NOV 29, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "TAIPEI",
-      "subject": "POLITICS",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 85,
-        "multiSource": 74,
-        "opacity": 91
-      },
-      "evidenceGrade": "Regulatory / Market Data",
-      "citationSource": "BBC News NOV 29, 2026",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "mediaType": "image",
-      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
-      "mediaCredit": "BBC News",
-      "headline": "The Taipei Buffer: Opposition Holds the Capital Amidst Rising Tensions",
-      "plainEnglish": "The opposition party in Taiwan kept control of the capital city, even though the ruling party won in other areas. This matters because the two parties have very different views on how to deal with China.",
-      "publicRecord": "Taiwan's opposition party successfully defended the Taipei mayoralty against a critic of Beijing. However, the ruling DPP party secured victories in several other regions previously considered opposition strongholds.",
-      "altHypothesis": "Maintaining the capital is a strategic 'safety valve' for Beijing to keep a line of communication open with a more sympathetic local government while the rest of the island shifts."
-    },
-    {
-      "id": "auto-dbba9e9752-3",
-      "date": "NOV 29, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "LITHOSPHERE SECTOR 7",
-      "subject": "HEALTH & SCIENCE",
-      "coincidenceLevel": 96,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 70,
-        "multiSource": 82,
-        "opacity": 94
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily NOV 29, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The 2.5 Billion Year Reset: Earth's Missing Crust Mystery",
-      "plainEnglish": "Scientists found that a huge chunk of Earth's early history literally vanished from the rocks about 2.5 billion years ago. This marks the moment the planet's surface started moving and recycling itself.",
-      "publicRecord": "Researchers discovered a chemical fingerprint in ancient rocks suggesting Earth's tectonic plates began moving 2.5 billion years ago. This transition caused the planet's earliest crust to abruptly disappear from the geological record.",
-      "altHypothesis": "The 'abrupt disappearance' of the early crust suggests a catastrophic planetary event rather than a slow geological transition, potentially masking earlier biological signatures."
-    },
-    {
-      "id": "auto-ec7c861599-4",
-      "date": "NOV 29, 2026",
-      "region": "AMERICAS",
-      "location": "SILICON VALLEY",
-      "subject": "TECHNOLOGY",
-      "coincidenceLevel": 79,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 92,
-        "multiSource": 68,
-        "opacity": 77
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "BBC News NOV 29, 2026",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "mediaType": "image",
-      "mediaUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4da6/live/634898f0-ea88-11f1-99b6-a35a62fa4264.jpg",
-      "mediaCredit": "BBC News",
-      "headline": "The Shadow Release: AI-Generated Clones of GTA 6 Hit the Web",
-      "plainEnglish": "Impatient gamers are using artificial intelligence and stolen data to build their own versions of the world's most anticipated video game. They are tired of waiting for the official release and are taking development into their own hands.",
-      "publicRecord": "Fans are utilizing AI tools and leaked source files to create playable clones of Grand Theft Auto 6. This movement stems from frustration over the delayed official PC release of the title.",
-      "altHypothesis": "This isn't just 'impatient fans'; it's a massive stress test for AI's ability to bypass intellectual property laws and automate high-end software development."
-    },
-    {
-      "id": "auto-fb3337cebf-0",
-      "date": "NOV 29, 2026",
-      "region": "EUROPE",
-      "location": "SILCHESTER",
-      "subject": "HISTORY & ARCHAEOLOGY",
-      "coincidenceLevel": 84,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 65,
-        "opacity": 70
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily NOV 29, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261122060338.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Verica Revision: Iron Age King Reclassified as Female",
-      "plainEnglish": "A ruler we thought was a man for 2,000 years might have actually been a woman. This changes everything we know about the person who supposedly triggered the Roman invasion of Britain.",
-      "publicRecord": "New archaeological analysis of the Iron Age ruler Verica suggests the monarch was female. Historically, Verica's exile and appeal to Rome served as the primary legal justification for Emperor Claudius's invasion of Britain in AD 43.",
-      "altHypothesis": "The sudden re-identification of a foundational monarch aligns too perfectly with current institutional funding priorities for gender-revisionist history. It raises the possibility that evidence is being reinterpreted to provide ancient precedents for modern social structures."
     }
   ]
 }
