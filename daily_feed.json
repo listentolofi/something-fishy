@@ -1,4 +1,149 @@
 {
-  "updatedAt": "ARCHIVE VAULT LIVE",
-  "items": []
+  "updatedAt": "Dec 01, 2026 12:10 UTC",
+  "items": [
+    {
+      "id": "auto-4ff703ea54-0",
+      "date": "DEC 01, 2026",
+      "region": "AMERICAS",
+      "location": "WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 95,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "House Committee on Oversight and Government Reform Task Force, DEC 01, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "CONGRESSIONAL TASK FORCE CONFIRMS CIA DECEPTION IN JFK INVESTIGATION",
+      "plainEnglish": "A new government report says the CIA purposely hid information and tricked investigators looking into the JFK assassination. Even after decades, the government still hasn't released all the files they were legally supposed to share.",
+      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force released a staff report concluding that the statutory mandate for full disclosure remains unfulfilled. The report details how the CIA misled investigators and actively shaped public opinion to protect internal secrets.",
+      "altHypothesis": "The persistent refusal to declassify specific records suggests the 'national security' risk isn't about historical embarrassment, but rather the exposure of operational methods still in use today."
+    },
+    {
+      "id": "auto-2250fb5be4-1",
+      "date": "DEC 01, 2026",
+      "region": "AMERICAS",
+      "location": "WRIGHT-PATTERSON AIR FORCE BASE",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 80,
+        "multiSource": 91,
+        "opacity": 94
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "The Black Vault FOIA Release, DEC 01, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "UNIDENTIFIED DRONE SWARMS OVER WRIGHT-PATTERSON TRIGGERED RADIO BLACKOUTS",
+      "plainEnglish": "Military records show that mysterious drones flew in perfect formation over a major Air Force base, causing radio interference for the soldiers on the ground. Despite an FBI investigation, nobody knows who was flying them or how they blocked military communications.",
+      "publicRecord": "Newly released FOIA documents detail synchronized drone maneuvers and reported radio interference affecting military personnel at Wright-Patterson Air Force Base. The records confirm the airfield was forced to close, yet the FBI and military investigators failed to identify the operators.",
+      "altHypothesis": "The ability to disrupt hardened military radio frequencies suggests these were not hobbyist drones, but a test of electronic warfare capabilities by an undisclosed entity."
+    },
+    {
+      "id": "auto-f6ddd2aadd-2",
+      "date": "DEC 01, 2026",
+      "region": "AMERICAS",
+      "location": "ALASKA AIRSPACE",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 88,
+        "multiSource": 93,
+        "opacity": 90
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault Case Files, DEC 01, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "RE-EXAMINING THE JAL 1628 ENCOUNTER: MASSIVE CRAFT TRACKED ON RADAR",
+      "plainEnglish": "A pilot and his crew saw a giant object, many times larger than an airplane, following them over Alaska. FAA radar confirmed there was something there, but the official story remains a mystery.",
+      "publicRecord": "Archival review of the 1986 JAL Flight 1628 incident includes Captain Terauchi’s sketches and FAA documentation of a massive unidentified craft. The object was tracked by both onboard and ground radar, performing maneuvers that defied the capabilities of known aircraft at the time.",
+      "altHypothesis": "The scale of the craft described by the crew suggests a mother-ship class vessel, yet the FAA's subsequent silence points to a high-level directive to bury the radar data."
+    },
+    {
+      "id": "auto-c1d3f38b4b-3",
+      "date": "DEC 01, 2026",
+      "region": "EUROPE",
+      "location": "OMAGH, NORTHERN IRELAND",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 87,
+      "breakdown": {
+        "deviation": 82,
+        "timing": 94,
+        "multiSource": 89,
+        "opacity": 96
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK Investigative Report, DEC 01, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/mi5-secret-police-and-the-omagh-bombing-cover-up/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "MI5 ACCUSED OF WITHHOLDING ADVANCE WARNINGS OF OMAGH BOMBING",
+      "plainEnglish": "Intelligence officers were reportedly warned that a bomb was moving toward a town, but they didn't stop it. New evidence suggests the British security forces might have covered up what they knew to protect their secret sources.",
+      "publicRecord": "Investigative findings suggest British security forces received specific warnings regarding the Omagh bombing before it occurred. The report questions why no intervention took place and examines the role of MI5 in the subsequent handling of evidence.",
+      "altHypothesis": "The failure to act suggests a 'controlled' tragedy where intelligence assets were protected at the cost of civilian lives, a recurring pattern in deep-state preservation."
+    },
+    {
+      "id": "auto-d4e40471b3-4",
+      "date": "DEC 01, 2026",
+      "region": "EUROPE",
+      "location": "UNIVERSITY OF TOKYO / CERN",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 91,
+        "timing": 72,
+        "multiSource": 80,
+        "opacity": 85
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Physical Review Letters / Phys.org, DEC 01, 2026",
+      "sourceUrl": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/black-hole-1.jpg",
+      "mediaCredit": "Phys.org / Science X",
+      "headline": "QUANTUM PROBES UNABLE TO REACH BLACK HOLE SINGULARITY",
+      "plainEnglish": "Scientists found that our best quantum tools might never be able to see the very center of a black hole. This means the 'singularity' might not even be a real physical thing, but a sign that our understanding of reality is broken.",
+      "publicRecord": "Physicists have determined that a black hole's singularity may lie forever out of reach for certain quantum probes. The study explores whether the singularity is a physical object or a mathematical breakdown indicating incomplete physics.",
+      "altHypothesis": "If the singularity is unreachable by quantum probes, it may function as a cosmic firewall, suggesting our universe is a closed system with hard-coded limits on data retrieval."
+    },
+    {
+      "id": "auto-0a17491639-5",
+      "date": "DEC 01, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PREHISTORIC EXCAVATION SITES",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 83,
+      "breakdown": {
+        "deviation": 94,
+        "timing": 75,
+        "multiSource": 82,
+        "opacity": 70
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily / Archaeological Reports, DEC 01, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "500,000-YEAR-OLD KEEPSAKES REVEAL ADVANCED ANCIENT COGNITION",
+      "plainEnglish": "Humans living half a million years ago were collecting pretty stones and old tools just to keep them, much like we collect souvenirs today. This shows they had a much more complex sense of memory and identity than we previously thought.",
+      "publicRecord": "New research suggests prehistoric humans collected colorful stones and fossils as personal keepsakes as far back as 500,000 years ago. Scientists propose this behavior was fundamental in shaping the evolution of human memory and social identity.",
+      "altHypothesis": "The collection of 'ancient' tools by even earlier humans suggests a cycle of lost civilizations where prehistoric ancestors were already acting as archaeologists of their own forgotten past."
+    }
+  ]
 }
