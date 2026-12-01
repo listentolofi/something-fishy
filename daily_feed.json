@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 01, 2026 12:25 UTC",
+  "updatedAt": "Dec 01, 2026 13:57 UTC",
   "items": [
+    {
+      "id": "auto-9f3cf65cae-0",
+      "date": "DEC 01, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "UNIVERSITY OF KENTUCKY, LEXINGTON",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 84,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 82,
+        "multiSource": 70,
+        "opacity": 91
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "University of Kentucky / Phys.org DEC 01, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-semeds-approach-scientists-broader-view.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-semeds-mapping-app.jpg",
+      "mediaCredit": "University of Kentucky",
+      "headline": "Micro-Mapping Breakthrough Reveals Hidden Atmospheric Anomalies",
+      "plainEnglish": "Scientists found that where they look on a filter determines what pollution they see. A new method now maps everything, revealing things they used to miss.",
+      "publicRecord": "Researchers at the University of Kentucky have standardized a new SEM-EDS mapping technique for PM2.5 particles. This approach eliminates the bias of manual selection, providing a comprehensive view of atmospheric deposits.",
+      "altHypothesis": "The previous manual selection process may have been filtering out specific, non-natural particulates for decades. This new transparency could expose substances in our air that do not match official pollution profiles."
+    },
+    {
+      "id": "auto-1212bac429-1",
+      "date": "DEC 01, 2026",
+      "region": "AMERICAS",
+      "location": "CHESAPEAKE BAY, VIRGINIA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 93,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 88,
+        "multiSource": 82,
+        "opacity": 75
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "VIMS / FlowWest DEC 01, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-chesapeake-bay-dead-zone-smallest.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/chesapeake-bays-2026-d.jpg",
+      "mediaCredit": "VIMS / FlowWest",
+      "headline": "Chesapeake 'Dead Zone' Shrinks to Historic Lows Amidst Climate Volatility",
+      "plainEnglish": "The area of the Chesapeake Bay with no oxygen was much smaller and shorter-lived than usual this year. It is one of the best results seen since 1985.",
+      "publicRecord": "The 2026 Chesapeake Bay Dead Zone Report Card shows the hypoxic zone was significantly smaller than the historical average. Data from VIMS and FlowWest confirms the zone's peak size and duration were among the lowest on record.",
+      "altHypothesis": "The sudden, drastic improvement in water oxygenation contradicts current global warming trends and runoff data. This suggests a massive, unacknowledged shift in the bay's biological mechanics or hidden environmental intervention."
+    },
     {
       "id": "auto-83e952d1fa-0",
       "date": "DEC 01, 2026",
