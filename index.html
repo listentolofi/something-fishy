@@ -454,113 +454,113 @@
 
         <div>
           <label class="block font-semibold mb-1">In Plain English (2 sentences max)</label>
-          <textarea id="logPlain" rows="2" required placeholder="Why does this matter to an everyday reader?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
-        </div>
-
-        <div>
-          <label class="block font-semibold mb-1">The Press Release (Official Consensus)</label>
-          <textarea id="logOfficial" rows="2" required placeholder="What does the official government, scientific, or historical record claim?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
-        </div>
-
-        <div>
-          <label class="block font-semibold mb-1">Why It's Fishy? (Counter-Evidence / Motive)</label>
-          <textarea id="logFishy" rows="2" required placeholder="What contradicts the official line, remains redacted, or doesn't add up?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block font-semibold mb-1">Primary Receipt / Book Citation</label>
-            <input id="logCitation" type="text" required placeholder="e.g., CIA FOIA Doc #0001458 / Book Title" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
-          </div>
-          <div>
-            <label class="block font-semibold mb-1">Source URL</label>
-            <input id="logUrl" type="url" placeholder="https://www.cia.gov/readingroom/..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block font-semibold mb-1">Attributed Image/Video URL (Optional)</label>
-            <input id="logMediaUrl" type="url" placeholder="https://... (Public domain / CC only)" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
-          </div>
-          <div>
-            <label class="block font-semibold mb-1">Media Attribution Credit (Optional)</label>
-            <input id="logMediaCredit" type="text" placeholder="e.g., NASA / Public Domain" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
-          </div>
-        </div>
-
-        <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-2">
-          <button type="button" onclick="closeModal('logModal')" class="px-3.5 py-2 rounded-xl font-semibold bg-slate-200 dark:bg-slate-800">Cancel</button>
-          <button type="submit" class="px-4 py-2 rounded-xl font-bold bg-amber-500 hover:bg-amber-400 text-slate-950">Save to My Feed</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- MODAL 4: HOW IT WORKS (?) -->
-  <div id="helpModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, 'helpModal')">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-5 shadow-2xl">
-      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
-        <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-          // HOW SOMETHING FISHY WORKS //
-        </span>
-        <button onclick="closeModal('helpModal')" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 text-lg leading-none">&times;</button>
-      </div>
-      <div class="mt-4 space-y-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
-        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <p class="font-bold text-slate-900 dark:text-white">1. Read the Plain-English Hook</p>
-          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Every file starts with a jargon-free summary of the core contradiction—from FOIA releases and CERN experiments to ancient megaliths, restricted caves, and secret bases.</p>
-        </div>
-        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <p class="font-bold text-slate-900 dark:text-white">2. Flip "The Press Release" vs. "Why It's Fishy?"</p>
-          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Compare the official government/academic consensus side-by-side against the redacted gaps, anomalous readings, and counter-literature.</p>
-        </div>
-        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <p class="font-bold text-slate-900 dark:text-white">3. Audit the Receipts &amp; Connect the Dots</p>
-          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Expand <strong class="text-slate-800 dark:text-slate-200">Receipts ▾</strong> on any card to verify the FOIA catalog number, museum archive, or seminal book—or pin 2–3 cards to synthesize hidden connections.</p>
-        </div>
-      </div>
-      <div class="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end">
-        <button onclick="closeModal('helpModal')" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-amber-500 text-slate-950 hover:bg-amber-400">
-          Got It
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- APPLICATION LOGIC & 17 FOUNDATIONAL ARCHIVE DOSSIERS -->
+  <!-- APPLICATION LOGIC & 18 FOUNDATIONAL ARCHIVE DOSSIERS -->
   <script>
     // Official Wikimedia Commons Special:Redirect/file endpoint (avoids guessed MD5 hash 404s)
     const wmRedirect = (fileName, width = 800) =>
       `https://commons.wikimedia.org/w/index.php?title=Special:Redirect/file/${encodeURIComponent(fileName)}&width=${width}`;
 
-    // Vault-matched archival fallback photos using Wikimedia's official Special:Redirect endpoint
-    const vaultFallbackMedia = {
-      "UAPs, APOLLO & OFF-WORLD": {
-        mediaUrl: wmRedirect("Aldrin_Apollo_11_original.jpg", 800),
-        mediaCredit: "Source: NASA / Neil Armstrong (Public Domain)"
-      },
-      "BLACK VAULTS & SECRET BASES": {
-        mediaUrl: wmRedirect("Area_51_aerial_view_2000.jpg", 800),
-        mediaCredit: "Source: USGS / Wikimedia Commons (Public Domain)"
-      },
-      "ANCIENT MYSTERIES & LOST ORIGINS": {
-        mediaUrl: wmRedirect("Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg", 800),
-        mediaCredit: "Source: Wikimedia Commons (CC BY-SA)"
-      },
-      "PHYSICS, CERN & TEMPORAL ANOMALIES": {
-        mediaUrl: wmRedirect("CMS_Silicon_Tracker_Arched_View.jpg", 800),
-        mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)"
-      },
-      "BLACK OPS, MIND CONTROL & SOCIETIES": {
-        mediaUrl: wmRedirect("CIA_logo.svg", 800),
-        mediaCredit: "Source: Central Intelligence Agency / Wikimedia Commons (Public Domain)"
-      },
-      "EARTH PARADIGMS & COSMOLOGY": {
-        mediaUrl: wmRedirect("Piri_reis_world_map_01.jpg", 800),
-        mediaCredit: "Source: Topkapı Palace Museum / Wikimedia Commons (Public Domain)"
-      }
+    // Multi-photo pool per vault so automated daily_feed.json items (where mediaUrl is null)
+    // automatically display distinct, relevant archival photographs with proper attribution
+    const VAULT_FALLBACK_PHOTOS = {
+      "UAPs, APOLLO & OFF-WORLD": [
+        {
+          mediaUrl: wmRedirect("Aldrin_Apollo_11_original.jpg", 800),
+          mediaCredit: "Source: NASA / Neil Armstrong (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("GOFAST_official_US_Navy_video_still.jpg", 800),
+          mediaCredit: "Source: U.S. Department of Defense / NAVAIR (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Apollo_17_The_Last_Moon_Shot_Edit1.jpg", 800),
+          mediaCredit: "Source: NASA / Harrison Schmitt (Public Domain)"
+        }
+      ],
+      "BLACK VAULTS & SECRET BASES": [
+        {
+          mediaUrl: wmRedirect("Area_51_aerial_view_2000.jpg", 800),
+          mediaCredit: "Source: USGS / Wikimedia Commons (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Joint_Defence_Facility_Pine_Gap.jpg", 800),
+          mediaCredit: "Source: Australian Defence Archive / Wikimedia Commons (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Lockheed_A-12_927_in_flight_1965.jpg", 800),
+          mediaCredit: "Source: CIA / U.S. Air Force Archive (Public Domain)"
+        }
+      ],
+      "ANCIENT MYSTERIES & LOST ORIGINS": [
+        {
+          mediaUrl: wmRedirect("Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg", 800),
+          mediaCredit: "Source: Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          mediaUrl: wmRedirect("Ishtar_Gate_at_Berlin_Museum.jpg", 800),
+          mediaCredit: "Source: Pergamon Museum / Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          mediaUrl: wmRedirect("Weld-Blundell_Prism_Ashmolean.jpg", 800),
+          mediaCredit: "Source: Ashmolean Museum, Oxford / Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
+      "PHYSICS, CERN & TEMPORAL ANOMALIES": [
+        {
+          mediaUrl: wmRedirect("CMS_Silicon_Tracker_Arched_View.jpg", 800),
+          mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)"
+        },
+        {
+          mediaUrl: wmRedirect("Wormhole_travel_as_imagined_by_Les_Bossinas_for_NASA.jpg", 800),
+          mediaCredit: "Source: NASA / Les Bossinas (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Double-slit_experiment_results_Tanamura_2.jpg", 800),
+          mediaCredit: "Source: Dr. Tonomura / Wikimedia Commons (CC BY-SA 3.0)"
+        }
+      ],
+      "BLACK OPS, MIND CONTROL & SOCIETIES": [
+        {
+          mediaUrl: wmRedirect("Frank_Church_1975.jpg", 800),
+          mediaCredit: "Source: U.S. Senate Historical Office (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Wernher_von_Braun_1960.jpg", 800),
+          mediaCredit: "Source: NASA / Wikimedia Commons (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Vatican_Apostolic_Archive.jpg", 800),
+          mediaCredit: "Source: Vatican Apostolic Archive / Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
+      "EARTH PARADIGMS & COSMOLOGY": [
+        {
+          mediaUrl: wmRedirect("Piri_reis_world_map_01.jpg", 800),
+          mediaCredit: "Source: Topkapı Palace Museum / Wikimedia Commons (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Operation_Highjump_-_1947.jpg", 800),
+          mediaCredit: "Source: U.S. Navy / National Archives (Public Domain)"
+        },
+        {
+          mediaUrl: wmRedirect("Flammarion_Woodcut_1888.jpg", 800),
+          mediaCredit: "Source: Camille Flammarion / Wikimedia Commons (Public Domain)"
+        }
+      ]
     };
+
+    // Deterministic photo selector per card ID so adjacent RSS cards rotate through distinct archival photos
+    function getVaultFallbackPhoto(subject, seedStr = "", offset = 0) {
+      const pool = VAULT_FALLBACK_PHOTOS[subject] || VAULT_FALLBACK_PHOTOS["BLACK VAULTS & SECRET BASES"];
+      let hash = 0;
+      const str = String(seedStr || subject);
+      for (let i = 0; i < str.length; i++) {
+        hash = ((hash << 5) - hash) + str.charCodeAt(i);
+        hash |= 0;
+      }
+      const index = (Math.abs(hash) + offset) % pool.length;
+      return pool[index];
+    }
 
     // Bespoke dark-dossier SVG schematic illustrations if external CDN images are offline or blocked by firewalls
     function getVaultSchematicSvg(subject) {
@@ -617,13 +617,13 @@
       </svg>`;
     }
 
-    // Two-stage image retry handler: tries vault backup photo once, then renders bespoke dark-dossier schematic
-    function handleDossierImgError(imgEl, subject) {
-      if (!imgEl.dataset.retried) {
-        imgEl.dataset.retried = "1";
-        const fallback = vaultFallbackMedia[subject] || vaultFallbackMedia["UAPs, APOLLO & OFF-WORLD"];
-        if (fallback && imgEl.src !== fallback.mediaUrl) {
-          imgEl.src = fallback.mediaUrl;
+    // Two-stage image retry handler: tries verified vault backup photo once, then renders bespoke dark-dossier schematic
+    function handleDossierImgError(imgEl, subject, itemId) {
+      if (!imgEl.dataset.fallbackUsed) {
+        imgEl.dataset.fallbackUsed = "1";
+        const backup = getVaultFallbackPhoto(subject, itemId || subject, 1);
+        if (backup && imgEl.src !== backup.mediaUrl) {
+          imgEl.src = backup.mediaUrl;
           return;
         }
       }
@@ -633,7 +633,7 @@
       }
     }
 
-    // 17 Foundational Declassified & Forbidden Archive Dossiers covering every requested topic
+    // 18 Foundational Declassified & Forbidden Archive Dossiers covering every requested topic
     const defaultDossiers = [
       {
         id: "vault-apollo-1",
@@ -913,8 +913,8 @@
         citationSource: "U.S. Senate Church Committee (1975) & CIA CREST Stargate/MKUltra Archive • Lit: 'The Search for the Manchurian Candidate' (John Marks)",
         sourceUrl: "https://www.cia.gov/readingroom/collection/stargate",
         mediaType: "image",
-        mediaUrl: wmRedirect("CIA_logo.svg", 800),
-        mediaCredit: "Source: Central Intelligence Agency / Wikimedia Commons (Public Domain)",
+        mediaUrl: wmRedirect("Frank_Church_1975.jpg", 800),
+        mediaCredit: "Source: U.S. Senate Historical Office / Church Committee Archive (Public Domain)",
         headline: "CIA Destroyed Most MKUltra Files—But 20,000 Surviving Pages Proved Non-Consensual Mind Control",
         plainEnglish: "Before retiring in 1973, CIA Director Richard Helms ordered all MKUltra records shredded—yet 20,000 misfiled financial boxes survived, proving the agency ran 149 mind-control subprojects and 20 years of psychic spying.",
         publicRecord: "The 1975 Church Committee and 1977 FOIA releases confirmed CIA chemists drugged unwitting U.S. and Canadian citizens with LSD, used electroshock and hypnosis at hospitals and universities, and funded Project Stargate remote viewing until 1995.",
@@ -951,7 +951,7 @@
         citationSource: "Vatican Apostolic Archive ('Processus contra Templarios', Chinon Parchment) • Lit: 'The Templar Revelation' (Picknett & Prince)",
         sourceUrl: "https://www.archivioapostolicovaticano.va/",
         mediaType: "image",
-        mediaUrl: wmRedirect("Sigillum_Militum_Xpisti.svg", 800),
+        mediaUrl: wmRedirect("Sigillum_Militum_Xpisti.png", 800),
         mediaCredit: "Source: Medieval Templar Seal Archive / Wikimedia Commons (Public Domain)",
         headline: "Vatican Hid the 1308 Chinon Parchment Quietly Clearing the Knights Templar for Nearly 700 Years",
         plainEnglish: "King Philip IV arrested the Knights Templar on Friday, October 13, 1307, seizing their European banking network—yet a lost parchment found in the Vatican in 2001 proved Pope Clement V secretly absolved them of heresy.",
@@ -976,6 +976,25 @@
         plainEnglish: "At the height of the Cold War when the U.S. and USSR couldn't agree on anything, 12 nations signed the 1959 Antarctic Treaty banning independent military and unpermitted interior exploration across an entire continent.",
         publicRecord: "The Antarctic Treaty Secretariat states the 1959 treaty preserves Antarctica strictly for peaceful scientific research and environmental protection, while cartographers classify Piri Reis's 1513 chart as a Renaissance portolan map compiled from Columbus and Portuguese sources.",
         altHypothesis: "Nuclear superpowers locked in existential conflict somehow signed and honored an unbroken 65-year pact sealing off an entire continent's interior right after Admiral Byrd's 4,700-man naval expedition—fueling enclosed-cosmology and ancient-ice-free-map debates."
+      },
+      {
+        id: "vault-flatearth-19",
+        date: "ARCHIVE DOSSIER",
+        region: "GLOBAL / ORBITAL",
+        location: "OLD BEDFORD LEVEL, UK / ANTARCTICA",
+        subject: "EARTH PARADIGMS & COSMOLOGY",
+        coincidenceLevel: 81,
+        breakdown: { deviation: 84, timing: 78, multiSource: 81, opacity: 81 },
+        evidenceGrade: "Historical Experiment & Geodesy Log",
+        citationSource: "Rowbotham 1838 Bedford Level Experiments & Gleason's 1892 Azimuthal Projection • Lit: 'Zetetic Astronomy' (Samuel Rowbotham)",
+        sourceUrl: "https://www.loc.gov/item/2018590016/",
+        mediaType: "image",
+        mediaUrl: wmRedirect("Flammarion_Woodcut_1888.jpg", 800),
+        mediaCredit: "Source: Camille Flammarion / Wikimedia Commons (Public Domain)",
+        headline: "19th-Century Canal Sightings & UN-Style Azimuthal Maps Fuel Modern Enclosed-Earth Skepticism",
+        plainEnglish: "Long-range laser and telescopic sightings across calm water—combined with the fact that international aviation and UN emblems use an azimuthal equidistant projection centered on the North Pole—keep enclosed-cosmology debates alive.",
+        publicRecord: "Mainstream geodesy, satellite telemetry, and planetary astronomy demonstrate an oblate spheroid Earth with a 6,371 km mean radius, attributing Bedford Level long-distance sightlines to atmospheric refraction over cold water surfaces.",
+        altHypothesis: "Despite centuries of globe consensus, major international organizations, military flight planners, and polar treaties rely on azimuthal flat-plane projections while civilian access to the 60th parallel south remains tightly regulated."
       }
     ];
 
@@ -1037,9 +1056,10 @@
         if (key && seen.has(key)) continue;
         if (key) seen.add(key);
 
-        if (!item.mediaUrl && vaultFallbackMedia[item.subject]) {
-          item.mediaUrl = vaultFallbackMedia[item.subject].mediaUrl;
-          item.mediaCredit = vaultFallbackMedia[item.subject].mediaCredit;
+        if (!item.mediaUrl) {
+          const fallbackPhoto = getVaultFallbackPhoto(item.subject, item.id || item.headline, 0);
+          item.mediaUrl = fallbackPhoto.mediaUrl;
+          item.mediaCredit = fallbackPhoto.mediaCredit;
           item.mediaType = 'image';
         }
         merged.push(item);
@@ -1206,7 +1226,7 @@
               <div class="relative h-48 w-full overflow-hidden bg-slate-900/95 flex items-center justify-center">
                 ${isVideo
                   ? `<video src="${escapeHtml(item.mediaUrl)}" controls playsinline class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"></video>`
-                  : `<img src="${escapeHtml(item.mediaUrl)}" alt="${escapeHtml(item.headline)}" loading="lazy" referrerpolicy="no-referrer" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" onerror="handleDossierImgError(this, '${escapeHtml(item.subject)}');" />`
+                  : `<img src="${escapeHtml(item.mediaUrl)}" alt="${escapeHtml(item.headline)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" onerror="handleDossierImgError(this, '${escapeHtml(item.subject)}', '${escapeHtml(item.id)}');" />`
                 }
                 <div class="hidden relative w-full h-full flex flex-col items-center justify-center text-center bg-gradient-to-br from-slate-900 via-slate-950 to-amber-950/35">
                   <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
