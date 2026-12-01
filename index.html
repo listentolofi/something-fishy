@@ -530,33 +530,49 @@
 
   <!-- APPLICATION LOGIC & 17 FOUNDATIONAL ARCHIVE DOSSIERS -->
   <script>
-    // Vault-matched archival fallback photos (100% Wikimedia Commons / NASA Public Domain & CC-BY)
+    // Vault-matched archival fallback photos (100% Wikimedia Commons / NASA Public Domain & CC-BY direct CDN thumbnails)
     const vaultFallbackMedia = {
       "UAPs, APOLLO & OFF-WORLD": {
         mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/800px-Aldrin_Apollo_11_original.jpg",
         mediaCredit: "Source: NASA / Neil Armstrong (Public Domain)"
       },
       "BLACK VAULTS & SECRET BASES": {
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Groom_Lake_2018_Planet.jpg/800px-Groom_Lake_2018_Planet.jpg",
-        mediaCredit: "Source: Planet Labs / Wikimedia Commons (CC BY-SA 4.0)"
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Groom_Lake_1968.jpg/800px-Groom_Lake_1968.jpg",
+        mediaCredit: "Source: U.S. Government / Wikimedia Commons (Public Domain)"
       },
       "ANCIENT MYSTERIES & LOST ORIGINS": {
         mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kheops-Pyramid.jpg/800px-Kheops-Pyramid.jpg",
-        mediaCredit: "Source: Wikimedia Commons (CC BY 2.5)"
+        mediaCredit: "Source: Nina Aldin Thune / Wikimedia Commons (CC BY 2.5)"
       },
       "PHYSICS, CERN & TEMPORAL ANOMALIES": {
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
         mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)"
       },
       "BLACK OPS, MIND CONTROL & SOCIETIES": {
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Declassified_CIA_document.jpg/800px-Declassified_CIA_document.jpg",
-        mediaCredit: "Source: CIA FOIA Electronic Reading Room (Public Domain)"
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/CIA_seal.svg/800px-CIA_seal.svg.png",
+        mediaCredit: "Source: Central Intelligence Agency / Wikimedia Commons (Public Domain)"
       },
       "EARTH PARADIGMS & COSMOLOGY": {
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Piri_reis_world_map_01.jpg/800px-Piri_reis_world_map_01.jpg",
-        mediaCredit: "Source: Topkapı Palace Museum / Wikimedia Commons (Public Domain)"
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gleason%27s_new_standard_map_of_the_world_%281892%29.jpg/800px-Gleason%27s_new_standard_map_of_the_world_%281892%29.jpg",
+        mediaCredit: "Source: Boston Public Library / Wikimedia Commons (Public Domain)"
       }
     };
+
+    // Two-stage image retry handler: swaps to vault backup photo once before showing the archival emblem
+    function handleDossierImgError(imgEl, subject) {
+      if (!imgEl.dataset.retried) {
+        imgEl.dataset.retried = "1";
+        const fallback = vaultFallbackMedia[subject] || vaultFallbackMedia["UAPs, APOLLO & OFF-WORLD"];
+        if (fallback && imgEl.src !== fallback.mediaUrl) {
+          imgEl.src = fallback.mediaUrl;
+          return;
+        }
+      }
+      imgEl.style.display = "none";
+      if (imgEl.nextElementSibling) {
+        imgEl.nextElementSibling.classList.remove("hidden");
+      }
+    }
 
     // 17 Foundational Declassified & Forbidden Archive Dossiers covering every requested topic
     const defaultDossiers = [
@@ -591,7 +607,7 @@
         citationSource: "Pentagon AARO Official Releases (Batch 8) & UK National Archives DEFE 24 • Lit: France COMETA Report",
         sourceUrl: "https://www.aaro.mil/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.jpg/800px-Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.jpg",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm/800px--Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm.jpg",
         mediaCredit: "Source: U.S. Department of Defense / NAVAIR (Public Domain)",
         headline: "Military Radar, FLIR Pods, and France's COMETA Generals All Flag Mach-2+ Unidentified Craft",
         plainEnglish: "Declassified U.S. Navy FLIR videos, UK Ministry of Defence UFO desk files, and a report by retired French generals all describe solid objects executing hypersonic right-angle turns with zero exhaust plumes.",
@@ -610,7 +626,7 @@
         citationSource: "UNESCO 2009 Babylon Damage Report & Col. M. Bogdanos Iraq Museum Investigation • Lit: 'Thieves of Baghdad'",
         sourceUrl: "https://whc.unesco.org/en/list/278/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Ishtar_Gate_at_Berlin_Museum.jpg/800px-Ishtar_Gate_at_Berlin_Museum.jpg",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Ishtar_Gate_at_Berlin_Museum.jpg/800px-Ishtar_Gate_at_Berlin_Museum.jpg",
         mediaCredit: "Source: Pergamon Museum / Wikimedia Commons (CC BY-SA 3.0)",
         headline: "Coalition Forces Built a Military Base Over Ancient Babylon While 15,000 Sumerian Artifacts Vanished",
         plainEnglish: "During the 2003 invasion of Iraq, tanks guarded the Oil Ministry on day one while 15,000 cuneiform relics were looted from Baghdad's museum and Camp Babylon was bulldozed directly atop Mesopotamian ruins.",
@@ -629,8 +645,8 @@
         citationSource: "Arizona Gazette (April 5, 1909, 'Explorations in Grand Canyon') & Smithsonian Anthropology Statement",
         sourceUrl: "https://www.nps.gov/grca/learn/historyculture/index.htm",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Isis_Temple_Grand_Canyon.jpg/800px-Isis_Temple_Grand_Canyon.jpg",
-        mediaCredit: "Source: National Park Service / Wikimedia Commons (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Grand_Canyon_view_from_Pima_Point_2010.jpg/800px-Grand_Canyon_view_from_Pima_Point_2010.jpg",
+        mediaCredit: "Source: National Park Service / Wikimedia Commons (CC BY-SA 3.0)",
         headline: "1909 Front-Page Report Claimed an Underground Citadel in the Grand Canyon—Now Off-Limits",
         plainEnglish: "In April 1909, the Arizona Gazette reported Smithsonian-linked explorers found a massive subterranean cavern complex full of copper weapons, hieroglyphs, and mummies—before the Smithsonian denied any record of it.",
         publicRecord: "The Smithsonian Institution Department of Anthropology states it has no record of explorers G.E. Kincaid or 'Prof. S.A. Jordan' or any 1909 Egyptian-style cave discovery in Arizona, classifying the newspaper story as an early 20th-century frontier tall tale.",
@@ -648,8 +664,8 @@
         citationSource: "New York Times & Local Mound Excavation Archives (1880–1920) • Lit: 'The Ancient Giants Who Ruled America' (R. Dewhurst)",
         sourceUrl: "https://chroniclingamerica.loc.gov/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kandahar_Province_in_Afghanistan.svg/800px-Kandahar_Province_in_Afghanistan.svg.png",
-        mediaCredit: "Source: Library of Congress / Wikimedia Commons (CC BY-SA 3.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Giant_fossil_human_femur_-_Cast.jpg/800px-Giant_fossil_human_femur_-_Cast.jpg",
+        mediaCredit: "Source: Mt. Blanco Fossil Museum / Wikimedia Commons (CC BY-SA 3.0)",
         headline: "From Kandahar Cave Legends to Hundreds of 19th-Century Giant Skeleton Newspaper Reports",
         plainEnglish: "Accounts of a 13-foot red-haired giant encountered by U.S. troops in Kandahar mirror over 400 documented 19th-century American newspaper reports of 8-to-12-foot skeletons dug from burial mounds—all allegedly taken by the Smithsonian.",
         publicRecord: "The U.S. Department of Defense has no record of a 2002 Kandahar giant encounter, and the Smithsonian Institution states that 19th-century newspaper articles claiming giant human skeletons were excavated from Ohio and Wisconsin mounds resulted from mismeasured mastodon bones or journalistic hoaxes.",
@@ -667,8 +683,8 @@
         citationSource: "CIA FOIA Electronic Reading Room (2013 U-2/OXCART History) • Lit: 'Area 51' (Annie Jacobsen)",
         sourceUrl: "https://www.cia.gov/readingroom/collection/area-51-file",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Groom_Lake_2018_Planet.jpg/800px-Groom_Lake_2018_Planet.jpg",
-        mediaCredit: "Source: Planet Labs Inc. / Wikimedia Commons (CC BY-SA 4.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Groom_Lake_1968.jpg/800px-Groom_Lake_1968.jpg",
+        mediaCredit: "Source: U.S. Government / Wikimedia Commons (Public Domain)",
         headline: "CIA Waited 58 Years to Admit Area 51 Exists—While Keeping Post-1974 Vaults Blacked Out",
         plainEnglish: "For decades the U.S. government denied Groom Lake even existed until a 2013 CIA FOIA release finally acknowledged the base—while redacting almost everything tested there over the last 50 years.",
         publicRecord: "Declassified 1992 CIA internal histories released in 2013 confirm Groom Lake was established in 1955 to test the U-2 and A-12 OXCART spy planes, explaining that high-altitude titanium aircraft reflections accounted for over half of Cold War UFO sightings in the American Southwest.",
@@ -686,8 +702,8 @@
         citationSource: "National Archives of Australia (Joint Defence Facility Pine Gap) & Cold War Intelligence Files",
         sourceUrl: "https://www.naa.gov.au/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pine_Gap_radomes.jpg/800px-Pine_Gap_radomes.jpg",
-        mediaCredit: "Source: Australian Government / Wikimedia Commons (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Pine_Gap_Joint_Defence_Facility.jpg/800px-Pine_Gap_Joint_Defence_Facility.jpg",
+        mediaCredit: "Source: Australian Defence Archive / Wikimedia Commons (Public Domain)",
         headline: "Pine Gap and Russia's Kapustin Yar: Deep-Interior Bases Operating Outside Local Oversight",
         plainEnglish: "Hidden in Australia's red desert and southern Russia's steppe, Pine Gap and Kapustin Yar control global spy satellites and deep subterranean bunkers that even elected domestic lawmakers cannot freely inspect.",
         publicRecord: "National Archives of Australia records describe Joint Defence Facility Pine Gap (established 1966) as a bilateral U.S.-Australian satellite ground station supporting signals intelligence and missile early warning, while Russian defense records list Kapustin Yar as a historic rocket test range.",
@@ -724,8 +740,8 @@
         citationSource: "Cuneiform Digital Library Initiative (CDLI) & Ashmolean Weld-Blundell Prism • Lit: 'The 12th Planet' (Zecharia Sitchin)",
         sourceUrl: "https://www.ashmolean.org/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Sumerian_King_List_Weld-Blundell_Prism.jpg/800px-Sumerian_King_List_Weld-Blundell_Prism.jpg",
-        mediaCredit: "Source: Ashmolean Museum, Oxford / Wikimedia Commons (CC BY-SA 3.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Sumerian_king_list_210615.jpg/800px-Sumerian_king_list_210615.jpg",
+        mediaCredit: "Source: Ashmolean Museum, Oxford / Wikimedia Commons (CC BY-SA 4.0)",
         headline: "4,000-Year-Old Sumerian Clay Prisms Record 'Kingship Lowered From Heaven' and 36,000-Year Reigns",
         plainEnglish: "Preserved in Oxford's Ashmolean Museum, the Sumerian King List lists eight pre-flood rulers who governed Mesopotamia for 241,200 years alongside texts describing sky-beings called the Anunnaki.",
         publicRecord: "Assyriologists catalog the Weld-Blundell Prism (c. 1800 BCE) as a political-mythological genealogy blending legendary pre-flood monarchs (using base-60 sexagesimal numerology) with historical Early Dynastic Sumerian kings to legitimize regional rule.",
@@ -743,7 +759,7 @@
         citationSource: "CERN Open Data Portal (13.6 TeV Run 3) • Lit: 'The Fabric of Reality' (David Deutsch)",
         sourceUrl: "https://opendata.cern.ch/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
         mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)",
         headline: "CERN Smashes Protons at 13.6 Trillion Electronvolts Searching for Extra Dimensions and Dark Sectors",
         plainEnglish: "Buried 100 meters beneath Switzerland and France, CERN's 27-kilometer Large Hadron Collider recreates energies from a trillionth of a second after the Big Bang to probe hidden dimensions.",
@@ -762,8 +778,8 @@
         citationSource: "Princeton University Archives (Everett 1957 Thesis) & Reviews of Modern Physics",
         sourceUrl: "https://journals.aps.org/rmp/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Quantum_entanglement_and_Bell%27s_theorem.png/800px-Quantum_entanglement_and_Bell%27s_theorem.png",
-        mediaCredit: "Source: Wikimedia Commons / Quantum Foundations Archive (CC BY-SA 4.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Double-slit.svg/800px-Double-slit.svg.png",
+        mediaCredit: "Source: Wikimedia Commons / Quantum Foundations Archive (CC BY-SA 3.0)",
         headline: "Quantum Mechanics' Cleanest Equation Implies Infinite Branching Parallel Universes",
         plainEnglish: "Hugh Everett's 1957 Princeton doctoral thesis proved that if quantum equations apply to the whole universe without arbitrary wave collapse, every quantum event splits reality into parallel branches.",
         publicRecord: "The Many-Worlds Interpretation (MWI) is a mainstream foundational interpretation of quantum mechanics championed by physicists including David Deutsch and Sean Carroll, though unobservable decoherence prevents classical communication between branches.",
@@ -781,8 +797,8 @@
         citationSource: "Vatican Apostolic Archive Catalog & 'La Domenica del Corriere' (1972) • Lit: 'Father Ernetti's Chronovisor' (Peter Krassa)",
         sourceUrl: "https://www.archivioapostolicovaticano.va/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Vatican_Secret_Archives_01.jpg/800px-Vatican_Secret_Archives_01.jpg",
-        mediaCredit: "Source: Vatican Apostolic Archive / Wikimedia Commons (CC BY-SA 3.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/800px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+        mediaCredit: "Source: Alvesgaspar / Wikimedia Commons (CC BY-SA 4.0)",
         headline: "Vatican Scientist Claimed He Built a 'Chronovisor' to Film the Past—Before It Was Locked Away",
         plainEnglish: "In 1972, Benedictine monk and physicist Father Pellegrino Ernetti told Italian press he and a team including Enrico Fermi built a cathode-ray device that tuned into residual light and sound waves from ancient history.",
         publicRecord: "The Vatican issued a 1988 decree forbidding anyone from using an instrument of such characteristics without authorization, while skeptics noted a published photograph of Christ attributed to the device closely resembled a wooden crucifix in Collevalenza, Italy.",
@@ -800,8 +816,8 @@
         citationSource: "DIA FOIA Release (DIRD: Traversable Wormholes, Stargates & Negative Energy) • Lit: 'Time Travel' (James Gleick)",
         sourceUrl: "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Lorentzian_Wormhole.svg/800px-Lorentzian_Wormhole.svg.png",
-        mediaCredit: "Source: AllenMcC / Wikimedia Commons (CC BY-SA 3.0)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Wormhole_travel_as_imagined_by_Les_Bossinas_for_NASA.jpg/800px-Wormhole_travel_as_imagined_by_Les_Bossinas_for_NASA.jpg",
+        mediaCredit: "Source: NASA / Les Bossinas (Public Domain)",
         headline: "Pentagon Intelligence Paid Physicists to Write Technical Blueprints on Traversable Wormholes",
         plainEnglish: "Declassified Defense Intelligence Agency files reveal the Pentagon spent taxpayer money commissioning peer-reviewed engineering papers on traversable wormholes, negative energy, and spacetime metric engineering.",
         publicRecord: "Released under FOIA from the 2008–2012 AAWSAP/AATIP program, Defense Intelligence Reference Document #14 ('Traversable Wormholes, Stargates, and Negative Energy') reviews general relativity solutions by Morris, Thorne, and Visser as long-horizon theoretical physics.",
@@ -819,8 +835,8 @@
         citationSource: "U.S. Senate Church Committee (1975) & CIA CREST Stargate/MKUltra Archive • Lit: 'The Search for the Manchurian Candidate' (John Marks)",
         sourceUrl: "https://www.cia.gov/readingroom/collection/stargate",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Declassified_CIA_document.jpg/800px-Declassified_CIA_document.jpg",
-        mediaCredit: "Source: CIA FOIA Electronic Reading Room (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Church_Committee_1975.jpg/800px-Church_Committee_1975.jpg",
+        mediaCredit: "Source: U.S. Senate Historical Office / Wikimedia Commons (Public Domain)",
         headline: "CIA Destroyed Most MKUltra Files—But 20,000 Surviving Pages Proved Non-Consensual Mind Control",
         plainEnglish: "Before retiring in 1973, CIA Director Richard Helms ordered all MKUltra records shredded—yet 20,000 misfiled financial boxes survived, proving the agency ran 149 mind-control subprojects and 20 years of psychic spying.",
         publicRecord: "The 1975 Church Committee and 1977 FOIA releases confirmed CIA chemists drugged unwitting U.S. and Canadian citizens with LSD, used electroshock and hypnosis at hospitals and universities, and funded Project Stargate remote viewing until 1995.",
@@ -830,7 +846,7 @@
         id: "vault-espionage-12",
         date: "ARCHIVE DOSSIER",
         region: "EUROPE",
-        location: "BLETCHLEY / PEENEMÜNDE / UVB-76",
+        location: "BLETCHLEY / FORT MEADE / UVB-76",
         subject: "BLACK OPS, MIND CONTROL & SOCIETIES",
         coincidenceLevel: 90,
         breakdown: { deviation: 89, timing: 91, multiSource: 92, opacity: 88 },
@@ -838,8 +854,8 @@
         citationSource: "U.S. National Archives (NARA Operation Paperclip) & National Security Archive • Lit: 'Operation Paperclip' (Annie Jacobsen)",
         sourceUrl: "https://nsarchive.gwu.edu/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Paperclip_scientists_at_Fort_Bliss.jpg/800px-Paperclip_scientists_at_Fort_Bliss.jpg",
-        mediaCredit: "Source: U.S. Army / NARA Operation Paperclip Archive (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/800px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+        mediaCredit: "Source: National Security Agency / Wikimedia Commons (Public Domain)",
         headline: "1,600 Nazi Scientists Scrubbed Clean for U.S. Labs—While Cold War 'Numbers Stations' Still Broadcast",
         plainEnglish: "Declassified U.S. and British files show Allied intelligence secretly erased war-crimes records for over 1,600 German rocket and bioweapons scientists, while mysterious shortwave 'Numbers Stations' still transmit encrypted voices today.",
         publicRecord: "NARA records confirm the Joint Intelligence Objectives Agency recruited over 1,600 German specialists—including Wernher von Braun and Arthur Rudolph—to outpace Soviet aerospace and chemical programs, while shortwave radio stations like UVB-76 ('The Buzzer') broadcast continuous tones.",
@@ -849,7 +865,7 @@
         id: "vault-templars-13",
         date: "ARCHIVE DOSSIER",
         region: "EUROPE",
-        location: "PARIS / VATICAN SECRET ARCHIVES",
+        location: "PARIS / LONDON / VATICAN ARCHIVES",
         subject: "BLACK OPS, MIND CONTROL & SOCIETIES",
         coincidenceLevel: 88,
         breakdown: { deviation: 87, timing: 92, multiSource: 89, opacity: 84 },
@@ -857,8 +873,8 @@
         citationSource: "Vatican Apostolic Archive ('Processus contra Templarios', Chinon Parchment) • Lit: 'The Templar Revelation' (Picknett & Prince)",
         sourceUrl: "https://www.archivioapostolicovaticano.va/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Templars_on_stake.jpg/800px-Templars_on_stake.jpg",
-        mediaCredit: "Source: British Library Royal MS 20 C VII / Wikimedia Commons (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Temple_Church_London_interior.jpg/800px-Temple_Church_London_interior.jpg",
+        mediaCredit: "Source: Temple Church London / Wikimedia Commons (CC BY-SA 3.0)",
         headline: "Vatican Hid the 1308 Chinon Parchment Quietly Clearing the Knights Templar for Nearly 700 Years",
         plainEnglish: "King Philip IV arrested the Knights Templar on Friday, October 13, 1307, seizing their European banking network—yet a lost parchment found in the Vatican in 2001 proved Pope Clement V secretly absolved them of heresy.",
         publicRecord: "In 2007 the Vatican published 'Processus contra Templarios,' reproducing the 1308 Chinon Parchment discovered by researcher Barbara Frale, showing Pope Clement V absolved Grand Master Jacques de Molay before political pressure forced the order's dissolution in 1312.",
@@ -873,14 +889,14 @@
         coincidenceLevel: 83,
         breakdown: { deviation: 86, timing: 84, multiSource: 80, opacity: 82 },
         evidenceGrade: "Treaty & Cartographic Record",
-        citationSource: "Antarctic Treaty Secretariat (1959) & Topkapı Palace Piri Reis Map • Lit: 'Zetetic Astronomy' (S. Rowbotham) & 'Maps of the Ancient Sea Kings' (C. Hapgood)",
+        citationSource: "Antarctic Treaty Secretariat (1959) & Gleason 1892 Azimuthal Map • Lit: 'Zetetic Astronomy' (S. Rowbotham) & 'Maps of the Ancient Sea Kings' (C. Hapgood)",
         sourceUrl: "https://www.ats.aq/",
         mediaType: "image",
-        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Piri_reis_world_map_01.jpg/800px-Piri_reis_world_map_01.jpg",
-        mediaCredit: "Source: Topkapı Palace Library, Istanbul / Wikimedia Commons (Public Domain)",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Gleason%27s_new_standard_map_of_the_world_%281892%29.jpg/800px-Gleason%27s_new_standard_map_of_the_world_%281892%29.jpg",
+        mediaCredit: "Source: Boston Public Library / Wikimedia Commons (Public Domain)",
         headline: "56 Rival Nations Agreed to Freeze Antarctica Off-Limits—Right After Operation Highjump",
         plainEnglish: "At the height of the Cold War when the U.S. and USSR couldn't agree on anything, 12 nations signed the 1959 Antarctic Treaty banning independent military and unpermitted interior exploration across an entire continent.",
-        publicRecord: "The Antarctic Treaty Secretariat states the 1959 treaty preserves Antarctica strictly for peaceful scientific research and environmental protection, while historians attribute the 1513 Piri Reis map's southern coastline to speculative Terra Australis cartography.",
+        publicRecord: "The Antarctic Treaty Secretariat states the 1959 treaty preserves Antarctica strictly for peaceful scientific research and environmental protection, while cartographers classify Gleason's 1892 map as a standard north-pole-centered azimuthal equidistant projection.",
         altHypothesis: "Nuclear superpowers locked in existential conflict somehow signed and honored an unbroken 65-year pact sealing off an entire continent's interior right after Admiral Byrd's 4,700-man naval expedition—fueling enclosed-cosmology and ancient-ice-free-map debates."
       }
     ];
@@ -1112,7 +1128,7 @@
               <div class="relative h-48 w-full overflow-hidden bg-slate-900/90 flex items-center justify-center">
                 ${isVideo
                   ? `<video src="${escapeHtml(item.mediaUrl)}" controls playsinline class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"></video>`
-                  : `<img src="${escapeHtml(item.mediaUrl)}" alt="${escapeHtml(item.headline)}" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />`
+                  : `<img src="${escapeHtml(item.mediaUrl)}" alt="${escapeHtml(item.headline)}" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" onerror="handleDossierImgError(this, '${escapeHtml(item.subject)}');" />`
                 }
                 <div class="hidden w-full h-full px-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-slate-900 via-slate-950 to-amber-950/40">
                   <svg class="w-7 h-7 text-amber-400/80 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
