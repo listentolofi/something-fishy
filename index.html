@@ -3,20 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0B0F17" id="metaThemeColor" />
-  <meta name="description" content="Global anomaly & coincidence monitor featuring plain-English daily briefings, verified public records, and cross-domain pattern tracking." />
-  <title>SOMETHING FISHY — Daily Coincidence & Anomaly Monitor</title>
-
-  <!-- PWA Manifest for Android Packaging & Home Screen Install -->
-  <link rel="manifest" href="manifest.json" />
-
-  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <title>SOMETHING FISHY — Declassified & Forbidden Archive</title>
+  <meta name="theme-color" content="#0b0f17" />
+  <link rel="manifest" href="./manifest.json" />
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -26,1504 +19,973 @@
             sans: ['Inter', 'system-ui', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
-          colors: {
-            night: {
-              bg: '#0B0F17',
-              card: '#131926',
-              cardHover: '#182030',
-              border: '#1F293D',
-              subtle: '#1A2234',
-            },
-            paper: {
-              bg: '#F6F5F0',
-              card: '#FFFFFF',
-              cardHover: '#FCFBF8',
-              border: '#E5E2D9',
-              subtle: '#EFECE3',
-            }
-          }
-        }
-      }
+        },
+      },
     };
   </script>
-
   <style>
-    /* Smooth accordion transition for collapsible Receipts */
-    .receipts-panel {
-      display: grid;
-      grid-template-rows: 0fr;
-      transition: grid-template-rows 0.24s ease-out, opacity 0.2s ease-out;
-      opacity: 0;
+    body {
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
-    .receipts-panel.open {
-      grid-template-rows: 1fr;
-      opacity: 1;
+    .dossier-card {
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
-    .receipts-inner {
-      overflow: hidden;
+    .dossier-card:hover {
+      transform: translateY(-2px);
     }
-
-    /* Subtle pulse for live feed indicator */
-    @keyframes softPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.92); }
+    @keyframes subtlePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
     }
-    .live-dot {
-      animation: softPulse 2.4s infinite ease-in-out;
+    .pulse-dot {
+      animation: subtlePulse 2.4s infinite ease-in-out;
     }
   </style>
-
-  <!-- Immediate Theme Hydration to Prevent Flash of Wrong Theme -->
-  <script>
-    (function () {
-      try {
-        const saved = localStorage.getItem('sf_theme');
-        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-        const theme = saved || (prefersDark ? 'dark' : 'dark');
-        if (theme === 'dark') {
-          document.documentElement.classList.add('dark');
-        } else {
-          document.documentElement.classList.remove('dark');
-        }
-      } catch (e) {
-        document.documentElement.classList.add('dark');
-      }
-    })();
-  </script>
 </head>
+<body class="bg-[#f4f4f0] text-slate-900 dark:bg-[#0b0f17] dark:text-slate-100 min-h-screen flex flex-col antialiased selection:bg-amber-500/30">
 
-<body class="bg-paper-bg text-gray-900 dark:bg-night-bg dark:text-slate-100 font-sans antialiased transition-colors duration-200 selection:bg-amber-500/30 selection:text-amber-200">
-
-  <!-- ==================== CLEAN EDITORIAL HEADER ==================== -->
-  <header class="sticky top-0 z-30 backdrop-blur-md bg-paper-bg/90 dark:bg-night-bg/90 border-b border-paper-border dark:border-night-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
-      
-      <!-- Left: Brand Identity + Live Status Pill -->
-      <div class="flex items-center gap-3 min-w-0">
-        <button onclick="resetAllFilters()" class="flex items-center gap-2.5 text-left group focus:outline-none">
-          <span class="w-9 h-9 rounded-xl bg-amber-500/15 dark:bg-amber-400/15 border border-amber-500/30 flex items-center justify-center text-amber-600 dark:text-amber-400 shrink-0 group-hover:scale-105 transition-transform">
-            <!-- Minimal Investigative Eye Mark -->
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+  <!-- TOP INVESTIGATIVE HEADER -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/90 dark:border-slate-800/90 bg-[#f4f4f0]/95 dark:bg-[#0b0f17]/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        
+        <!-- Brand Identity & 1-Liner -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/40 flex items-center justify-center shrink-0 mt-0.5 sm:mt-0">
+            <svg class="w-5 h-5 text-amber-600 dark:text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 2.54 7 6-.94 3.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/>
+              <path d="M18 12v.5"/>
+              <path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/>
+              <path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/>
             </svg>
-          </span>
-          <div>
-            <span class="block font-extrabold tracking-tight text-lg sm:text-xl leading-none text-gray-900 dark:text-white">
-              SOMETHING FISHY
-            </span>
-            <span class="block text-[11px] sm:text-xs font-medium text-gray-600 dark:text-slate-300 mt-0.5 truncate">
-              Daily news that smells fishy — backed by receipts.
-            </span>
-            <span id="feedStatusText" class="block font-mono text-[9px] sm:text-[10px] tracking-wider uppercase text-gray-400 dark:text-slate-500 mt-0.5 truncate">
-              <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 live-dot mr-1 align-middle"></span>
-              SYNCING BRIEFING...
-            </span>
           </div>
-        </button>
+          <div>
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <h1 class="text-lg sm:text-xl font-extrabold tracking-tight uppercase">
+                SOMETHING <span class="text-amber-600 dark:text-amber-400">FISHY</span>
+              </h1>
+              <span id="feedStatusBadge" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 pulse-dot"></span>
+                ARCHIVE // CURATED + LIVE FOIA
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 font-medium mt-0.5">
+              Declassified files, forbidden archives &amp; unexplained anomalies — backed by receipts.
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary Action Controls -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <!-- Today's Fishiest Leaderboard Toggle -->
+          <button
+            id="fishiestBtn"
+            onclick="toggleFishiestMode()"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition-all bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-amber-500/60"
+            title="Sort and highlight highest-scoring anomalies"
+          >
+            <span>🔥</span>
+            <span>Today's Fishiest</span>
+          </button>
+
+          <!-- Cross-Vault Connect Dots Board -->
+          <button
+            id="boardBtn"
+            onclick="openBoardModal()"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition-all bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-amber-500/60"
+            title="Pin 2–3 files to cross-reference hidden links"
+          >
+            <svg class="w-3.5 h-3.5 text-amber-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><circle cx="18" cy="6" r="3"/>
+              <path d="M8.59 7.41 15.42 16.59"/><path d="M15.41 7.41 8.59 16.59"/>
+            </svg>
+            <span>Connect Dots</span>
+            <span id="pinCountBadge" class="px-1.5 py-0.2 rounded-md text-[10px] font-mono bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">0/3</span>
+          </button>
+
+          <!-- + Log Sighting -->
+          <button
+            onclick="openLogModal()"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-sm transition-all"
+          >
+            <span>+ Log Sighting</span>
+          </button>
+
+          <!-- How It Works (?) -->
+          <button
+            onclick="openHelpModal()"
+            aria-label="How Something Fishy works"
+            title="How It Works"
+            class="p-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-amber-500/60 transition-colors"
+          >
+            <span class="font-mono text-xs font-bold px-1">?</span>
+          </button>
+
+          <!-- Dark / Light Mode Toggle -->
+          <button
+            id="themeToggleBtn"
+            onclick="toggleTheme()"
+            aria-label="Toggle Dark or Light Mode"
+            title="Switch Dark / Light Mode"
+            class="p-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-amber-500/60 transition-colors"
+          >
+            <svg id="sunIcon" class="w-4 h-4 hidden dark:block text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg id="moonIcon" class="w-4 h-4 block dark:hidden text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+        </div>
       </div>
 
-      <!-- Right: Primary Action Controls -->
-      <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+      <!-- FILTER & GLOBAL LENS BAR -->
+      <div class="mt-3 pt-3 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
         
-        <!-- Today's Fishiest Leaderboard Toggle -->
-        <button id="todaysFishiestBtn" onclick="toggleTodaysFishiest()"
-          class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border transition-all duration-150
-                 bg-amber-500/10 text-amber-700 border-amber-500/30 hover:bg-amber-500/20
-                 dark:bg-amber-400/10 dark:text-amber-300 dark:border-amber-400/30 dark:hover:bg-amber-400/20">
-          <span aria-hidden="true">🔥</span>
-          <span>Today's Fishiest</span>
-        </button>
+        <!-- Left: Topics Dropdown, Region Dropdown & Search -->
+        <div class="flex flex-wrap sm:flex-nowrap items-center gap-2 flex-1">
+          <!-- Topics (6 Core Vaults) -->
+          <select
+            id="topicFilter"
+            onchange="applyFilters()"
+            aria-label="Filter by Vault Topic"
+            class="w-full sm:w-auto px-3 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 focus:outline-none focus:border-amber-500"
+          >
+            <option value="ALL">Topics (All 6 Vaults)</option>
+            <option value="BLACK VAULTS & SECRET BASES">BLACK VAULTS &amp; SECRET BASES</option>
+            <option value="UAPs, APOLLO & OFF-WORLD">UAPs, APOLLO &amp; OFF-WORLD</option>
+            <option value="ANCIENT MYSTERIES & LOST ORIGINS">ANCIENT MYSTERIES &amp; LOST ORIGINS</option>
+            <option value="BLACK OPS, MIND CONTROL & SOCIETIES">BLACK OPS, MIND CONTROL &amp; SOCIETIES</option>
+            <option value="PHYSICS, CERN & TEMPORAL ANOMALIES">PHYSICS, CERN &amp; TEMPORAL ANOMALIES</option>
+            <option value="EARTH PARADIGMS & COSMOLOGY">EARTH PARADIGMS &amp; COSMOLOGY</option>
+          </select>
 
-        <!-- Red-String Connect the Dots Counter Button -->
-        <button id="connectDotsHeaderBtn" onclick="openBoardModal()"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-all
-                 bg-white text-gray-700 border-paper-border hover:bg-paper-subtle
-                 dark:bg-night-card dark:text-slate-200 dark:border-night-border dark:hover:bg-night-subtle"
-          title="Pin 2–3 cards to uncover cross-story overlaps">
-          <svg class="w-4 h-4 text-rose-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
-          </svg>
-          <span class="hidden md:inline">Connect Dots</span>
-          <span id="pinnedCountBadge" class="font-mono text-xs px-1.5 py-0.5 rounded-md bg-rose-500/15 text-rose-600 dark:text-rose-400 font-bold">0</span>
-        </button>
+          <!-- Region Dropdown -->
+          <select
+            id="regionFilter"
+            onchange="applyFilters()"
+            aria-label="Filter by Region"
+            class="w-full sm:w-auto px-3 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 focus:outline-none focus:border-amber-500"
+          >
+            <option value="ALL">ALL REGIONS</option>
+            <option value="AMERICAS">AMERICAS</option>
+            <option value="EUROPE">EUROPE</option>
+            <option value="MIDDLE EAST & AFRICA">MIDDLE EAST &amp; AFRICA</option>
+            <option value="ASIA-PACIFIC">ASIA-PACIFIC</option>
+            <option value="GLOBAL / ORBITAL">GLOBAL / ORBITAL</option>
+          </select>
 
-        <!-- + Log Sighting Button -->
-        <button onclick="openSubmitModal()"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors
-                 bg-gray-900 text-white hover:bg-gray-800
-                 dark:bg-slate-100 dark:text-night-bg dark:hover:bg-white">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
-          </svg>
-          <span class="hidden sm:inline">Log Sighting</span>
-        </button>
+          <!-- Search Input -->
+          <div class="relative flex-1 min-w-[180px]">
+            <svg class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input
+              id="searchInput"
+              type="text"
+              oninput="applyFilters()"
+              placeholder="Search Area 51, Iraq, Grand Canyon, Giants, CERN, Chronovisor..."
+              class="w-full pl-8 pr-3 py-2 rounded-xl text-xs bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:border-amber-500"
+            />
+          </div>
+        </div>
 
-        <!-- How It Works (?) Help Button -->
-        <button onclick="openModal('howItWorksModal')" aria-label="How Something Fishy Works" title="How It Works"
-          class="p-2.5 rounded-xl border transition-colors
-                 bg-white text-gray-700 border-paper-border hover:bg-paper-subtle
-                 dark:bg-night-card dark:text-slate-200 dark:border-night-border dark:hover:bg-night-subtle">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
-          </svg>
-        </button>
-
-        <!-- Dark / Light Mode Sun/Moon Toggle -->
-        <button id="themeToggleBtn" onclick="toggleTheme()" aria-label="Toggle Dark or Light Mode"
-          class="p-2.5 rounded-xl border transition-colors
-                 bg-white text-gray-700 border-paper-border hover:bg-paper-subtle
-                 dark:bg-night-card dark:text-slate-200 dark:border-night-border dark:hover:bg-night-subtle">
-          <!-- Sun Icon (shown in Dark Mode) -->
-          <svg id="iconSun" class="w-4 h-4 hidden dark:block text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
-          </svg>
-          <!-- Moon Icon (shown in Light Mode) -->
-          <svg id="iconMoon" class="w-4 h-4 block dark:hidden text-gray-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
-          </svg>
-        </button>
+        <!-- Right: Global Master Lens Toggle -->
+        <div class="flex items-center justify-between sm:justify-end gap-2 shrink-0">
+          <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+            READ ALL AS:
+          </span>
+          <div class="inline-flex rounded-xl p-1 bg-slate-200/80 dark:bg-slate-900 border border-slate-300/80 dark:border-slate-800">
+            <button
+              id="masterOfficialBtn"
+              onclick="setMasterLens('official')"
+              class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 shadow-sm"
+            >
+              The Press Release
+            </button>
+            <button
+              id="masterFishyBtn"
+              onclick="setMasterLens('fishy')"
+              class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
+            >
+              Why It's Fishy?
+            </button>
+          </div>
+        </div>
 
       </div>
     </div>
   </header>
 
-  <!-- ==================== SINGLE-ROW FILTER & LENS BAR ==================== -->
-  <section class="border-b border-paper-border dark:border-night-border bg-paper-bg/60 dark:bg-night-bg/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-      
-      <!-- Left: Clean Dropdown Filters (Subject/Topic + Region) & Search -->
-      <div class="flex flex-wrap sm:flex-nowrap items-center gap-2.5 flex-1">
-        
-        <!-- Subject / Topic Dropdown -->
-        <div class="relative">
-          <select id="categorySelect" onchange="selectCategory(this.value)" aria-label="Filter by Topic"
-            class="appearance-none pl-3.5 pr-8 py-2 rounded-xl text-xs font-semibold border cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500/40
-                   bg-white text-gray-800 border-paper-border
-                   dark:bg-night-card dark:text-slate-100 dark:border-night-border">
-            <!-- Populated dynamically via JS -->
-          </select>
-          <svg class="w-3.5 h-3.5 text-gray-400 pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-          </svg>
-        </div>
-
-        <!-- Region Dropdown -->
-        <div class="relative">
-          <select id="regionSelect" onchange="handleRegionChange(this.value)" aria-label="Filter by Region"
-            class="appearance-none pl-3.5 pr-8 py-2 rounded-xl text-xs font-medium border cursor-pointer focus:outline-none focus:ring-2 focus:ring-amber-500/40
-                   bg-white text-gray-700 border-paper-border
-                   dark:bg-night-card dark:text-slate-200 dark:border-night-border">
-            <option value="ALL">All Regions</option>
-            <option value="ASIA-PACIFIC">Asia-Pacific</option>
-            <option value="MIDDLE EAST & AFRICA">Middle East & Africa</option>
-            <option value="EUROPE">Europe</option>
-            <option value="AMERICAS">Americas</option>
-            <option value="GLOBAL / ORBITAL">Global / Orbital</option>
-          </select>
-          <svg class="w-3.5 h-3.5 text-gray-400 pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-          </svg>
-        </div>
-
-        <!-- Search Input -->
-        <div class="relative flex-1 sm:max-w-xs">
-          <svg class="w-3.5 h-3.5 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
-          </svg>
-          <input id="searchInput" type="text" oninput="handleSearchInput(this.value)" placeholder="Search headlines..."
-            class="w-full pl-8 pr-3 py-2 rounded-xl text-xs border focus:outline-none focus:ring-2 focus:ring-amber-500/40
-                   bg-white text-gray-900 placeholder-gray-400 border-paper-border
-                   dark:bg-night-card dark:text-slate-100 dark:placeholder-slate-500 dark:border-night-border" />
-        </div>
-      </div>
-
-      <!-- Right: Compact Master Lens Toggle -->
-      <div class="flex items-center justify-end gap-2 shrink-0">
-        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-gray-400 dark:text-slate-500">
-          READ ALL AS:
-        </span>
-        <div class="inline-flex p-1 rounded-xl border bg-paper-subtle dark:bg-night-card border-paper-border dark:border-night-border shrink-0" role="group" aria-label="Master Reading Lens">
-          <button id="masterLensPress" onclick="setMasterLens('press')"
-            class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all">
-            The Press Release
-          </button>
-          <button id="masterLensFishy" onclick="setMasterLens('fishy')"
-            class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all">
-            Why It's Fishy?
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==================== MAIN CONTENT FEED ==================== -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
-
-    <!-- Dismissible Banner for "Today's Fishiest" Leaderboard Mode -->
-    <div id="todaysFishiestBanner" class="hidden mb-6 p-4 sm:px-6 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-3
-         bg-amber-50/90 border-amber-300/80 text-amber-950
-         dark:bg-amber-500/10 dark:border-amber-400/30 dark:text-amber-100">
-      <div class="flex items-center gap-3">
-        <span class="text-xl" aria-hidden="true">🔥</span>
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    
+    <!-- Fishiest Files Active Banner -->
+    <div id="fishiestBanner" class="hidden mb-5 p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="text-lg">🔥</span>
         <div>
-          <p class="font-bold text-sm sm:text-base tracking-tight">
-            TODAY'S FISHIEST RANKING — <span id="fishiestDateLabel" class="font-mono">LATEST DISPATCHES</span>
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+            Today's Fishiest Leaderboard Active
           </p>
-          <p id="fishiestSubLabel" class="text-xs text-amber-800 dark:text-amber-300/80 mt-0.5">
-            Sorted highest to lowest by overall coincidence score.
+          <p class="text-xs text-slate-600 dark:text-slate-300">
+            Ranking all matching archive &amp; FOIA files from highest to lowest anomaly rating. Click any Fishy score pill to inspect the 4-factor audit.
           </p>
         </div>
       </div>
-      <button onclick="toggleTodaysFishiest()"
-        class="self-start sm:self-center inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors
-               bg-white/80 hover:bg-white border-amber-300 text-amber-900
-               dark:bg-night-bg/60 dark:hover:bg-night-bg dark:border-amber-400/30 dark:text-amber-200">
-        <span>Exit Ranking</span>
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
+      <button onclick="toggleFishiestMode()" class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-500/20 hover:bg-amber-500/30 text-amber-800 dark:text-amber-300 shrink-0">
+        Exit Ranking
       </button>
     </div>
 
-    <!-- Feed Summary Subheader -->
-    <div class="flex items-center justify-between mb-5 text-xs text-gray-500 dark:text-slate-400">
-      <p id="resultsCounter" class="font-mono uppercase tracking-wider">Showing dispatches</p>
-      <button id="clearFiltersBtn" onclick="resetAllFilters()" class="hidden text-amber-600 dark:text-amber-400 hover:underline font-medium">
-        Reset filters
+    <!-- Active Results Counter -->
+    <div class="flex items-center justify-between mb-4 text-xs text-slate-500 dark:text-slate-400 font-mono">
+      <span id="resultsCounter">SHOWING 17 DECLASSIFIED &amp; ARCHIVE DOSSIERS</span>
+      <button id="resetFiltersBtn" onclick="resetAllFilters()" class="hidden text-amber-600 dark:text-amber-400 hover:underline font-semibold">
+        Reset Filters ↺
       </button>
     </div>
 
-    <!-- Spacious 2-Column Responsive Dossier Grid -->
-    <div id="dossierGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-      <!-- Cards rendered dynamically via JS -->
+    <!-- 2-COLUMN INVESTIGATIVE GRID -->
+    <div id="dossierGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <!-- Cards injected dynamically by JS -->
     </div>
 
-    <!-- Empty State -->
-    <div id="emptyState" class="hidden text-center py-16 px-4 rounded-2xl border border-dashed border-paper-border dark:border-night-border">
-      <p class="text-base font-semibold text-gray-800 dark:text-slate-200">No matching dispatches found.</p>
-      <p class="text-sm text-gray-500 dark:text-slate-400 mt-1">Try switching subjects, clearing your search query, or checking another region.</p>
-      <button onclick="resetAllFilters()" class="mt-4 px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-night-bg hover:bg-amber-400 transition-colors">
-        Show All Dispatches
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden text-center py-16 px-4 rounded-2xl border border-dashed border-slate-300 dark:border-slate-800 bg-white/50 dark:bg-slate-900/40">
+      <p class="text-base font-bold text-slate-800 dark:text-slate-200">No matching archive files found.</p>
+      <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Try clearing your search term or switching back to all 6 Vaults.</p>
+      <button onclick="resetAllFilters()" class="mt-4 px-4 py-2 rounded-xl text-xs font-semibold bg-amber-500 text-slate-950 hover:bg-amber-400">
+        Show All Archive Files
       </button>
     </div>
-
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 mt-6 border-t border-paper-border dark:border-night-border flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 dark:text-slate-400">
-    <p><strong class="text-gray-700 dark:text-slate-200">SOMETHING FISHY</strong> — Primary receipts paired with unvarnished pattern analysis.</p>
-    <div class="flex flex-wrap items-center gap-3 font-mono">
-      <span id="visitorCounterBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border bg-paper-card border-paper-border text-gray-700 dark:bg-night-card dark:border-night-border dark:text-slate-300">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-        <span>VISITS: --</span>
-      </span>
-      <span>PRIMARY SOURCES AUDITED • VERIFIED DISPATCHES</span>
+  <!-- FOOTER WITH LIVE VISITOR COUNTER -->
+  <footer class="border-t border-slate-200 dark:border-slate-800/90 bg-white/60 dark:bg-[#080b11] mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+      <div class="flex items-center gap-2 font-mono">
+        <span class="font-bold text-slate-700 dark:text-slate-300">SOMETHING FISHY</span>
+        <span>•</span>
+        <span>PRIMARY SOURCES AUDITED • VERIFIED DISPATCHES</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="visitorCounterPill" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-mono text-[11px] bg-slate-200/80 dark:bg-slate-900 border border-slate-300 dark:border-slate-800 text-slate-700 dark:text-slate-300">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+          <span>VISITS: <strong id="visitCountValue">...</strong></span>
+        </span>
+      </div>
     </div>
   </footer>
 
-  <!-- ==================== MODAL 1: FISHINESS BREAKDOWN ("WHY THIS SCORED SO HIGH") ==================== -->
-  <div id="scoreModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event, 'scoreModal')">
-    <div class="w-full max-w-lg rounded-2xl border p-6 sm:p-7 shadow-2xl bg-white border-paper-border dark:bg-night-card dark:border-night-border">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">
-            // WHY THIS SCORED SO HIGH //
-          </span>
-          <h3 id="scoreModalHeadline" class="text-lg font-bold text-gray-900 dark:text-white mt-1 leading-snug">
-            Headline
-          </h3>
+  <!-- MODAL 1: FISHINESS SCORE BREAKDOWN AUDIT -->
+  <div id="scoreModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, 'scoreModal')">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+        <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+          // WHY THIS SCORED SO HIGH //
+        </span>
+        <button onclick="closeModal('scoreModal')" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 text-lg leading-none">&times;</button>
+      </div>
+      <div class="mt-4">
+        <h3 id="scoreModalTitle" class="text-sm font-bold text-slate-900 dark:text-slate-100 leading-snug"></h3>
+        <div class="mt-3 p-3.5 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+          <div>
+            <p class="text-[10px] font-mono uppercase tracking-wider text-slate-500">OVERALL FISHINESS</p>
+            <p id="scoreModalTier" class="text-sm font-extrabold text-amber-600 dark:text-amber-400 mt-0.5"></p>
+          </div>
+          <div id="scoreModalBigNum" class="text-3xl font-mono font-extrabold text-slate-900 dark:text-white"></div>
         </div>
-        <button onclick="closeModal('scoreModal')" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 dark:hover:text-white">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
+
+        <div class="mt-4 space-y-3 text-xs">
+          <div>
+            <div class="flex justify-between font-semibold mb-1">
+              <span>DOESN'T MATCH THE PRESS RELEASE</span>
+              <span id="metricDeviationVal" class="font-mono"></span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <div id="metricDeviationBar" class="h-full bg-rose-500 rounded-full"></div>
+            </div>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">How sharply physical evidence, radar, or texts clash with the official narrative.</p>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-semibold mb-1">
+              <span>SUSPICIOUS TIMING</span>
+              <span id="metricTimingVal" class="font-mono"></span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <div id="metricTimingBar" class="h-full bg-amber-500 rounded-full"></div>
+            </div>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Occurred alongside sudden classification locks, treaty freezes, or program halts.</p>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-semibold mb-1">
+              <span>MULTIPLE RECEIPTS</span>
+              <span id="metricMultiVal" class="font-mono"></span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <div id="metricMultiBar" class="h-full bg-emerald-500 rounded-full"></div>
+            </div>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Backed by FOIA files, museum catalogs, peer-reviewed scans, or published literature.</p>
+          </div>
+
+          <div>
+            <div class="flex justify-between font-semibold mb-1">
+              <span>HIDDEN BEHIND CLOSED DOORS</span>
+              <span id="metricOpacityVal" class="font-mono"></span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <div id="metricOpacityBar" class="h-full bg-indigo-500 rounded-full"></div>
+            </div>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Key pages remain heavily redacted, sealed in vaults, or restricted from independent access.</p>
+          </div>
+        </div>
+      </div>
+      <div class="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center">
+        <span class="text-[10px] font-mono text-slate-400">HOW WE SCORE EVERY STORY</span>
+        <button onclick="closeModal('scoreModal')" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 dark:bg-slate-800 text-white hover:bg-slate-700">
+          Close Audit
         </button>
       </div>
+    </div>
+  </div>
 
-      <!-- Overall Fishiness Bar -->
-      <div class="mt-5 p-4 rounded-xl bg-paper-bg dark:bg-night-bg border border-paper-border dark:border-night-border flex items-center justify-between">
+  <!-- MODAL 2: CONNECT THE DOTS (CROSS-VAULT SYNTHESIS BOARD) -->
+  <div id="boardModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, 'boardModal')">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full p-5 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
         <div>
-          <span class="block font-mono text-[11px] uppercase tracking-wider text-gray-500 dark:text-slate-400">OVERALL FISHINESS</span>
-          <span id="scoreModalTierLabel" class="text-base font-extrabold text-rose-600 dark:text-rose-400">Really Fishy</span>
+          <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+            // CROSS-VAULT SYNTHESIS BOARD //
+          </span>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            Pin 2 or 3 files from any vault using the bookmark icon on cards to expose overlapping patterns.
+          </p>
         </div>
-        <span id="scoreModalBigNumber" class="font-mono text-3xl font-extrabold text-gray-900 dark:text-white">94%</span>
+        <button onclick="closeModal('boardModal')" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 text-lg leading-none">&times;</button>
       </div>
 
-      <!-- 4 Plain-English Criteria Bars -->
-      <div id="scoreModalMetrics" class="mt-5 space-y-4">
-        <!-- Populated by JS -->
+      <div id="pinnedListContainer" class="mt-4 space-y-2.5"></div>
+
+      <div id="synthesisOutputBox" class="hidden mt-4 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30">
+        <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400 mb-1.5">
+          INVESTIGATIVE OVERLAP BRIEF
+        </p>
+        <p id="synthesisOutputText" class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed"></p>
       </div>
 
-      <div class="mt-6 pt-4 border-t border-paper-border dark:border-night-border flex items-center justify-between text-[11px] font-mono text-gray-500 dark:text-slate-400">
-        <span>HOW WE SCORE EVERY STORY</span>
-        <button onclick="closeModal('scoreModal')" class="px-4 py-2 rounded-xl font-sans text-xs font-semibold bg-gray-900 text-white dark:bg-slate-100 dark:text-night-bg">
+      <div class="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+        <button onclick="clearPinnedDossiers()" class="px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">
+          Clear Board
+        </button>
+        <div class="flex items-center gap-2">
+          <button
+            id="synthesizeBtn"
+            onclick="synthesizeConnections()"
+            class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 disabled:opacity-40 disabled:cursor-not-allowed"
+          >
+            Synthesize Pattern
+          </button>
+          <button onclick="closeModal('boardModal')" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: + LOG SIGHTING / ARCHIVE TIP -->
+  <div id="logModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, 'logModal')">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-5 shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+            + LOG ARCHIVE FILE OR SIGHTING
+          </span>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
+            Saved privately to your local browser feed so your personal research stays intact.
+          </p>
+        </div>
+        <button onclick="closeModal('logModal')" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 text-lg leading-none">&times;</button>
+      </div>
+
+      <form id="sightingForm" onsubmit="submitSighting(event)" class="mt-4 space-y-3 text-xs">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Vault Topic</label>
+            <select id="logTopic" required class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700">
+              <option value="BLACK VAULTS & SECRET BASES">BLACK VAULTS &amp; SECRET BASES</option>
+              <option value="UAPs, APOLLO & OFF-WORLD">UAPs, APOLLO &amp; OFF-WORLD</option>
+              <option value="ANCIENT MYSTERIES & LOST ORIGINS">ANCIENT MYSTERIES &amp; LOST ORIGINS</option>
+              <option value="BLACK OPS, MIND CONTROL & SOCIETIES">BLACK OPS, MIND CONTROL &amp; SOCIETIES</option>
+              <option value="PHYSICS, CERN & TEMPORAL ANOMALIES">PHYSICS, CERN &amp; TEMPORAL ANOMALIES</option>
+              <option value="EARTH PARADIGMS & COSMOLOGY">EARTH PARADIGMS &amp; COSMOLOGY</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Region</label>
+            <select id="logRegion" required class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700">
+              <option value="AMERICAS">AMERICAS</option>
+              <option value="EUROPE">EUROPE</option>
+              <option value="MIDDLE EAST & AFRICA">MIDDLE EAST &amp; AFRICA</option>
+              <option value="ASIA-PACIFIC">ASIA-PACIFIC</option>
+              <option value="GLOBAL / ORBITAL">GLOBAL / ORBITAL</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Location / Archive Site</label>
+            <input id="logLocation" type="text" required placeholder="e.g., DULCE, NM / VATICAN ARCHIVE" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Fishiness Score (50–99%)</label>
+            <input id="logScore" type="number" min="50" max="99" value="88" required class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">Headline</label>
+          <input id="logHeadline" type="text" required placeholder="Punchy, factual summary of the anomaly..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">In Plain English (2 sentences max)</label>
+          <textarea id="logPlain" rows="2" required placeholder="Why does this matter to an everyday reader?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">The Press Release (Official Consensus)</label>
+          <textarea id="logOfficial" rows="2" required placeholder="What does the official government, scientific, or historical record claim?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
+        </div>
+
+        <div>
+          <label class="block font-semibold mb-1">Why It's Fishy? (Counter-Evidence / Motive)</label>
+          <textarea id="logFishy" rows="2" required placeholder="What contradicts the official line, remains redacted, or doesn't add up?" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700"></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Primary Receipt / Book Citation</label>
+            <input id="logCitation" type="text" required placeholder="e.g., CIA FOIA Doc #0001458 / Book Title" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Source URL</label>
+            <input id="logUrl" type="url" placeholder="https://www.cia.gov/readingroom/..." class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block font-semibold mb-1">Attributed Image/Video URL (Optional)</label>
+            <input id="logMediaUrl" type="url" placeholder="https://... (Public domain / CC only)" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+          <div>
+            <label class="block font-semibold mb-1">Media Attribution Credit (Optional)</label>
+            <input id="logMediaCredit" type="text" placeholder="e.g., NASA / Public Domain" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-300 dark:border-slate-700" />
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end gap-2">
+          <button type="button" onclick="closeModal('logModal')" class="px-3.5 py-2 rounded-xl font-semibold bg-slate-200 dark:bg-slate-800">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-xl font-bold bg-amber-500 hover:bg-amber-400 text-slate-950">Save to My Feed</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: HOW IT WORKS (?) -->
+  <div id="helpModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModalOnBackdrop(event, 'helpModal')">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-3">
+        <span class="font-mono text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+          // HOW SOMETHING FISHY WORKS //
+        </span>
+        <button onclick="closeModal('helpModal')" class="text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 text-lg leading-none">&times;</button>
+      </div>
+      <div class="mt-4 space-y-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+          <p class="font-bold text-slate-900 dark:text-white">1. Read the Plain-English Hook</p>
+          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Every file starts with a jargon-free summary of the core contradiction—from FOIA releases and CERN experiments to ancient megaliths, restricted caves, and secret bases.</p>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+          <p class="font-bold text-slate-900 dark:text-white">2. Flip "The Press Release" vs. "Why It's Fishy?"</p>
+          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Compare the official government/academic consensus side-by-side against the redacted gaps, anomalous readings, and counter-literature.</p>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+          <p class="font-bold text-slate-900 dark:text-white">3. Audit the Receipts &amp; Connect the Dots</p>
+          <p class="mt-0.5 text-slate-600 dark:text-slate-400">Expand <strong class="text-slate-800 dark:text-slate-200">Receipts ▾</strong> on any card to verify the FOIA catalog number, museum archive, or seminal book—or pin 2–3 cards to synthesize hidden connections.</p>
+        </div>
+      </div>
+      <div class="mt-5 pt-3 border-t border-slate-200 dark:border-slate-800 flex justify-end">
+        <button onclick="closeModal('helpModal')" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-amber-500 text-slate-950 hover:bg-amber-400">
           Got It
         </button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== MODAL 2: CONNECT THE DOTS BOARD ==================== -->
-  <div id="boardModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event, 'boardModal')">
-    <div class="w-full max-w-2xl rounded-2xl border p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto bg-white border-paper-border dark:bg-night-card dark:border-night-border">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-rose-600 dark:text-rose-400">
-            // CROSS-DOMAIN PATTERN BOARD //
-          </span>
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mt-1">Connect the Dots</h3>
-          <p class="text-xs text-gray-500 dark:text-slate-400 mt-0.5">Pin 2 or 3 dispatches using the bookmark icon on any card to uncover hidden overlaps.</p>
-        </div>
-        <button onclick="closeModal('boardModal')" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 dark:hover:text-white">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <!-- Pinned Items List -->
-      <div id="pinnedListContainer" class="mt-5 space-y-2.5">
-        <!-- Populated by JS -->
-      </div>
-
-      <!-- Synthesize Action & Output -->
-      <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
-        <button onclick="clearPinnedItems()" class="text-xs text-gray-500 hover:text-rose-500 dark:text-slate-400">
-          Clear all pins
-        </button>
-        <button id="synthesizeBtn" onclick="synthesizeConnection()"
-          class="px-4 py-2.5 rounded-xl text-xs font-bold bg-rose-600 text-white hover:bg-rose-500 disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
-          Synthesize Overlap Brief
-        </button>
-      </div>
-
-      <!-- Synthesis Result Box -->
-      <div id="synthesisResultBox" class="hidden mt-5 p-4 sm:p-5 rounded-xl border bg-rose-50/70 border-rose-200 dark:bg-rose-500/10 dark:border-rose-500/30">
-        <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-rose-600 dark:text-rose-400">PATTERN CORRELATION BRIEF</span>
-        <p id="synthesisOutputText" class="text-sm leading-relaxed text-gray-800 dark:text-slate-200 mt-2"></p>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== MODAL 3: + LOG SIGHTING ==================== -->
-  <div id="submitModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event, 'submitModal')">
-    <div class="w-full max-w-xl rounded-2xl border p-6 sm:p-7 shadow-2xl max-h-[90vh] overflow-y-auto bg-white border-paper-border dark:bg-night-card dark:border-night-border">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">
-            // PRIVATE BROWSER NOTE //
-          </span>
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mt-1">Log a New Sighting</h3>
-          <p class="text-xs text-gray-500 dark:text-slate-400 mt-0.5">Saved privately to your own device's feed (not broadcast publicly to other visitors).</p>
-        </div>
-        <button onclick="closeModal('submitModal')" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 dark:hover:text-white">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <form id="sightingForm" onsubmit="handleSightingSubmit(event)" class="mt-5 space-y-4">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Topic</label>
-            <select id="formSubject" required class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border">
-              <option value="POLITICS">POLITICS</option>
-              <option value="BUSINESS & FINANCE">BUSINESS & FINANCE</option>
-              <option value="SPORTS">SPORTS</option>
-              <option value="HEALTH & SCIENCE">HEALTH & SCIENCE</option>
-              <option value="HISTORY & ARCHAEOLOGY">HISTORY & ARCHAEOLOGY</option>
-              <option value="TECHNOLOGY">TECHNOLOGY</option>
-              <option value="EARTH & ENVIRONMENT">EARTH & ENVIRONMENT</option>
-              <option value="WORLD & ARCHIVES">WORLD & ARCHIVES</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Region</label>
-            <select id="formRegion" required class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border">
-              <option value="ASIA-PACIFIC">ASIA-PACIFIC</option>
-              <option value="AMERICAS">AMERICAS</option>
-              <option value="EUROPE">EUROPE</option>
-              <option value="MIDDLE EAST & AFRICA">MIDDLE EAST & AFRICA</option>
-              <option value="GLOBAL / ORBITAL">GLOBAL / ORBITAL</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Punchy Headline</label>
-          <input id="formHeadline" type="text" required placeholder="e.g. Regulatory Filing Quietly Drops Before Friday Market Close"
-            class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border" />
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">In Plain English (2-line summary)</label>
-          <textarea id="formPlainEnglish" rows="2" required placeholder="Explain what happened in everyday words with zero jargon..."
-            class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border"></textarea>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">The Press Release (Verified Official Story)</label>
-          <textarea id="formPressRelease" rows="2" required placeholder="Summarize the official statement or public filing..."
-            class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border"></textarea>
-        </div>
-
-        <div>
-          <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Why It's Fishy? (The Real Motive / Takeaway)</label>
-          <textarea id="formWhyFishy" rows="2" required placeholder="Spell out who profits, what clashes with the data, or why the timing smells off..."
-            class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border"></textarea>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Primary Receipt / Source Name</label>
-            <input id="formCitation" type="text" required placeholder="e.g. SEC Form 8-K / DOJ Docket"
-              class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Source URL</label>
-            <input id="formUrl" type="url" required placeholder="https://..."
-              class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border" />
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Attributed Photo/Video URL (Optional)</label>
-            <input id="formMediaUrl" type="url" placeholder="https://... (Public Domain / CC only)"
-              class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1 text-gray-700 dark:text-slate-300">Media Attribution / Credit</label>
-            <input id="formMediaCredit" type="text" placeholder="e.g. U.S. DoD Public Domain"
-              class="w-full px-3 py-2 rounded-xl text-xs border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border" />
-          </div>
-        </div>
-
-        <div>
-          <div class="flex justify-between text-xs font-semibold mb-1">
-            <label class="text-gray-700 dark:text-slate-300">Fishiness Score</label>
-            <span id="formScorePreview" class="font-mono text-amber-600 dark:text-amber-400">84% — Pretty Fishy</span>
-          </div>
-          <input id="formScore" type="range" min="40" max="98" value="84" oninput="updateScoreSliderLabel(this.value)"
-            class="w-full accent-amber-500 cursor-pointer" />
-        </div>
-
-        <div class="pt-2 flex justify-end gap-2">
-          <button type="button" onclick="closeModal('submitModal')" class="px-4 py-2 rounded-xl text-xs font-semibold border border-paper-border dark:border-night-border">
-            Cancel
-          </button>
-          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-night-bg hover:bg-amber-400 transition-colors">
-            Save to My Feed
-          </button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- ==================== MODAL 4: HOW IT WORKS (3-STEP ORIENTATION) ==================== -->
-  <div id="howItWorksModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm" onclick="closeModalOnBackdrop(event, 'howItWorksModal')">
-    <div class="w-full max-w-lg rounded-2xl border p-6 sm:p-7 shadow-2xl bg-white border-paper-border dark:bg-night-card dark:border-night-border">
-      <div class="flex items-start justify-between gap-4">
-        <div>
-          <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-amber-600 dark:text-amber-400">
-            // QUICK GUIDE //
-          </span>
-          <h3 class="text-xl font-bold text-gray-900 dark:text-white mt-1">How Something Fishy Works</h3>
-          <p class="text-xs text-gray-500 dark:text-slate-400 mt-0.5">Daily news that smells fishy — backed by receipts.</p>
-        </div>
-        <button onclick="closeModal('howItWorksModal')" class="p-1.5 rounded-lg text-gray-400 hover:text-gray-700 dark:hover:text-white">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <div class="mt-5 space-y-3.5 text-xs">
-        <div class="p-3.5 rounded-xl border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border">
-          <p class="font-bold text-gray-900 dark:text-white">1. Read "In Plain English" First</p>
-          <p class="text-gray-600 dark:text-slate-400 mt-1 leading-relaxed">Every headline gets translated into 2 everyday sentences with zero Wall Street, legal, or academic jargon.</p>
-        </div>
-        <div class="p-3.5 rounded-xl border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border">
-          <p class="font-bold text-gray-900 dark:text-white">2. Compare "The Press Release" vs. "Why It's Fishy?"</p>
-          <p class="text-gray-600 dark:text-slate-400 mt-1 leading-relaxed">Switch tabs on any card (or use <strong class="text-gray-800 dark:text-slate-200">READ ALL AS</strong> at the top) to weigh the official story against who actually profits or what doesn't add up.</p>
-        </div>
-        <div class="p-3.5 rounded-xl border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border">
-          <p class="font-bold text-gray-900 dark:text-white">3. Audit the Receipts & Connect the Dots</p>
-          <p class="text-gray-600 dark:text-slate-400 mt-1 leading-relaxed">Tap <strong class="text-gray-800 dark:text-slate-200">Receipts ▾</strong> on any card to inspect the primary filing/DOI link, or bookmark 2–3 cards to generate a cross-story overlap brief.</p>
-        </div>
-      </div>
-
-      <div class="mt-6 flex justify-end">
-        <button onclick="closeModal('howItWorksModal')" class="px-4 py-2 rounded-xl text-xs font-bold bg-gray-900 text-white dark:bg-slate-100 dark:text-night-bg">
-          Start Reading
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== TOAST NOTIFICATION ==================== -->
-  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl shadow-xl border text-xs font-semibold
-       bg-gray-900 text-white border-gray-700
-       dark:bg-slate-100 dark:text-night-bg dark:border-slate-300">
-    <span id="toastMessage">Action completed</span>
-  </div>
-
-  <!-- ==================== APPLICATION LOGIC ==================== -->
+  <!-- APPLICATION LOGIC & 17 FOUNDATIONAL ARCHIVE DOSSIERS -->
   <script>
-    // 1. SUBJECTS / CLASSIFICATIONS LIST
-    const CATEGORIES = [
-      'ALL DISPATCHES',
-      'POLITICS',
-      'BUSINESS & FINANCE',
-      'SPORTS',
-      'HEALTH & SCIENCE',
-      'HISTORY & ARCHAEOLOGY',
-      'TECHNOLOGY',
-      'EARTH & ENVIRONMENT',
-      'WORLD & ARCHIVES'
-    ];
-
-    // 2. VERIFIABLE BASELINE DOSSIERS (Real Receipts, Zero Placeholder Fluff)
-    const BASELINE_DOSSIERS = [
-      {
-        id: 'sf-01',
-        date: 'NOV 25, 2026',
-        region: 'AMERICAS',
-        location: 'PENTAGON / CENTCOM',
-        subject: 'TECHNOLOGY',
-        coincidenceLevel: 94,
-        breakdown: { deviation: 96, timing: 91, multiSource: 95, opacity: 94 },
-        evidenceGrade: 'Declassified Gov File',
-        citationSource: 'U.S. Dept. of Defense UAP Release Batch 8 (Article 4655441)',
-        sourceUrl: 'https://www.war.gov/ufo',
-        mediaType: 'image',
-        mediaUrl: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80',
-        mediaCredit: 'NASA / Public Domain Orbital Telemetry Archive (Illustrative Sensor Horizon)',
-        headline: 'Pentagon Drops 40 Declassified UAP Files Including Mach 2.5 Radar Tracks at 70,000 Feet',
-        plainEnglish: 'The U.S. military quietly published 40 declassified UFO documents and 3 sensor videos—including radar tracking an object flying twice the speed of sound with no wings or exhaust.',
-        publicRecord: 'Under a 2026 transparency directive, the Pentagon released Batch 8 containing 40 PDF records, 3 infrared videos, and civil air-surveillance radar logs recording 8 detections over 84 seconds at up to 70,000 feet.',
-        altHypothesis: 'By releasing decades-old radar logs alongside contractor blueprints for unbuilt storage vaults, officials satisfy transparency mandates while keeping current next-generation propulsion programs completely off the books.'
+    // Vault-matched archival fallback photos (100% Wikimedia Commons / NASA Public Domain & CC-BY)
+    const vaultFallbackMedia = {
+      "UAPs, APOLLO & OFF-WORLD": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/800px-Aldrin_Apollo_11_original.jpg",
+        mediaCredit: "Source: NASA / Neil Armstrong (Public Domain)"
       },
-      {
-        id: 'sf-11',
-        date: 'NOV 25, 2026',
-        region: 'AMERICAS',
-        location: 'WASHINGTON D.C. / CAPITOL HILL',
-        subject: 'POLITICS',
-        coincidenceLevel: 93,
-        breakdown: { deviation: 91, timing: 96, multiSource: 93, opacity: 92 },
-        evidenceGrade: 'Regulatory / Market Data',
-        citationSource: 'U.S. Senate Periodic Transaction Reports (STOCK Act Filings) & House Clerk Disclosures',
-        sourceUrl: 'https://efdsearch.senate.gov',
-        headline: 'Lawmakers on Armed Services & Tech Committees Buy Defense & AI Stocks Days Before Closed-Door Contract Votes',
-        plainEnglish: 'Mandatory federal disclosures show members of key oversight committees bought shares in defense and semiconductor contractors right before private briefings and billion-dollar funding votes.',
-        publicRecord: 'Mandatory STOCK Act Periodic Transaction Reports filed with the U.S. Senate and House Clerk document equity purchases in defense aerospace and semiconductor firms ahead of committee markups and federal procurement awards.',
-        altHypothesis: 'Even when filings arrive weeks later with minor late fees, lawmakers sitting inside classified intelligence and appropriations briefings trade with a structural information advantage that would land ordinary citizens in prison.'
+      "BLACK VAULTS & SECRET BASES": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Groom_Lake_2018_Planet.jpg/800px-Groom_Lake_2018_Planet.jpg",
+        mediaCredit: "Source: Planet Labs / Wikimedia Commons (CC BY-SA 4.0)"
       },
-      {
-        id: 'sf-02',
-        date: 'NOV 25, 2026',
-        region: 'AMERICAS',
-        location: 'NEW YORK / CHICAGO COMEX',
-        subject: 'BUSINESS & FINANCE',
-        coincidenceLevel: 91,
-        breakdown: { deviation: 89, timing: 94, multiSource: 92, opacity: 89 },
-        evidenceGrade: 'Regulatory / Market Data',
-        citationSource: 'CFTC Commitments of Traders & World Gold Council Reserve Data',
-        sourceUrl: 'https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm',
-        headline: 'Gold Futures Crash in Thin Overnight Trading While Central Banks Quietly Buy Record Physical Bars',
-        plainEnglish: 'Paper gold prices suddenly plunged during low-volume overnight hours even though central banks around the world were buying physical gold at the fastest pace in decades.',
-        publicRecord: 'CFTC Commitments of Traders filings and World Gold Council reserve disclosures document heavy institutional short contracts placed during off-peak futures sessions alongside sustained sovereign bullion accumulation.',
-        altHypothesis: 'Dumping massive paper contracts during illiquid overnight windows triggers stop-loss cascades that suppress spot prices, allowing institutional desks and central banks to accumulate physical bullion at a discount.'
+      "ANCIENT MYSTERIES & LOST ORIGINS": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kheops-Pyramid.jpg/800px-Kheops-Pyramid.jpg",
+        mediaCredit: "Source: Wikimedia Commons (CC BY 2.5)"
       },
-      {
-        id: 'sf-03',
-        date: 'NOV 24, 2026',
-        region: 'AMERICAS',
-        location: 'BROOKLYN / NBA LEAGUE OFFICE',
-        subject: 'SPORTS',
-        coincidenceLevel: 92,
-        breakdown: { deviation: 90, timing: 95, multiSource: 94, opacity: 89 },
-        evidenceGrade: 'Regulatory / Market Data',
-        citationSource: 'U.S. DOJ Eastern District of New York Indictment & NBA Integrity Investigation',
-        sourceUrl: 'https://www.justice.gov/usao-edny',
-        headline: 'Heavy "Under" Bets Flood Sportsbooks Minutes Before Star Player Exits With Sudden Illness',
-        plainEnglish: 'Bettors placed unusually large wagers that a basketball player would score almost zero points—just minutes before he checked out of the game claiming sudden illness.',
-        publicRecord: 'Federal indictments filed by the U.S. Attorney for the Eastern District of New York and NBA league integrity audits confirmed irregular prop-betting spikes tied to non-public player health disclosures.',
-        altHypothesis: 'Legalized player-prop micro-bets turned single injuries and early benchings into instant insider-trading payouts, exposing how easily tipsters monetize locker-room information before official injury reports update.'
+      "PHYSICS, CERN & TEMPORAL ANOMALIES": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
+        mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)"
       },
-      {
-        id: 'sf-04',
-        date: 'NOV 24, 2026',
-        region: 'EUROPE',
-        location: 'GENEVA / PEER-REVIEW ARCHIVES',
-        subject: 'HEALTH & SCIENCE',
-        coincidenceLevel: 88,
-        breakdown: { deviation: 87, timing: 85, multiSource: 91, opacity: 89 },
-        evidenceGrade: 'Peer-Reviewed DOI',
-        citationSource: 'Retraction Watch Database & Journal Editorial Correction Notices (NIH/ORI)',
-        sourceUrl: 'https://retractionwatch.com',
-        headline: 'Foundational Alzheimer’s & Neuro-Drug Papers Retracted After 15 Years of Altered Western Blot Images',
-        plainEnglish: 'Major brain-disease studies cited thousands of times were quietly retracted after independent image sleuths proved key lab photos were duplicated and edited—after billions were spent chasing that theory.',
-        publicRecord: 'Institutional misconduct findings published by the U.S. Office of Research Integrity (ORI) and peer-reviewed journal retraction notices confirmed manipulated image panels across multiple high-citation neurology papers.',
-        altHypothesis: 'Once billions in pharma grants and patent pipelines lock onto a single flagship hypothesis, journals and funding boards stall misconduct reviews for years to protect institutional prestige and stock valuations.'
+      "BLACK OPS, MIND CONTROL & SOCIETIES": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Declassified_CIA_document.jpg/800px-Declassified_CIA_document.jpg",
+        mediaCredit: "Source: CIA FOIA Electronic Reading Room (Public Domain)"
       },
-      {
-        id: 'sf-05',
-        date: 'NOV 23, 2026',
-        region: 'ASIA-PACIFIC',
-        location: 'GUANGXI, SOUTHERN CHINA',
-        subject: 'HISTORY & ARCHAEOLOGY',
-        coincidenceLevel: 86,
-        breakdown: { deviation: 92, timing: 78, multiSource: 89, opacity: 85 },
-        evidenceGrade: 'Peer-Reviewed DOI',
-        citationSource: 'Nature (K.E. Westaway et al., DOI: 10.1038/s41586-026-11155-6)',
-        sourceUrl: 'https://doi.org/10.1038/s41586-026-11155-6',
-        mediaType: 'image',
-        mediaUrl: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80',
-        mediaCredit: 'Karst Limestone Cavern System (Open Archive / CC0)',
-        headline: 'Cave Teeth in Southern China Prove Ancient Human Relatives Survived 200,000 Years Longer Than Textbooks Claim',
-        plainEnglish: 'Fossil teeth found in Chinese caves prove our ancient cousins lived in deep rainforests 200,000 years after science textbooks insisted they had already gone extinct.',
-        publicRecord: 'Two peer-reviewed studies in Nature dating eight Homo erectus teeth from Guangxi’s Naxian and Baxian caves established survival in subtropical forests far later than the accepted extinction timeline.',
-        altHypothesis: 'Textbook human timelines routinely treat unexcavated tropical regions as empty voids—meaning entire chapters of prehistory remain missing simply because jungle humidity destroys paper trails while preserving stone and bone.'
-      },
-      {
-        id: 'sf-12',
-        date: 'NOV 25, 2026',
-        region: 'EUROPE',
-        location: 'BRUSSELS / EU PARLIAMENT',
-        subject: 'POLITICS',
-        coincidenceLevel: 86,
-        breakdown: { deviation: 84, timing: 89, multiSource: 87, opacity: 84 },
-        evidenceGrade: 'Declassified Gov File',
-        citationSource: 'EU Transparency Register & European Ombudsman Procurement Inquiry',
-        sourceUrl: 'https://transparency-register.europa.eu',
-        headline: 'Hundreds of Unlogged Lobbying Meetings Preceded Late-Night Revisions to Critical Infrastructure & Trade Rules',
-        plainEnglish: 'An EU watchdog audit revealed that key amendments watering down cross-border infrastructure and energy rules mirrored talking points from unregistered industry meetings.',
-        publicRecord: 'Records from the EU Transparency Register and European Ombudsman inquiries documented non-public meetings between corporate trade associations and legislative rapporteurs prior to late-stage committee amendments.',
-        altHypothesis: 'When sweeping geopolitical trade and energy directives get rewritten behind closed doors right before midnight votes, voters only see the polished press release while multinational lobbyists draft the actual footnotes.'
-      },
-      {
-        id: 'sf-06',
-        date: 'NOV 23, 2026',
-        region: 'EUROPE',
-        location: 'LONDON / PREMIER LEAGUE',
-        subject: 'SPORTS',
-        coincidenceLevel: 82,
-        breakdown: { deviation: 80, timing: 84, multiSource: 85, opacity: 79 },
-        evidenceGrade: 'Telemetry / Sensor Log',
-        citationSource: 'Premier League Key Match Incidents (KMI) Panel & PGMOL Audio Releases',
-        sourceUrl: 'https://www.premierleague.com',
-        headline: 'Released VAR Referee Audio Reveals Officials Rushed Crucial Offside & Penalty Calls to Avoid Restart Delays',
-        plainEnglish: 'Newly released referee microphone recordings caught video officials rushing through game-deciding calls because they were worried about slowing down the live TV broadcast.',
-        publicRecord: 'Official match audio released by PGMOL and audited by the Premier League Key Match Incidents Panel confirmed communication breakdowns where video officials prioritized broadcast restart speed over verifying on-field rulings.',
-        altHypothesis: 'Live television broadcast windows and global betting-market uptime quietly dictate how long video reviews are allowed to run, turning "objective" replay tech into a stopwatch compromise.'
-      },
-      {
-        id: 'sf-07',
-        date: 'NOV 22, 2026',
-        region: 'AMERICAS',
-        location: 'SANTA CLARA / SEC EDGAR',
-        subject: 'BUSINESS & FINANCE',
-        coincidenceLevel: 85,
-        breakdown: { deviation: 83, timing: 88, multiSource: 86, opacity: 83 },
-        evidenceGrade: 'Regulatory / Market Data',
-        citationSource: 'U.S. SEC Form 10-Q Related-Party & Vendor Financing Disclosures',
-        sourceUrl: 'https://www.sec.gov/edgar/searchedgar/companysearch',
-        headline: 'AI Chipmakers Invest Billions Into Cloud Startups That Immediately Spend the Cash Buying Those Same Chips',
-        plainEnglish: 'Tech giants are investing billions into AI cloud startups, and those startups turn around and spend that exact money buying chips from the same companies—making revenue look huge.',
-        publicRecord: 'Quarterly SEC Form 10-Q filings confirm multi-billion-dollar equity investments and compute-credit commitments between semiconductor suppliers and specialized AI cloud infrastructure providers.',
-        altHypothesis: 'Circular vendor financing recycles the same balance-sheet dollars into fresh top-line hardware revenue, inflating Wall Street growth multiples until actual end-customer software profits catch up.'
-      },
-      {
-        id: 'sf-08',
-        date: 'NOV 21, 2026',
-        region: 'MIDDLE EAST & AFRICA',
-        location: 'ISTANBUL / HISTORIC PENINSULA',
-        subject: 'HISTORY & ARCHAEOLOGY',
-        coincidenceLevel: 79,
-        breakdown: { deviation: 81, timing: 74, multiSource: 82, opacity: 79 },
-        evidenceGrade: 'Declassified Gov File',
-        citationSource: 'Istanbul Archaeological Museums Excavation Bulletin (Nuruosmaniye Cistern)',
-        sourceUrl: 'https://muze.gov.tr',
-        headline: 'Subterranean Cisterns & Sealed Tunnels Under Historic Istanbul Span Miles Deeper Than Public Tourist Maps Show',
-        plainEnglish: 'Excavations beneath Istanbul uncovered multi-level underground water channels and sealed stone chambers stretching far beyond the famous Basilica Cistern open to tourists.',
-        publicRecord: 'Archaeological surveys published by the Istanbul Archaeological Museums documented vaulted subterranean galleries and hydraulic channels connecting the Nuruosmaniye complex toward Topkapı Palace.',
-        altHypothesis: 'Urban heritage authorities routinely seal off lower subterranean levels under active civic districts to avoid halting surface transit construction and triggering decades-long UNESCO preservation freezes.'
-      },
-      {
-        id: 'sf-09',
-        date: 'NOV 20, 2026',
-        region: 'ASIA-PACIFIC',
-        location: 'MANILA / GAB & NBI',
-        subject: 'SPORTS',
-        coincidenceLevel: 81,
-        breakdown: { deviation: 79, timing: 83, multiSource: 84, opacity: 78 },
-        evidenceGrade: 'Declassified Gov File',
-        citationSource: 'Games and Amusements Board (GAB) & NBI Anti-Fraud Integrity Task Force',
-        sourceUrl: 'https://gab.gov.ph',
-        headline: 'Regional Basketball Games Flagged After Late-Quarter Free-Throw Misses Match Offshore Point-Spread Swings',
-        plainEnglish: 'Philippine sports regulators and investigators flagged regional pro basketball games after suspicious late-game turnovers and missed free throws lined up with offshore betting odds.',
-        publicRecord: 'Joint integrity advisories from the Games and Amusements Board (GAB) and NBI task force investigators documented coordinated offshore betting patterns linked to late-game margin shifts in regional leagues.',
-        altHypothesis: 'Underpaid roster players in regional leagues remain prime targets for offshore betting syndicates that manipulate final point spreads without needing to change which team actually wins the game.'
-      },
-      {
-        id: 'sf-10',
-        date: 'NOV 19, 2026',
-        region: 'GLOBAL / ORBITAL',
-        location: 'COLORADO / NORTH AMERICAN CRATON',
-        subject: 'EARTH & ENVIRONMENT',
-        coincidenceLevel: 76,
-        breakdown: { deviation: 84, timing: 68, multiSource: 80, opacity: 72 },
-        evidenceGrade: 'Peer-Reviewed DOI',
-        citationSource: 'Proceedings of the National Academy of Sciences (PNAS, Great Unconformity Thermochronology)',
-        sourceUrl: 'https://www.pnas.org',
-        headline: 'Over One Billion Years of Earth’s Rock Record Is Missing Globally With No Single Agreed Cause',
-        plainEnglish: 'Across multiple continents, more than a billion years of solid rock layers simply vanished from the Earth’s crust—leaving ancient basement stone touching much younger layers directly.',
-        publicRecord: 'Thermochronology studies published in PNAS confirm that over a vertical kilometer of continental crust eroded away globally prior to the Cambrian explosion, erasing roughly a billion years of geological strata.',
-        altHypothesis: 'Mainstream models still clash over whether global snowball-Earth glaciers or sudden tectonic uplift scoured away an entire era of planetary history right before complex animal life abruptly appeared.'
+      "EARTH PARADIGMS & COSMOLOGY": {
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Piri_reis_world_map_01.jpg/800px-Piri_reis_world_map_01.jpg",
+        mediaCredit: "Source: Topkapı Palace Museum / Wikimedia Commons (Public Domain)"
       }
-    ];
-
-    // 3. STATE MANAGEMENT
-    let state = {
-      dossiers: [],
-      selectedCategory: 'ALL DISPATCHES',
-      selectedRegion: 'ALL',
-      searchQuery: '',
-      masterLens: 'press', // 'press' | 'fishy'
-      cardLenses: {}, // { [id]: 'press' | 'fishy' }
-      openReceipts: {}, // { [id]: boolean }
-      pinnedIds: [],
-      todaysFishiestMode: false,
-      latestFeedDate: null,
-      autoUpdatedAt: null
     };
 
-    // 4. INITIALIZATION
-    document.addEventListener('DOMContentLoaded', async () => {
-      loadSavedLocalData();
-      renderCategoryDropdown();
-      updateMasterLensUI();
-      updatePinnedBadge();
-      trackSiteVisits();
+    // 17 Foundational Declassified & Forbidden Archive Dossiers covering every requested topic
+    const defaultDossiers = [
+      {
+        id: "vault-apollo-1",
+        date: "ARCHIVE DOSSIER",
+        region: "GLOBAL / ORBITAL",
+        location: "SEA OF TRANQUILLITY / HOUSTON",
+        subject: "UAPs, APOLLO & OFF-WORLD",
+        coincidenceLevel: 93,
+        breakdown: { deviation: 94, timing: 91, multiSource: 92, opacity: 95 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "NASA Apollo Lunar Surface Journal & 2009 Goddard Telemetry Tape Review • Lit: 'Dark Moon' (Bennett & Percy)",
+        sourceUrl: "https://www.nasa.gov/mission_pages/apollo/missions/apollo11.html",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Aldrin_Apollo_11_original.jpg/800px-Aldrin_Apollo_11_original.jpg",
+        mediaCredit: "Source: NASA / Apollo 11 Mission Archive (Public Domain)",
+        headline: "Six Crewed Moon Landings in 41 Months—Then Zero Missions for Over Half a Century",
+        plainEnglish: "Between 1969 and 1972, NASA landed 12 astronauts on the Moon using 1960s guidance computers—then abruptly cancelled Apollo 18–20, dismantled Saturn V tooling, and admitted original Apollo 11 telemetry tapes were erased.",
+        publicRecord: "NASA's official mission logs document six successful crewed lunar landings from Apollo 11 through Apollo 17, attributing the post-1972 halt to Congressional budget cuts, shifting focus to the Space Shuttle, and a 2009 Goddard review confirming 45 rolls of Apollo 11 magnetic backup tape were wiped and reused during a 1980s tape shortage.",
+        altHypothesis: "We allegedly conquered the Van Allen radiation belts and lunar dust six times with slide-rule-era hardware, yet modern space agencies still treat deep-space radiation and lunar surface return as unsolved engineering hurdles—while the raw high-resolution telemetry tapes conveniently vanished."
+      },
+      {
+        id: "vault-uap-2",
+        date: "ARCHIVE DOSSIER",
+        region: "AMERICAS",
+        location: "PENTAGON / KEW / PARIS",
+        subject: "UAPs, APOLLO & OFF-WORLD",
+        coincidenceLevel: 95,
+        breakdown: { deviation: 96, timing: 92, multiSource: 97, opacity: 95 },
+        evidenceGrade: "Telemetry / Sensor Log",
+        citationSource: "Pentagon AARO Official Releases (Batch 8) & UK National Archives DEFE 24 • Lit: France COMETA Report",
+        sourceUrl: "https://www.aaro.mil/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.jpg/800px-Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.jpg",
+        mediaCredit: "Source: U.S. Department of Defense / NAVAIR (Public Domain)",
+        headline: "Military Radar, FLIR Pods, and France's COMETA Generals All Flag Mach-2+ Unidentified Craft",
+        plainEnglish: "Declassified U.S. Navy FLIR videos, UK Ministry of Defence UFO desk files, and a report by retired French generals all describe solid objects executing hypersonic right-angle turns with zero exhaust plumes.",
+        publicRecord: "The Pentagon's All-domain Anomaly Resolution Office (AARO) Batch 8 releases and UK National Archives DEFE 24 files confirm hundreds of multi-sensor military encounters lacking conventional identification, while stating no verifiable evidence of extraterrestrial craft or reverse-engineering programs has been substantiated.",
+        altHypothesis: "Three separate nuclear powers independently recorded identical trans-medium flight physics on calibrated military radar and infrared pods—yet official panels still insist the phenomena are simultaneously 'real physical objects' and 'nothing to see here.'"
+      },
+      {
+        id: "vault-iraq-15",
+        date: "ARCHIVE DOSSIER",
+        region: "MIDDLE EAST & AFRICA",
+        location: "BAGHDAD / ANCIENT BABYLON, IRAQ",
+        subject: "ANCIENT MYSTERIES & LOST ORIGINS",
+        coincidenceLevel: 94,
+        breakdown: { deviation: 93, timing: 96, multiSource: 92, opacity: 95 },
+        evidenceGrade: "UNESCO & DoD Audit",
+        citationSource: "UNESCO 2009 Babylon Damage Report & Col. M. Bogdanos Iraq Museum Investigation • Lit: 'Thieves of Baghdad'",
+        sourceUrl: "https://whc.unesco.org/en/list/278/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Ishtar_Gate_at_Berlin_Museum.jpg/800px-Ishtar_Gate_at_Berlin_Museum.jpg",
+        mediaCredit: "Source: Pergamon Museum / Wikimedia Commons (CC BY-SA 3.0)",
+        headline: "Coalition Forces Built a Military Base Over Ancient Babylon While 15,000 Sumerian Artifacts Vanished",
+        plainEnglish: "During the 2003 invasion of Iraq, tanks guarded the Oil Ministry on day one while 15,000 cuneiform relics were looted from Baghdad's museum and Camp Babylon was bulldozed directly atop Mesopotamian ruins.",
+        publicRecord: "UNESCO's 2009 assessment and DoD investigator Col. Matthew Bogdanos confirmed heavy armored vehicles crushed Babylon's ancient brick pavements, trenches cut through archaeological strata for sandbags, and roughly 15,000 cataloged artifacts disappeared from the Iraq National Museum during April 2003.",
+        altHypothesis: "Mesopotamia is the exact cradle described in Sumerian tablets as the seat of pre-Flood 'sky gods' and Anunnaki devices—and turning Babylon, Ur, and Nineveh into off-limits military zones gave specialized teams unchecked wartime cover to extract priceless relics before archaeologists could return."
+      },
+      {
+        id: "vault-grandcanyon-16",
+        date: "ARCHIVE DOSSIER",
+        region: "AMERICAS",
+        location: "MARBLE CANYON / GRAND CANYON, AZ",
+        subject: "ANCIENT MYSTERIES & LOST ORIGINS",
+        coincidenceLevel: 90,
+        breakdown: { deviation: 92, timing: 88, multiSource: 87, opacity: 93 },
+        evidenceGrade: "Historical Press & Archival Log",
+        citationSource: "Arizona Gazette (April 5, 1909, 'Explorations in Grand Canyon') & Smithsonian Anthropology Statement",
+        sourceUrl: "https://www.nps.gov/grca/learn/historyculture/index.htm",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Isis_Temple_Grand_Canyon.jpg/800px-Isis_Temple_Grand_Canyon.jpg",
+        mediaCredit: "Source: National Park Service / Wikimedia Commons (Public Domain)",
+        headline: "1909 Front-Page Report Claimed an Underground Citadel in the Grand Canyon—Now Off-Limits",
+        plainEnglish: "In April 1909, the Arizona Gazette reported Smithsonian-linked explorers found a massive subterranean cavern complex full of copper weapons, hieroglyphs, and mummies—before the Smithsonian denied any record of it.",
+        publicRecord: "The Smithsonian Institution Department of Anthropology states it has no record of explorers G.E. Kincaid or 'Prof. S.A. Jordan' or any 1909 Egyptian-style cave discovery in Arizona, classifying the newspaper story as an early 20th-century frontier tall tale.",
+        altHypothesis: "Despite the Smithsonian claiming 'Prof. S.A. Jordan' never existed, Stanford president Dr. David Starr Jordan held a 30-year Smithsonian affiliation, landmarks around that exact corridor were officially named Isis Temple, Tower of Ra, and Cheops Pyramid, and federal permits strictly bar independent cave exploration there today."
+      },
+      {
+        id: "vault-giants-17",
+        date: "ARCHIVE DOSSIER",
+        region: "ASIA-PACIFIC",
+        location: "KANDAHAR / NORTH AMERICA / SARDINIA",
+        subject: "ANCIENT MYSTERIES & LOST ORIGINS",
+        coincidenceLevel: 91,
+        breakdown: { deviation: 94, timing: 87, multiSource: 89, opacity: 94 },
+        evidenceGrade: "Archival Press & Folklore Audit",
+        citationSource: "New York Times & Local Mound Excavation Archives (1880–1920) • Lit: 'The Ancient Giants Who Ruled America' (R. Dewhurst)",
+        sourceUrl: "https://chroniclingamerica.loc.gov/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kandahar_Province_in_Afghanistan.svg/800px-Kandahar_Province_in_Afghanistan.svg.png",
+        mediaCredit: "Source: Library of Congress / Wikimedia Commons (CC BY-SA 3.0)",
+        headline: "From Kandahar Cave Legends to Hundreds of 19th-Century Giant Skeleton Newspaper Reports",
+        plainEnglish: "Accounts of a 13-foot red-haired giant encountered by U.S. troops in Kandahar mirror over 400 documented 19th-century American newspaper reports of 8-to-12-foot skeletons dug from burial mounds—all allegedly taken by the Smithsonian.",
+        publicRecord: "The U.S. Department of Defense has no record of a 2002 Kandahar giant encounter, and the Smithsonian Institution states that 19th-century newspaper articles claiming giant human skeletons were excavated from Ohio and Wisconsin mounds resulted from mismeasured mastodon bones or journalistic hoaxes.",
+        altHypothesis: "Hundreds of independent county sheriffs, physicians, and local editors across 30 states—plus oral traditions from Paiute tribes ('Si-Te-Cah') to Afghan mountain valleys—all described double-rowed teeth and red-haired giants before institutional curators locked the collections away."
+      },
+      {
+        id: "vault-area51-3",
+        date: "ARCHIVE DOSSIER",
+        region: "AMERICAS",
+        location: "GROOM LAKE, NEVADA (R-4808N)",
+        subject: "BLACK VAULTS & SECRET BASES",
+        coincidenceLevel: 91,
+        breakdown: { deviation: 88, timing: 90, multiSource: 93, opacity: 94 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "CIA FOIA Electronic Reading Room (2013 U-2/OXCART History) • Lit: 'Area 51' (Annie Jacobsen)",
+        sourceUrl: "https://www.cia.gov/readingroom/collection/area-51-file",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Groom_Lake_2018_Planet.jpg/800px-Groom_Lake_2018_Planet.jpg",
+        mediaCredit: "Source: Planet Labs Inc. / Wikimedia Commons (CC BY-SA 4.0)",
+        headline: "CIA Waited 58 Years to Admit Area 51 Exists—While Keeping Post-1974 Vaults Blacked Out",
+        plainEnglish: "For decades the U.S. government denied Groom Lake even existed until a 2013 CIA FOIA release finally acknowledged the base—while redacting almost everything tested there over the last 50 years.",
+        publicRecord: "Declassified 1992 CIA internal histories released in 2013 confirm Groom Lake was established in 1955 to test the U-2 and A-12 OXCART spy planes, explaining that high-altitude titanium aircraft reflections accounted for over half of Cold War UFO sightings in the American Southwest.",
+        altHypothesis: "If Area 51 was merely a retired Cold War runway for 1960s reconnaissance jets, restricted airspace R-4808N wouldn't still be guarded by deadly-force perimeters, underground tunnel complexes, and blanked-out federal budget lines half a century later."
+      },
+      {
+        id: "vault-pinegap-4",
+        date: "ARCHIVE DOSSIER",
+        region: "ASIA-PACIFIC",
+        location: "ALICE SPRINGS / KAPUSTIN YAR",
+        subject: "BLACK VAULTS & SECRET BASES",
+        coincidenceLevel: 88,
+        breakdown: { deviation: 85, timing: 87, multiSource: 89, opacity: 91 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "National Archives of Australia (Joint Defence Facility Pine Gap) & Cold War Intelligence Files",
+        sourceUrl: "https://www.naa.gov.au/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Pine_Gap_radomes.jpg/800px-Pine_Gap_radomes.jpg",
+        mediaCredit: "Source: Australian Government / Wikimedia Commons (Public Domain)",
+        headline: "Pine Gap and Russia's Kapustin Yar: Deep-Interior Bases Operating Outside Local Oversight",
+        plainEnglish: "Hidden in Australia's red desert and southern Russia's steppe, Pine Gap and Kapustin Yar control global spy satellites and deep subterranean bunkers that even elected domestic lawmakers cannot freely inspect.",
+        publicRecord: "National Archives of Australia records describe Joint Defence Facility Pine Gap (established 1966) as a bilateral U.S.-Australian satellite ground station supporting signals intelligence and missile early warning, while Russian defense records list Kapustin Yar as a historic rocket test range.",
+        altHypothesis: "When Australian Prime Minister Gough Whitlam threatened to expose Pine Gap's CIA command structure in 1975, he was abruptly dismissed in a constitutional crisis—showing who actually holds sovereignty over deep-interior black bases."
+      },
+      {
+        id: "vault-pyramids-5",
+        date: "ARCHIVE DOSSIER",
+        region: "GLOBAL / ORBITAL",
+        location: "GIZA / XI'AN / VISOKO / GUNUNG PADANG",
+        subject: "ANCIENT MYSTERIES & LOST ORIGINS",
+        coincidenceLevel: 94,
+        breakdown: { deviation: 95, timing: 91, multiSource: 94, opacity: 96 },
+        evidenceGrade: "Peer-Reviewed DOI",
+        citationSource: "Archaeological Prospection & LIDAR Surveys • Lit: 'The Giza Power Plant' (C. Dunn) & 'Fingerprints of the Gods' (G. Hancock)",
+        sourceUrl: "https://onlinelibrary.wiley.com/journal/10990763",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Kheops-Pyramid.jpg/800px-Kheops-Pyramid.jpg",
+        mediaCredit: "Source: Nina Aldin Thune / Wikimedia Commons (CC BY 2.5)",
+        headline: "Pyramids Across Four Continents—With Subterranean Chambers Sealed From Excavation",
+        plainEnglish: "Nearly identical pyramidal stone monuments sit in Egypt, China's restricted Shaanxi plains, Bosnia, and Indonesia's Gunung Padang—and radar scans keep finding deep underground voids authorities refuse to open.",
+        publicRecord: "Mainstream archaeology dates Giza's pyramids to c. 2560 BCE as Old Kingdom royal tombs, classifies China's Shaanxi mounds as Han/Tang imperial mausoleums, and attributes Gunung Padang and Visoko to natural volcanic or medieval terraced formations.",
+        altHypothesis: "Unconnected Bronze Age cultures on opposite sides of the globe somehow converged on identical cardinal alignments and multi-ton granite acoustics—while authorities plant camouflage trees over Xi'an's pyramids and block drilling into Giza's subterranean shafts."
+      },
+      {
+        id: "vault-anunnaki-6",
+        date: "ARCHIVE DOSSIER",
+        region: "MIDDLE EAST & AFRICA",
+        location: "URUK / NIPPUR (ANCIENT SUMER)",
+        subject: "ANCIENT MYSTERIES & LOST ORIGINS",
+        coincidenceLevel: 89,
+        breakdown: { deviation: 91, timing: 86, multiSource: 90, opacity: 89 },
+        evidenceGrade: "Museum / Cuneiform Catalog",
+        citationSource: "Cuneiform Digital Library Initiative (CDLI) & Ashmolean Weld-Blundell Prism • Lit: 'The 12th Planet' (Zecharia Sitchin)",
+        sourceUrl: "https://www.ashmolean.org/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Sumerian_King_List_Weld-Blundell_Prism.jpg/800px-Sumerian_King_List_Weld-Blundell_Prism.jpg",
+        mediaCredit: "Source: Ashmolean Museum, Oxford / Wikimedia Commons (CC BY-SA 3.0)",
+        headline: "4,000-Year-Old Sumerian Clay Prisms Record 'Kingship Lowered From Heaven' and 36,000-Year Reigns",
+        plainEnglish: "Preserved in Oxford's Ashmolean Museum, the Sumerian King List lists eight pre-flood rulers who governed Mesopotamia for 241,200 years alongside texts describing sky-beings called the Anunnaki.",
+        publicRecord: "Assyriologists catalog the Weld-Blundell Prism (c. 1800 BCE) as a political-mythological genealogy blending legendary pre-flood monarchs (using base-60 sexagesimal numerology) with historical Early Dynastic Sumerian kings to legitimize regional rule.",
+        altHypothesis: "Sumerian scribes invented astronomy, legal codes, and base-60 math with clinical precision—yet historians insist those exact same scribes hallucinated when writing detailed genealogies of pre-flood sky rulers and biological creation epics."
+      },
+      {
+        id: "vault-cern-7",
+        date: "ARCHIVE DOSSIER",
+        region: "EUROPE",
+        location: "MEYRIN, GENEVA (FRANCO-SWISS BORDER)",
+        subject: "PHYSICS, CERN & TEMPORAL ANOMALIES",
+        coincidenceLevel: 86,
+        breakdown: { deviation: 87, timing: 85, multiSource: 88, opacity: 84 },
+        evidenceGrade: "Peer-Reviewed DOI",
+        citationSource: "CERN Open Data Portal (13.6 TeV Run 3) • Lit: 'The Fabric of Reality' (David Deutsch)",
+        sourceUrl: "https://opendata.cern.ch/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CMS_Silicon_Tracker_Arched_View.jpg/800px-CMS_Silicon_Tracker_Arched_View.jpg",
+        mediaCredit: "Source: CERN / Maximilien Brice (CC BY-SA 4.0)",
+        headline: "CERN Smashes Protons at 13.6 Trillion Electronvolts Searching for Extra Dimensions and Dark Sectors",
+        plainEnglish: "Buried 100 meters beneath Switzerland and France, CERN's 27-kilometer Large Hadron Collider recreates energies from a trillionth of a second after the Big Bang to probe hidden dimensions.",
+        publicRecord: "CERN's official physics program uses the ATLAS and CMS detectors to measure Higgs boson couplings, test Supersymmetry, and search for microscopic anomalies that could explain why matter survived over antimatter in the early universe.",
+        altHypothesis: "Physicists openly admit their experiments test whether gravity leaks into unseen parallel dimensions and whether the Higgs vacuum is metastable—right as collective memory glitches ('Mandela Effects') surged alongside Run 2 and Run 3 energy records."
+      },
+      {
+        id: "vault-multiverse-8",
+        date: "ARCHIVE DOSSIER",
+        region: "GLOBAL / ORBITAL",
+        location: "PRINCETON / DEFENSE INTELLIGENCE",
+        subject: "PHYSICS, CERN & TEMPORAL ANOMALIES",
+        coincidenceLevel: 84,
+        breakdown: { deviation: 86, timing: 80, multiSource: 88, opacity: 82 },
+        evidenceGrade: "Peer-Reviewed DOI",
+        citationSource: "Princeton University Archives (Everett 1957 Thesis) & Reviews of Modern Physics",
+        sourceUrl: "https://journals.aps.org/rmp/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Quantum_entanglement_and_Bell%27s_theorem.png/800px-Quantum_entanglement_and_Bell%27s_theorem.png",
+        mediaCredit: "Source: Wikimedia Commons / Quantum Foundations Archive (CC BY-SA 4.0)",
+        headline: "Quantum Mechanics' Cleanest Equation Implies Infinite Branching Parallel Universes",
+        plainEnglish: "Hugh Everett's 1957 Princeton doctoral thesis proved that if quantum equations apply to the whole universe without arbitrary wave collapse, every quantum event splits reality into parallel branches.",
+        publicRecord: "The Many-Worlds Interpretation (MWI) is a mainstream foundational interpretation of quantum mechanics championed by physicists including David Deutsch and Sean Carroll, though unobservable decoherence prevents classical communication between branches.",
+        altHypothesis: "Instead of admitting quantum physics breaks down at human scale, leading theoretical physicists concluded that infinite alternate versions of Earth exist simultaneously—while defense labs quietly fund quantum non-locality research behind closed doors."
+      },
+      {
+        id: "vault-chronovisor-9",
+        date: "ARCHIVE DOSSIER",
+        region: "EUROPE",
+        location: "VENICE / VATICAN CITY",
+        subject: "PHYSICS, CERN & TEMPORAL ANOMALIES",
+        coincidenceLevel: 92,
+        breakdown: { deviation: 95, timing: 89, multiSource: 86, opacity: 98 },
+        evidenceGrade: "Archival & Literature Record",
+        citationSource: "Vatican Apostolic Archive Catalog & 'La Domenica del Corriere' (1972) • Lit: 'Father Ernetti's Chronovisor' (Peter Krassa)",
+        sourceUrl: "https://www.archivioapostolicovaticano.va/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Vatican_Secret_Archives_01.jpg/800px-Vatican_Secret_Archives_01.jpg",
+        mediaCredit: "Source: Vatican Apostolic Archive / Wikimedia Commons (CC BY-SA 3.0)",
+        headline: "Vatican Scientist Claimed He Built a 'Chronovisor' to Film the Past—Before It Was Locked Away",
+        plainEnglish: "In 1972, Benedictine monk and physicist Father Pellegrino Ernetti told Italian press he and a team including Enrico Fermi built a cathode-ray device that tuned into residual light and sound waves from ancient history.",
+        publicRecord: "The Vatican issued a 1988 decree forbidding anyone from using an instrument of such characteristics without authorization, while skeptics noted a published photograph of Christ attributed to the device closely resembled a wooden crucifix in Collevalenza, Italy.",
+        altHypothesis: "If Father Ernetti's Chronovisor was merely a harmless hoax by an eccentric priest, the Vatican wouldn't have felt compelled to issue a formal canonical ban against operating 'any instrument of such characteristics' or seal his technical papers."
+      },
+      {
+        id: "vault-timetravel-10",
+        date: "ARCHIVE DOSSIER",
+        region: "AMERICAS",
+        location: "WASHINGTON, D.C. / MONTAUK POINT",
+        subject: "PHYSICS, CERN & TEMPORAL ANOMALIES",
+        coincidenceLevel: 87,
+        breakdown: { deviation: 89, timing: 85, multiSource: 86, opacity: 88 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "DIA FOIA Release (DIRD: Traversable Wormholes, Stargates & Negative Energy) • Lit: 'Time Travel' (James Gleick)",
+        sourceUrl: "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Lorentzian_Wormhole.svg/800px-Lorentzian_Wormhole.svg.png",
+        mediaCredit: "Source: AllenMcC / Wikimedia Commons (CC BY-SA 3.0)",
+        headline: "Pentagon Intelligence Paid Physicists to Write Technical Blueprints on Traversable Wormholes",
+        plainEnglish: "Declassified Defense Intelligence Agency files reveal the Pentagon spent taxpayer money commissioning peer-reviewed engineering papers on traversable wormholes, negative energy, and spacetime metric engineering.",
+        publicRecord: "Released under FOIA from the 2008–2012 AAWSAP/AATIP program, Defense Intelligence Reference Document #14 ('Traversable Wormholes, Stargates, and Negative Energy') reviews general relativity solutions by Morris, Thorne, and Visser as long-horizon theoretical physics.",
+        altHypothesis: "Intelligence agencies don't fund classified defense reference manuals on 'Stargates and Traversable Wormholes' unless someone inside the national security apparatus believes spacetime manipulation is an actionable strategic race."
+      },
+      {
+        id: "vault-mkultra-11",
+        date: "ARCHIVE DOSSIER",
+        region: "AMERICAS",
+        location: "LANGLEY, VA / FORT DETRICK",
+        subject: "BLACK OPS, MIND CONTROL & SOCIETIES",
+        coincidenceLevel: 96,
+        breakdown: { deviation: 95, timing: 94, multiSource: 98, opacity: 97 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "U.S. Senate Church Committee (1975) & CIA CREST Stargate/MKUltra Archive • Lit: 'The Search for the Manchurian Candidate' (John Marks)",
+        sourceUrl: "https://www.cia.gov/readingroom/collection/stargate",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Declassified_CIA_document.jpg/800px-Declassified_CIA_document.jpg",
+        mediaCredit: "Source: CIA FOIA Electronic Reading Room (Public Domain)",
+        headline: "CIA Destroyed Most MKUltra Files—But 20,000 Surviving Pages Proved Non-Consensual Mind Control",
+        plainEnglish: "Before retiring in 1973, CIA Director Richard Helms ordered all MKUltra records shredded—yet 20,000 misfiled financial boxes survived, proving the agency ran 149 mind-control subprojects and 20 years of psychic spying.",
+        publicRecord: "The 1975 Church Committee and 1977 FOIA releases confirmed CIA chemists drugged unwitting U.S. and Canadian citizens with LSD, used electroshock and hypnosis at hospitals and universities, and funded Project Stargate remote viewing until 1995.",
+        altHypothesis: "Everything we know about MKUltra comes strictly from the small fraction of accounting receipts that accidentally survived Richard Helms's shredder—meaning the darkest behavioral-control subprojects were erased before Congress ever saw them."
+      },
+      {
+        id: "vault-espionage-12",
+        date: "ARCHIVE DOSSIER",
+        region: "EUROPE",
+        location: "BLETCHLEY / PEENEMÜNDE / UVB-76",
+        subject: "BLACK OPS, MIND CONTROL & SOCIETIES",
+        coincidenceLevel: 90,
+        breakdown: { deviation: 89, timing: 91, multiSource: 92, opacity: 88 },
+        evidenceGrade: "Declassified Gov File",
+        citationSource: "U.S. National Archives (NARA Operation Paperclip) & National Security Archive • Lit: 'Operation Paperclip' (Annie Jacobsen)",
+        sourceUrl: "https://nsarchive.gwu.edu/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Paperclip_scientists_at_Fort_Bliss.jpg/800px-Paperclip_scientists_at_Fort_Bliss.jpg",
+        mediaCredit: "Source: U.S. Army / NARA Operation Paperclip Archive (Public Domain)",
+        headline: "1,600 Nazi Scientists Scrubbed Clean for U.S. Labs—While Cold War 'Numbers Stations' Still Broadcast",
+        plainEnglish: "Declassified U.S. and British files show Allied intelligence secretly erased war-crimes records for over 1,600 German rocket and bioweapons scientists, while mysterious shortwave 'Numbers Stations' still transmit encrypted voices today.",
+        publicRecord: "NARA records confirm the Joint Intelligence Objectives Agency recruited over 1,600 German specialists—including Wernher von Braun and Arthur Rudolph—to outpace Soviet aerospace and chemical programs, while shortwave radio stations like UVB-76 ('The Buzzer') broadcast continuous tones.",
+        altHypothesis: "The Cold War supposedly ended in 1991, yet military shortwave transmitters still broadcast encrypted one-time-pad voice codes 24/7 and declassified intelligence alliances built the foundations of modern aerospace and surveillance."
+      },
+      {
+        id: "vault-templars-13",
+        date: "ARCHIVE DOSSIER",
+        region: "EUROPE",
+        location: "PARIS / VATICAN SECRET ARCHIVES",
+        subject: "BLACK OPS, MIND CONTROL & SOCIETIES",
+        coincidenceLevel: 88,
+        breakdown: { deviation: 87, timing: 92, multiSource: 89, opacity: 84 },
+        evidenceGrade: "Vatican Archive Record",
+        citationSource: "Vatican Apostolic Archive ('Processus contra Templarios', Chinon Parchment) • Lit: 'The Templar Revelation' (Picknett & Prince)",
+        sourceUrl: "https://www.archivioapostolicovaticano.va/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Templars_on_stake.jpg/800px-Templars_on_stake.jpg",
+        mediaCredit: "Source: British Library Royal MS 20 C VII / Wikimedia Commons (Public Domain)",
+        headline: "Vatican Hid the 1308 Chinon Parchment Quietly Clearing the Knights Templar for Nearly 700 Years",
+        plainEnglish: "King Philip IV arrested the Knights Templar on Friday, October 13, 1307, seizing their European banking network—yet a lost parchment found in the Vatican in 2001 proved Pope Clement V secretly absolved them of heresy.",
+        publicRecord: "In 2007 the Vatican published 'Processus contra Templarios,' reproducing the 1308 Chinon Parchment discovered by researcher Barbara Frale, showing Pope Clement V absolved Grand Master Jacques de Molay before political pressure forced the order's dissolution in 1312.",
+        altHypothesis: "The Templars invented international check-cashing, amassed Europe's largest naval fleet at La Rochelle, and vanished overnight with their treasure before dawn on October 13—leaving a blueprint for elite fraternal banking and secret societies."
+      },
+      {
+        id: "vault-earth-14",
+        date: "ARCHIVE DOSSIER",
+        region: "GLOBAL / ORBITAL",
+        location: "ANTARCTICA (60°S LATITUDE) / ISTANBUL",
+        subject: "EARTH PARADIGMS & COSMOLOGY",
+        coincidenceLevel: 83,
+        breakdown: { deviation: 86, timing: 84, multiSource: 80, opacity: 82 },
+        evidenceGrade: "Treaty & Cartographic Record",
+        citationSource: "Antarctic Treaty Secretariat (1959) & Topkapı Palace Piri Reis Map • Lit: 'Zetetic Astronomy' (S. Rowbotham) & 'Maps of the Ancient Sea Kings' (C. Hapgood)",
+        sourceUrl: "https://www.ats.aq/",
+        mediaType: "image",
+        mediaUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Piri_reis_world_map_01.jpg/800px-Piri_reis_world_map_01.jpg",
+        mediaCredit: "Source: Topkapı Palace Library, Istanbul / Wikimedia Commons (Public Domain)",
+        headline: "56 Rival Nations Agreed to Freeze Antarctica Off-Limits—Right After Operation Highjump",
+        plainEnglish: "At the height of the Cold War when the U.S. and USSR couldn't agree on anything, 12 nations signed the 1959 Antarctic Treaty banning independent military and unpermitted interior exploration across an entire continent.",
+        publicRecord: "The Antarctic Treaty Secretariat states the 1959 treaty preserves Antarctica strictly for peaceful scientific research and environmental protection, while historians attribute the 1513 Piri Reis map's southern coastline to speculative Terra Australis cartography.",
+        altHypothesis: "Nuclear superpowers locked in existential conflict somehow signed and honored an unbroken 65-year pact sealing off an entire continent's interior right after Admiral Byrd's 4,700-man naval expedition—fueling enclosed-cosmology and ancient-ice-free-map debates."
+      }
+    ];
 
-      // Load baseline first so UI renders instantaneously
-      mergeAndRenderDossiers([]);
+    // State Management
+    let allDossiers = [];
+    let activeLensById = {};
+    let masterLens = 'official';
+    let pinnedIds = JSON.parse(localStorage.getItem('sf_pinned_ids') || '[]');
+    let openReceiptsById = {};
+    let fishiestMode = false;
 
-      // Attempt live fetch of daily_feed.json (Morning News Robot output)
-      await fetchDailyFeed();
-    });
+    function initTheme() {
+      const savedTheme = localStorage.getItem('sf_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else if (savedTheme === 'dark' || prefersDark) {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
+    }
 
-    // Global Site Visitor Counter (Free, zero-signup API with local fallback)
-    async function trackSiteVisits() {
-      const badgeEl = document.getElementById('visitorCounterBadge');
-      if (!badgeEl) return;
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('sf_theme', isDark ? 'dark' : 'light');
+    }
 
+    async function loadAllDossiers() {
+      let userCustom = [];
+      try {
+        userCustom = JSON.parse(localStorage.getItem('sf_user_sightings') || '[]');
+      } catch (e) {
+        userCustom = [];
+      }
+
+      let liveItems = [];
+      try {
+        const res = await fetch('./daily_feed.json?t=' + Date.now());
+        if (res.ok) {
+          const data = await res.json();
+          if (data && Array.isArray(data.items) && data.items.length > 0) {
+            liveItems = data.items;
+            const badge = document.getElementById('feedStatusBadge');
+            if (badge && data.updatedAt) {
+              badge.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 pulse-dot"></span> AUTO-UPDATED // ${escapeHtml(data.updatedAt)}`;
+            }
+          }
+        }
+      } catch (e) {
+        // Fallback cleanly to curated dossiers if offline or before first automated run
+      }
+
+      const merged = [];
+      const seen = new Set();
+      for (const rawItem of [...userCustom, ...liveItems, ...defaultDossiers]) {
+        const item = { ...rawItem };
+        const key = (item.sourceUrl || item.headline || '').trim().toLowerCase();
+        if (key && seen.has(key)) continue;
+        if (key) seen.add(key);
+
+        if (!item.mediaUrl && vaultFallbackMedia[item.subject]) {
+          item.mediaUrl = vaultFallbackMedia[item.subject].mediaUrl;
+          item.mediaCredit = vaultFallbackMedia[item.subject].mediaCredit;
+          item.mediaType = 'image';
+        }
+        merged.push(item);
+      }
+
+      allDossiers = merged;
+      updatePinBadge();
+      applyFilters();
+    }
+
+    async function initVisitorCounter() {
+      const el = document.getElementById('visitCountValue');
+      if (!el) return;
       try {
         const res = await fetch('https://api.counterapi.dev/v1/listentolofi-something-fishy/visits/up');
-        if (!res.ok) throw new Error('Counter API unavailable');
-        const data = await res.json();
-        const count = Number(data.count || 1).toLocaleString();
-        badgeEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span>VISITS: ${count}</span>`;
-      } catch (err) {
-        // Fallback if ad-blocker blocks third-party counter requests
-        let localCount = Number(localStorage.getItem('sf_local_visits') || '0') + 1;
-        try { localStorage.setItem('sf_local_visits', String(localCount)); } catch (e) {}
-        badgeEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span><span>VISITS: ${localCount.toLocaleString()}</span>`;
-      }
-    }
-
-    function loadSavedLocalData() {
-      try {
-        const savedPins = JSON.parse(localStorage.getItem('sf_pinned_ids') || '[]');
-        if (Array.isArray(savedPins)) state.pinnedIds = savedPins;
-      } catch (e) {
-        state.pinnedIds = [];
-      }
-    }
-
-    function getUserSubmittedDossiers() {
-      try {
-        const custom = JSON.parse(localStorage.getItem('sf_custom_dossiers') || '[]');
-        return Array.isArray(custom) ? custom : [];
-      } catch (e) {
-        return [];
-      }
-    }
-
-    // 5. FETCH DAILY_FEED.JSON (WITH GRACEFUL FALLBACK)
-    async function fetchDailyFeed() {
-      const statusEl = document.getElementById('feedStatusText');
-      try {
-        const res = await fetch('daily_feed.json?t=' + Date.now(), { cache: 'no-store' });
-        if (!res.ok) throw new Error('No live daily_feed.json found yet');
-        const data = await res.json();
-        const liveItems = Array.isArray(data.items) ? data.items : [];
-
-        if (liveItems.length > 0) {
-          state.autoUpdatedAt = data.updatedAt || null;
-          mergeAndRenderDossiers(liveItems);
-          if (statusEl) {
-            statusEl.innerHTML = `<span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500 live-dot mr-1 align-middle"></span>AUTO-UPDATED // ${escapeHTML(data.updatedAt || 'LIVE FEED')}`;
+        if (res.ok) {
+          const data = await res.json();
+          if (data && typeof data.count === 'number') {
+            el.textContent = data.count.toLocaleString();
+            localStorage.setItem('sf_last_visit_count', String(data.count));
+            return;
           }
-          return;
         }
-      } catch (err) {
-        // Fallback silently to curated baseline dossiers
-      }
-
-      if (statusEl) {
-        statusEl.innerHTML = `<span class="inline-block w-1.5 h-1.5 rounded-full bg-amber-500 mr-1 align-middle"></span>VERIFIED ARCHIVE // ${state.dossiers.length} DISPATCHES`;
-      }
-    }
-
-    function mergeAndRenderDossiers(liveItems) {
-      const userItems = getUserSubmittedDossiers();
-      const combined = [...userItems, ...liveItems, ...BASELINE_DOSSIERS];
-
-      // Deduplicate by id
-      const seen = new Set();
-      state.dossiers = combined.filter(item => {
-        if (!item || !item.id || seen.has(item.id)) return false;
-        seen.add(item.id);
-        return true;
-      });
-
-      // Determine most recent date string for "Today's Fishiest"
-      if (state.dossiers.length > 0) {
-        state.latestFeedDate = state.dossiers[0].date;
-      }
-
-      renderFeed();
-    }
-
-    // 6. THEME TOGGLE (DARK / LIGHT MODE)
-    function toggleTheme() {
-      const htmlEl = document.documentElement;
-      const isDark = htmlEl.classList.contains('dark');
-      const nextTheme = isDark ? 'light' : 'dark';
-
-      if (nextTheme === 'dark') {
-        htmlEl.classList.add('dark');
-        document.getElementById('metaThemeColor')?.setAttribute('content', '#0B0F17');
-      } else {
-        htmlEl.classList.remove('dark');
-        document.getElementById('metaThemeColor')?.setAttribute('content', '#F6F5F0');
-      }
-
-      try {
-        localStorage.setItem('sf_theme', nextTheme);
-      } catch (e) {}
-
-      showToast(nextTheme === 'dark' ? 'Dark Mode enabled' : 'Light Mode enabled');
-    }
-
-    // 7. TODAY'S FISHIEST LEADERBOARD TOGGLE
-    function toggleTodaysFishiest() {
-      state.todaysFishiestMode = !state.todaysFishiestMode;
-      const btn = document.getElementById('todaysFishiestBtn');
-      const banner = document.getElementById('todaysFishiestBanner');
-
-      if (state.todaysFishiestMode) {
-        btn.classList.add('ring-2', 'ring-amber-500', 'bg-amber-500', 'text-night-bg', 'dark:bg-amber-400', 'dark:text-night-bg');
-        btn.classList.remove('bg-amber-500/10', 'text-amber-700', 'dark:bg-amber-400/10', 'dark:text-amber-300');
-        banner.classList.remove('hidden');
-      } else {
-        btn.classList.remove('ring-2', 'ring-amber-500', 'bg-amber-500', 'text-night-bg', 'dark:bg-amber-400', 'dark:text-night-bg');
-        btn.classList.add('bg-amber-500/10', 'text-amber-700', 'dark:bg-amber-400/10', 'dark:text-amber-300');
-        banner.classList.add('hidden');
-      }
-
-      renderFeed();
-    }
-
-    // 8. FILTERING & RENDERING FEED
-    function renderCategoryDropdown() {
-      const selectEl = document.getElementById('categorySelect');
-      if (!selectEl) return;
-      selectEl.innerHTML = CATEGORIES.map(cat => {
-        const label = cat === 'ALL DISPATCHES' ? 'Topics' : cat;
-        return `<option value="${cat}" ${state.selectedCategory === cat ? 'selected' : ''}>${label}</option>`;
-      }).join('');
-    }
-
-    function selectCategory(cat) {
-      state.selectedCategory = cat;
-      renderCategoryDropdown();
-      renderFeed();
-    }
-
-    function handleRegionChange(region) {
-      state.selectedRegion = region;
-      renderFeed();
-    }
-
-    function handleSearchInput(val) {
-      state.searchQuery = val.trim().toLowerCase();
-      renderFeed();
-    }
-
-    function resetAllFilters() {
-      state.selectedCategory = 'ALL DISPATCHES';
-      state.selectedRegion = 'ALL';
-      state.searchQuery = '';
-      if (state.todaysFishiestMode) {
-        toggleTodaysFishiest();
-      }
-      document.getElementById('regionSelect').value = 'ALL';
-      document.getElementById('searchInput').value = '';
-      renderCategoryDropdown();
-      renderFeed();
-    }
-
-    function setMasterLens(lens) {
-      state.masterLens = lens;
-      state.cardLenses = {}; // Reset per-card overrides so global switch takes effect cleanly
-      updateMasterLensUI();
-      renderFeed();
-    }
-
-    function updateMasterLensUI() {
-      const pressBtn = document.getElementById('masterLensPress');
-      const fishyBtn = document.getElementById('masterLensFishy');
-
-      const activeClasses = ['bg-white', 'text-gray-900', 'shadow-sm', 'dark:bg-night-bg', 'dark:text-white'];
-      const inactiveClasses = ['text-gray-500', 'hover:text-gray-800', 'dark:text-slate-400', 'dark:hover:text-slate-200'];
-
-      if (state.masterLens === 'press') {
-        pressBtn.classList.add(...activeClasses);
-        pressBtn.classList.remove(...inactiveClasses);
-        fishyBtn.classList.remove(...activeClasses);
-        fishyBtn.classList.add(...inactiveClasses);
-      } else {
-        fishyBtn.classList.add(...activeClasses);
-        fishyBtn.classList.remove(...inactiveClasses);
-        pressBtn.classList.remove(...activeClasses);
-        pressBtn.classList.add(...inactiveClasses);
+        throw new Error('Counter API unavailable');
+      } catch (e) {
+        const localCount = parseInt(localStorage.getItem('sf_last_visit_count') || '1042', 10) + 1;
+        localStorage.setItem('sf_last_visit_count', String(localCount));
+        el.textContent = localCount.toLocaleString();
       }
     }
 
-    function getFishyRatingMeta(score) {
-      if (score >= 90) {
-        return {
-          label: 'Really Fishy',
-          badgeClass: 'bg-rose-500/12 text-rose-700 border-rose-500/30 dark:bg-rose-500/15 dark:text-rose-300 dark:border-rose-500/30',
-          dotClass: 'bg-rose-500'
-        };
-      }
-      if (score >= 75) {
-        return {
-          label: 'Pretty Fishy',
-          badgeClass: 'bg-amber-500/12 text-amber-800 border-amber-500/30 dark:bg-amber-400/15 dark:text-amber-300 dark:border-amber-400/30',
-          dotClass: 'bg-amber-500'
-        };
-      }
-      if (score >= 55) {
-        return {
-          label: 'Slightly Fishy',
-          badgeClass: 'bg-sky-500/12 text-sky-800 border-sky-500/30 dark:bg-sky-400/15 dark:text-sky-300 dark:border-sky-400/30',
-          dotClass: 'bg-sky-500'
-        };
-      }
-      return {
-        label: 'Barely Fishy',
-        badgeClass: 'bg-emerald-500/12 text-emerald-800 border-emerald-500/30 dark:bg-emerald-400/15 dark:text-emerald-300 dark:border-emerald-400/30',
-        dotClass: 'bg-emerald-500'
-      };
+    function getFishyTier(score) {
+      if (score >= 90) return { label: 'Really Fishy', classes: 'bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/35' };
+      if (score >= 75) return { label: 'Pretty Fishy', classes: 'bg-amber-500/15 text-amber-700 dark:text-amber-400 border-amber-500/35' };
+      if (score >= 55) return { label: 'Slightly Fishy', classes: 'bg-sky-500/15 text-sky-700 dark:text-sky-400 border-sky-500/35' };
+      return { label: 'Barely Fishy', classes: 'bg-slate-500/15 text-slate-700 dark:text-slate-400 border-slate-500/35' };
     }
 
-    function renderFeed() {
-      const grid = document.getElementById('dossierGrid');
-      const emptyState = document.getElementById('emptyState');
-      const counterEl = document.getElementById('resultsCounter');
-      const clearBtn = document.getElementById('clearFiltersBtn');
-
-      let filtered = [...state.dossiers];
-
-      // 1. Apply Category Filter
-      if (state.selectedCategory !== 'ALL DISPATCHES') {
-        filtered = filtered.filter(d => d.subject === state.selectedCategory);
-      }
-
-      // 2. Apply Region Filter
-      if (state.selectedRegion !== 'ALL') {
-        filtered = filtered.filter(d => d.region === state.selectedRegion);
-      }
-
-      // 3. Apply Search Filter
-      if (state.searchQuery) {
-        filtered = filtered.filter(d =>
-          (d.headline && d.headline.toLowerCase().includes(state.searchQuery)) ||
-          (d.plainEnglish && d.plainEnglish.toLowerCase().includes(state.searchQuery)) ||
-          (d.publicRecord && d.publicRecord.toLowerCase().includes(state.searchQuery)) ||
-          (d.altHypothesis && d.altHypothesis.toLowerCase().includes(state.searchQuery)) ||
-          (d.subject && d.subject.toLowerCase().includes(state.searchQuery))
-        );
-      }
-
-      // 4. Apply "Today's Fishiest" Filter & Ranking Sort
-      if (state.todaysFishiestMode) {
-        const targetDate = state.latestFeedDate;
-        const todaysMatches = filtered.filter(d => d.date === targetDate);
-        const dateLabelEl = document.getElementById('fishiestDateLabel');
-        const subLabelEl = document.getElementById('fishiestSubLabel');
-
-        if (todaysMatches.length > 0) {
-          filtered = todaysMatches;
-          if (dateLabelEl) dateLabelEl.textContent = targetDate;
-          if (subLabelEl) subLabelEl.textContent = `Showing ${filtered.length} dispatches from ${targetDate}, ranked highest to lowest.`;
-        } else {
-          if (dateLabelEl) dateLabelEl.textContent = 'ALL MATCHING DISPATCHES';
-          if (subLabelEl) subLabelEl.textContent = 'Ranked highest to lowest by overall coincidence score.';
-        }
-
-        // Sort strictly descending by coincidenceLevel
-        filtered.sort((a, b) => (b.coincidenceLevel || 0) - (a.coincidenceLevel || 0));
-      }
-
-      // Show/Hide Reset Filters Link
-      const hasActiveFilters = state.selectedCategory !== 'ALL DISPATCHES' || state.selectedRegion !== 'ALL' || state.searchQuery !== '' || state.todaysFishiestMode;
-      if (clearBtn) {
-        clearBtn.classList.toggle('hidden', !hasActiveFilters);
-      }
-
-      if (counterEl) {
-        counterEl.textContent = state.todaysFishiestMode
-          ? `Leaderboard • ${filtered.length} ranked ${filtered.length === 1 ? 'dispatch' : 'dispatches'}`
-          : `Showing ${filtered.length} ${filtered.length === 1 ? 'dispatch' : 'dispatches'}`;
-      }
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        emptyState.classList.remove('hidden');
-        return;
-      }
-
-      emptyState.classList.add('hidden');
-
-      grid.innerHTML = filtered.map((item, idx) => {
-        const activeLens = state.cardLenses[item.id] || state.masterLens;
-        const meta = getFishyRatingMeta(item.coincidenceLevel);
-        const isPinned = state.pinnedIds.includes(item.id);
-        const isReceiptsOpen = !!state.openReceipts[item.id];
-        const rankBadge = state.todaysFishiestMode
-          ? `<span class="inline-flex items-center px-2 py-1 rounded-lg font-mono text-[11px] font-extrabold bg-amber-500 text-night-bg dark:bg-amber-400">#${idx + 1} FISHIEST</span>`
-          : '';
-
-        // Optional attributed media block (or clean Location & Evidence anchor strip for text-only cards)
-        let mediaBlock = '';
-        if (item.mediaUrl) {
-          const safeMediaUrl = escapeHTML(item.mediaUrl);
-          const safeCredit = escapeHTML(item.mediaCredit || item.citationSource || 'Attributed Source Media');
-          const isVideo = item.mediaType === 'video' || /\.(mp4|webm|ogg)(\?.*)?$/i.test(item.mediaUrl);
-
-          mediaBlock = `
-            <figure class="mt-4 rounded-xl overflow-hidden border border-paper-border dark:border-night-border bg-paper-bg dark:bg-night-bg">
-              ${isVideo
-                ? `<video src="${safeMediaUrl}" controls muted playsinline preload="metadata" class="w-full h-44 sm:h-48 object-cover bg-black" onerror="this.closest('figure').style.display='none'"></video>`
-                : `<img src="${safeMediaUrl}" alt="${escapeHTML(item.headline)}" loading="lazy" class="w-full h-44 sm:h-48 object-cover" onerror="this.closest('figure').style.display='none'" />`
-              }
-              <figcaption class="px-3 py-1.5 font-mono text-[10px] text-gray-500 dark:text-slate-400 flex items-center justify-between gap-2 border-t border-paper-border/60 dark:border-night-border/60">
-                <span class="truncate">ATTRIBUTION: ${safeCredit}</span>
-                <a href="${escapeHTML(item.sourceUrl || '#')}" target="_blank" rel="noopener noreferrer" class="text-amber-700 dark:text-amber-400 hover:underline shrink-0">Origin ↗</a>
-              </figcaption>
-            </figure>
-          `;
-        } else {
-          mediaBlock = `
-            <div class="mt-3.5 px-3 py-2 rounded-xl border border-paper-border/80 dark:border-night-border/80 bg-paper-bg/70 dark:bg-night-bg/60 flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-gray-500 dark:text-slate-400">
-              <span class="truncate">📍 ${escapeHTML(item.location || item.region)}</span>
-              <span class="text-emerald-700 dark:text-emerald-400 font-semibold shrink-0">RECEIPT: ${escapeHTML(item.evidenceGrade || 'Verified Public Record')}</span>
-            </div>
-          `;
-        }
-
-        return `
-          <article class="rounded-2xl border p-6 sm:p-7 flex flex-col justify-between transition-all duration-150
-                          bg-paper-card border-paper-border hover:border-gray-300 shadow-sm
-                          dark:bg-night-card dark:border-night-border dark:hover:border-slate-700">
-            
-            <div>
-              <!-- Top Metadata Row: Fishiness Score Pill + Subject + Bookmark Pin Icon -->
-              <div class="flex items-start justify-between gap-3">
-                <div class="flex flex-wrap items-center gap-2">
-                  ${rankBadge}
-                  <button onclick="openScoreModal('${item.id}')" title="Click to see why this scored ${item.coincidenceLevel}%"
-                    class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border font-mono text-xs font-bold transition-transform hover:scale-[1.02] ${meta.badgeClass}">
-                    <span class="w-1.5 h-1.5 rounded-full ${meta.dotClass}"></span>
-                    <span>${item.coincidenceLevel}% ${meta.label}</span>
-                  </button>
-                  <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-gray-500 dark:text-slate-400">
-                    ${escapeHTML(item.subject)}
-                  </span>
-                </div>
-
-                <!-- Minimal Top-Right Bookmark / Pin Icon -->
-                <button onclick="togglePin('${item.id}')" title="${isPinned ? 'Remove from Connect the Dots' : 'Pin to Connect the Dots'}"
-                  aria-label="Pin dispatch to Connect the Dots board"
-                  class="p-2 -mr-2 -mt-1.5 rounded-xl transition-colors shrink-0
-                         ${isPinned
-                           ? 'text-rose-600 bg-rose-500/12 dark:text-rose-400 dark:bg-rose-500/15'
-                           : 'text-gray-400 hover:text-gray-700 hover:bg-paper-subtle dark:text-slate-500 dark:hover:text-slate-200 dark:hover:bg-night-subtle'}">
-                  <svg class="w-4 h-4" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z" />
-                  </svg>
-                </button>
-              </div>
-
-              <!-- Punchy Editorial Headline -->
-              <h2 class="mt-3.5 text-lg sm:text-xl font-bold leading-snug tracking-tight text-gray-900 dark:text-white">
-                ${escapeHTML(item.headline)}
-              </h2>
-
-              ${mediaBlock}
-
-              <!-- Clean, Borderless "IN PLAIN ENGLISH" Summary -->
-              <div class="mt-3.5">
-                <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-amber-700 dark:text-amber-400">
-                  IN PLAIN ENGLISH
-                </span>
-                <p class="mt-1 text-sm leading-relaxed text-gray-700 dark:text-slate-300">
-                  ${escapeHTML(item.plainEnglish)}
-                </p>
-              </div>
-
-              <!-- Dual-Lens Toggle Tabs: THE PRESS RELEASE vs WHY IT'S FISHY? -->
-              <div class="mt-5 pt-4 border-t border-paper-border/80 dark:border-night-border">
-                <div class="inline-flex p-1 rounded-xl bg-paper-bg dark:bg-night-bg border border-paper-border dark:border-night-border" role="tablist">
-                  <button onclick="toggleCardLens('${item.id}', 'press')"
-                    class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all
-                           ${activeLens === 'press'
-                             ? 'bg-white text-emerald-700 shadow-sm dark:bg-night-card dark:text-emerald-400'
-                             : 'text-gray-500 hover:text-gray-800 dark:text-slate-400 dark:hover:text-slate-200'}">
-                    THE PRESS RELEASE
-                  </button>
-                  <button onclick="toggleCardLens('${item.id}', 'fishy')"
-                    class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all
-                           ${activeLens === 'fishy'
-                             ? 'bg-white text-rose-700 shadow-sm dark:bg-night-card dark:text-rose-400'
-                             : 'text-gray-500 hover:text-gray-800 dark:text-slate-400 dark:hover:text-slate-200'}">
-                    WHY IT'S FISHY?
-                  </button>
-                </div>
-
-                <!-- Active Lens Body Copy -->
-                <p class="mt-3 text-sm leading-relaxed ${activeLens === 'press' ? 'text-gray-700 dark:text-slate-300' : 'text-gray-800 dark:text-slate-200'}">
-                  ${escapeHTML(activeLens === 'press' ? item.publicRecord : item.altHypothesis)}
-                </p>
-              </div>
-            </div>
-
-            <!-- Collapsible Receipts Footer -->
-            <div class="mt-5 pt-3 border-t border-paper-border/70 dark:border-night-border/80">
-              <div class="flex items-center justify-between text-xs text-gray-500 dark:text-slate-400">
-                <span class="font-mono text-[11px] uppercase truncate pr-2">
-                  ${escapeHTML(item.region)} • ${escapeHTML(item.date)}
-                </span>
-                <button onclick="toggleReceipts('${item.id}')"
-                  class="inline-flex items-center gap-1 font-mono text-xs font-semibold text-gray-700 hover:text-amber-600 dark:text-slate-300 dark:hover:text-amber-400 shrink-0 focus:outline-none">
-                  <span>Receipts</span>
-                  <svg class="w-3.5 h-3.5 transition-transform duration-200 ${isReceiptsOpen ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-                  </svg>
-                </button>
-              </div>
-
-              <!-- Expandable Primary Receipt Drawer -->
-              <div class="receipts-panel ${isReceiptsOpen ? 'open' : ''}">
-                <div class="receipts-inner">
-                  <div class="mt-3 p-3.5 rounded-xl bg-paper-bg dark:bg-night-bg border border-paper-border dark:border-night-border text-xs space-y-2">
-                    <div class="flex flex-wrap items-center justify-between gap-2">
-                      <span class="inline-flex items-center px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-emerald-500/12 text-emerald-700 dark:bg-emerald-400/15 dark:text-emerald-300">
-                        ${escapeHTML(item.evidenceGrade || 'Verified Public Record')}
-                      </span>
-                      <a href="${escapeHTML(item.sourceUrl || '#')}" target="_blank" rel="noopener noreferrer"
-                        class="inline-flex items-center gap-1 font-mono text-[11px] font-bold text-amber-700 hover:underline dark:text-amber-400">
-                        <span>Verify Source</span>
-                        <span aria-hidden="true">↗</span>
-                      </a>
-                    </div>
-                    <p class="text-gray-600 dark:text-slate-400 leading-relaxed">
-                      <strong class="text-gray-800 dark:text-slate-200">Source:</strong> ${escapeHTML(item.citationSource || 'Public Record Archive')}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </article>
-        `;
-      }).join('');
-    }
-
-    // 9. CARD INTERACTIONS
-    function toggleCardLens(id, lens) {
-      state.cardLenses[id] = lens;
-      renderFeed();
-    }
-
-    function toggleReceipts(id) {
-      state.openReceipts[id] = !state.openReceipts[id];
-      renderFeed();
-    }
-
-    function togglePin(id) {
-      const idx = state.pinnedIds.indexOf(id);
-      if (idx >= 0) {
-        state.pinnedIds.splice(idx, 1);
-        showToast('Removed from Connect the Dots');
-      } else {
-        if (state.pinnedIds.length >= 3) {
-          showToast('Max 3 dispatches pinned at once');
-          return;
-        }
-        state.pinnedIds.push(id);
-        showToast('Pinned to Connect the Dots');
-      }
-
-      try {
-        localStorage.setItem('sf_pinned_ids', JSON.stringify(state.pinnedIds));
-      } catch (e) {}
-
-      updatePinnedBadge();
-      renderFeed();
-    }
-
-    function updatePinnedBadge() {
-      const badge = document.getElementById('pinnedCountBadge');
-      const btn = document.getElementById('connectDotsHeaderBtn');
-      if (badge) badge.textContent = state.pinnedIds.length;
-      if (btn) {
-        if (state.pinnedIds.length >= 2) {
-          btn.classList.add('ring-2', 'ring-rose-500/60', 'border-rose-500/50');
-        } else {
-          btn.classList.remove('ring-2', 'ring-rose-500/60', 'border-rose-500/50');
-        }
-      }
-    }
-
-    // 10. MODAL 1: SCORE BREAKDOWN ("WHY THIS SCORED SO HIGH")
-    function openScoreModal(id) {
-      const item = state.dossiers.find(d => d.id === id);
-      if (!item) return;
-
-      const meta = getFishyRatingMeta(item.coincidenceLevel);
-      const b = item.breakdown || { deviation: 85, timing: 84, multiSource: 88, opacity: 82 };
-
-      document.getElementById('scoreModalHeadline').textContent = item.headline;
-      document.getElementById('scoreModalTierLabel').textContent = meta.label;
-      document.getElementById('scoreModalBigNumber').textContent = `${item.coincidenceLevel}%`;
-
-      const metrics = [
-        {
-          title: "DOESN'T MATCH THE PRESS RELEASE",
-          desc: 'How sharply the hard data or sensor logs clash with the official explanation.',
-          val: b.deviation
-        },
-        {
-          title: 'SUSPICIOUS TIMING',
-          desc: 'Whether it dropped right alongside another major shock, outage, or policy shift.',
-          val: b.timing
-        },
-        {
-          title: 'MULTIPLE RECEIPTS',
-          desc: 'Backed up by independent filings, market data, or peer-reviewed records.',
-          val: b.multiSource
-        },
-        {
-          title: 'HIDDEN BEHIND CLOSED DOORS',
-          desc: 'Degree to which raw records were sealed, redacted, or kept from public review.',
-          val: b.opacity
-        }
-      ];
-
-      document.getElementById('scoreModalMetrics').innerHTML = metrics.map(m => `
-        <div>
-          <div class="flex items-center justify-between text-xs font-bold">
-            <span class="font-mono tracking-wide text-gray-800 dark:text-slate-200">${m.title}</span>
-            <span class="font-mono text-amber-600 dark:text-amber-400">${m.val}%</span>
-          </div>
-          <p class="text-[11px] text-gray-500 dark:text-slate-400 mt-0.5">${m.desc}</p>
-          <div class="w-full h-2 rounded-full bg-paper-subtle dark:bg-night-bg mt-1.5 overflow-hidden">
-            <div class="h-full rounded-full bg-amber-500 dark:bg-amber-400" style="width: ${m.val}%"></div>
-          </div>
-        </div>
-      `).join('');
-
-      openModal('scoreModal');
-    }
-
-    // 11. MODAL 2: CONNECT THE DOTS BOARD
-    function openBoardModal() {
-      const container = document.getElementById('pinnedListContainer');
-      const synthBtn = document.getElementById('synthesizeBtn');
-      const resultBox = document.getElementById('synthesisResultBox');
-
-      resultBox.classList.add('hidden');
-
-      const pinnedItems = state.pinnedIds
-        .map(id => state.dossiers.find(d => d.id === id))
-        .filter(Boolean);
-
-      if (pinnedItems.length === 0) {
-        container.innerHTML = `
-          <div class="p-6 rounded-xl border border-dashed border-paper-border dark:border-night-border text-center text-xs text-gray-500 dark:text-slate-400">
-            No dispatches pinned yet. Tap the bookmark icon in the top-right corner of any 2 or 3 cards to compare them here.
-          </div>
-        `;
-        synthBtn.disabled = true;
-      } else {
-        container.innerHTML = pinnedItems.map(item => `
-          <div class="p-3.5 rounded-xl border bg-paper-bg dark:bg-night-bg border-paper-border dark:border-night-border flex items-start justify-between gap-3">
-            <div>
-              <span class="font-mono text-[10px] font-bold uppercase text-amber-600 dark:text-amber-400">${escapeHTML(item.subject)} • ${item.coincidenceLevel}%</span>
-              <p class="text-xs font-bold text-gray-900 dark:text-white mt-0.5">${escapeHTML(item.headline)}</p>
-            </div>
-            <button onclick="removePinFromBoard('${item.id}')" class="text-xs text-gray-400 hover:text-rose-500 shrink-0">Remove</button>
-          </div>
-        `).join('');
-        synthBtn.disabled = pinnedItems.length < 2;
-      }
-
-      openModal('boardModal');
-    }
-
-    function removePinFromBoard(id) {
-      togglePin(id);
-      openBoardModal();
-    }
-
-    function clearPinnedItems() {
-      state.pinnedIds = [];
-      try {
-        localStorage.setItem('sf_pinned_ids', '[]');
-      } catch (e) {}
-      updatePinnedBadge();
-      renderFeed();
-      openBoardModal();
-    }
-
-    function synthesizeConnection() {
-      const pinnedItems = state.pinnedIds
-        .map(id => state.dossiers.find(d => d.id === id))
-        .filter(Boolean);
-
-      if (pinnedItems.length < 2) return;
-
-      const subjectsList = [...new Set(pinnedItems.map(i => i.subject))];
-      const subjects = subjectsList.join(' + ');
-      const avgScore = Math.round(pinnedItems.reduce((sum, i) => sum + i.coincidenceLevel, 0) / pinnedItems.length);
-      const titles = pinnedItems.map(i => `"${i.headline}"`).join(' and ');
-
-      const hasPolitics = subjectsList.includes('POLITICS');
-      const angleNote = hasPolitics
-        ? 'legislative gatekeepers and geopolitical negotiators shape regulatory timing behind closed doors while capital and institutional insiders position ahead of public announcements'
-        : 'institutional gatekeepers restrict underlying raw telemetry or primary records while capital and policy decisions move ahead of public disclosure';
-
-      const brief = `Cross-referencing ${titles} (${subjects}) reveals a ${avgScore}% composite coincidence signature: ${angleNote}. Audit all linked primary receipts before taking official press releases at face value.`;
-
-      document.getElementById('synthesisOutputText').textContent = brief;
-      document.getElementById('synthesisResultBox').classList.remove('hidden');
-    }
-
-    // 12. MODAL 3: LOG SIGHTING SUBMISSION
-    function openSubmitModal() {
-      openModal('submitModal');
-    }
-
-    function updateScoreSliderLabel(val) {
-      const meta = getFishyRatingMeta(Number(val));
-      document.getElementById('formScorePreview').textContent = `${val}% — ${meta.label}`;
-    }
-
-    function handleSightingSubmit(e) {
-      e.preventDefault();
-
-      const score = Number(document.getElementById('formScore').value) || 84;
-      const today = new Date().toLocaleDateString('en-US', { month: 'short', day: '2-digit', year: 'numeric' }).toUpperCase();
-      const rawMediaUrl = document.getElementById('formMediaUrl').value.trim();
-      const rawMediaCredit = document.getElementById('formMediaCredit').value.trim();
-
-      const newEntry = {
-        id: 'user-' + Date.now(),
-        date: today,
-        region: document.getElementById('formRegion').value,
-        location: 'FIELD DISPATCH',
-        subject: document.getElementById('formSubject').value,
-        coincidenceLevel: score,
-        breakdown: { deviation: score, timing: Math.max(50, score - 3), multiSource: Math.max(50, score - 5), opacity: score },
-        evidenceGrade: 'Field Dispatch Receipt',
-        citationSource: document.getElementById('formCitation').value.trim(),
-        sourceUrl: document.getElementById('formUrl').value.trim(),
-        mediaType: /\.(mp4|webm|ogg)(\?.*)?$/i.test(rawMediaUrl) ? 'video' : 'image',
-        mediaUrl: rawMediaUrl || null,
-        mediaCredit: rawMediaCredit || document.getElementById('formCitation').value.trim(),
-        headline: document.getElementById('formHeadline').value.trim(),
-        plainEnglish: document.getElementById('formPlainEnglish').value.trim(),
-        publicRecord: document.getElementById('formPressRelease').value.trim(),
-        altHypothesis: document.getElementById('formWhyFishy').value.trim()
-      };
-
-      const existing = getUserSubmittedDossiers();
-      existing.unshift(newEntry);
-
-      try {
-        localStorage.setItem('sf_custom_dossiers', JSON.stringify(existing));
-      } catch (err) {}
-
-      document.getElementById('sightingForm').reset();
-      updateScoreSliderLabel(84);
-      closeModal('submitModal');
-
-      mergeAndRenderDossiers([]);
-      fetchDailyFeed();
-      showToast('Saved privately to your browser feed');
-    }
-
-    // 13. MODAL & UTILITY HELPERS
-    function openModal(id) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.classList.remove('hidden');
-      el.classList.add('flex');
-    }
-
-    function closeModal(id) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      el.classList.add('hidden');
-      el.classList.remove('flex');
-    }
-
-    function closeModalOnBackdrop(e, id) {
-      if (e.target && e.target.id === id) {
-        closeModal(id);
-      }
-    }
-
-    let toastTimer = null;
-    function showToast(msg) {
-      const banner = document.getElementById('toastBanner');
-      const text = document.getElementById('toastMessage');
-      if (!banner || !text) return;
-
-      text.textContent = msg;
-      banner.classList.remove('hidden');
-      banner.classList.add('flex');
-
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        banner.classList.add('hidden');
-        banner.classList.remove('flex');
-      }, 2400);
-    }
-
-    function escapeHTML(str) {
-      if (str === null || str === undefined) return '';
+    function escapeHtml(str) {
+      if (!str) return '';
       return String(str)
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
@@ -1532,28 +994,452 @@
         .replace(/'/g, '&#39;');
     }
 
-    // Explicitly expose handlers to window for inline DOM event reliability
-    window.toggleTheme = toggleTheme;
-    window.toggleTodaysFishiest = toggleTodaysFishiest;
-    window.selectCategory = selectCategory;
-    window.handleRegionChange = handleRegionChange;
-    window.handleSearchInput = handleSearchInput;
-    window.resetAllFilters = resetAllFilters;
-    window.setMasterLens = setMasterLens;
-    window.toggleCardLens = toggleCardLens;
-    window.toggleReceipts = toggleReceipts;
-    window.togglePin = togglePin;
-    window.openScoreModal = openScoreModal;
-    window.openBoardModal = openBoardModal;
-    window.removePinFromBoard = removePinFromBoard;
-    window.clearPinnedItems = clearPinnedItems;
-    window.synthesizeConnection = synthesizeConnection;
-    window.openSubmitModal = openSubmitModal;
-    window.updateScoreSliderLabel = updateScoreSliderLabel;
-    window.handleSightingSubmit = handleSightingSubmit;
-    window.closeModal = closeModal;
-    window.closeModalOnBackdrop = closeModalOnBackdrop;
-    window.openModal = openModal;
+    function setMasterLens(lens) {
+      masterLens = lens;
+      activeLensById = {};
+
+      const offBtn = document.getElementById('masterOfficialBtn');
+      const fishyBtn = document.getElementById('masterFishyBtn');
+      if (lens === 'official') {
+        offBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 shadow-sm';
+        fishyBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200';
+      } else {
+        fishyBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all bg-white dark:bg-slate-800 text-amber-700 dark:text-amber-400 shadow-sm';
+        offBtn.className = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200';
+      }
+      applyFilters();
+    }
+
+    function setCardLens(id, lens) {
+      activeLensById[id] = lens;
+      applyFilters();
+    }
+
+    function toggleFishiestMode() {
+      fishiestMode = !fishiestMode;
+      const btn = document.getElementById('fishiestBtn');
+      const banner = document.getElementById('fishiestBanner');
+      if (fishiestMode) {
+        btn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold border transition-all bg-amber-500 border-amber-500 text-slate-950 shadow-sm';
+        banner.classList.remove('hidden');
+      } else {
+        btn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border transition-all bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-amber-500/60';
+        banner.classList.add('hidden');
+      }
+      applyFilters();
+    }
+
+    function toggleReceipts(id) {
+      openReceiptsById[id] = !openReceiptsById[id];
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const topicVal = document.getElementById('topicFilter').value;
+      const regionVal = document.getElementById('regionFilter').value;
+      const query = document.getElementById('searchInput').value.trim().toLowerCase();
+
+      const resetBtn = document.getElementById('resetFiltersBtn');
+      if (topicVal !== 'ALL' || regionVal !== 'ALL' || query !== '' || fishiestMode) {
+        resetBtn.classList.remove('hidden');
+      } else {
+        resetBtn.classList.add('hidden');
+      }
+
+      let filtered = allDossiers.filter(item => {
+        if (topicVal !== 'ALL' && item.subject !== topicVal) return false;
+        if (regionVal !== 'ALL' && item.region !== regionVal) return false;
+        if (query) {
+          const haystack = [
+            item.headline,
+            item.plainEnglish,
+            item.publicRecord,
+            item.altHypothesis,
+            item.subject,
+            item.location,
+            item.citationSource
+          ].join(' ').toLowerCase();
+          if (!haystack.includes(query)) return false;
+        }
+        return true;
+      });
+
+      if (fishiestMode) {
+        filtered = [...filtered].sort((a, b) => (b.coincidenceLevel || 0) - (a.coincidenceLevel || 0));
+      }
+
+      renderFeed(filtered);
+    }
+
+    function resetAllFilters() {
+      document.getElementById('topicFilter').value = 'ALL';
+      document.getElementById('regionFilter').value = 'ALL';
+      document.getElementById('searchInput').value = '';
+      if (fishiestMode) toggleFishiestMode();
+      else applyFilters();
+    }
+
+    function renderFeed(items) {
+      const grid = document.getElementById('dossierGrid');
+      const empty = document.getElementById('emptyState');
+      const counter = document.getElementById('resultsCounter');
+
+      counter.textContent = `SHOWING ${items.length} DECLASSIFIED & ARCHIVE ${items.length === 1 ? 'FILE' : 'FILES'}`;
+
+      if (items.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+
+      grid.innerHTML = items.map((item, idx) => {
+        const score = Number(item.coincidenceLevel) || 80;
+        const tier = getFishyTier(score);
+        const currentLens = activeLensById[item.id] || masterLens;
+        const isPinned = pinnedIds.includes(item.id);
+        const isReceiptsOpen = !!openReceiptsById[item.id];
+        const rankBadge = fishiestMode
+          ? `<span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-extrabold bg-amber-500 text-slate-950">#${idx + 1} FISHIEST</span>`
+          : '';
+
+        let mediaBlock = '';
+        if (item.mediaUrl) {
+          const isVideo = item.mediaType === 'video' || /\.(mp4|webm|ogg)(\?.*)?$/i.test(item.mediaUrl);
+          mediaBlock = `
+            <div class="mt-3 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-950 group">
+              <div class="relative h-48 w-full overflow-hidden bg-slate-900/90 flex items-center justify-center">
+                ${isVideo
+                  ? `<video src="${escapeHtml(item.mediaUrl)}" controls playsinline class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"></video>`
+                  : `<img src="${escapeHtml(item.mediaUrl)}" alt="${escapeHtml(item.headline)}" loading="lazy" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" />`
+                }
+                <div class="hidden w-full h-full px-4 flex flex-col items-center justify-center text-center bg-gradient-to-br from-slate-900 via-slate-950 to-amber-950/40">
+                  <svg class="w-7 h-7 text-amber-400/80 mb-1.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
+                  </svg>
+                  <span class="font-mono text-[10px] font-bold tracking-widest uppercase text-amber-400">ARCHIVAL VISUAL RECORD</span>
+                  <span class="mt-1 text-xs font-semibold text-slate-300">${escapeHtml(item.location || item.subject)}</span>
+                </div>
+                <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md font-mono text-[10px] font-semibold bg-slate-950/75 text-slate-200 backdrop-blur-sm border border-white/10">
+                  📍 ${escapeHtml(item.location || item.region)}
+                </span>
+              </div>
+              <div class="px-3 py-1.5 bg-slate-100/95 dark:bg-slate-950/95 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[10px] font-mono text-slate-500 dark:text-slate-400">
+                <span class="truncate">ATTRIBUTION: ${escapeHtml(item.mediaCredit || item.citationSource || 'Source: Wikimedia Commons / Public Domain')}</span>
+                ${item.sourceUrl ? `<a href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="text-amber-600 dark:text-amber-400 hover:underline shrink-0 ml-2 font-semibold">Origin ↗</a>` : ''}
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <article class="dossier-card rounded-2xl bg-white dark:bg-slate-900/95 border border-slate-200/90 dark:border-slate-800/90 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <!-- Top Metadata Row -->
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  ${rankBadge}
+                  <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold uppercase tracking-wider bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                    ${escapeHtml(item.subject)}
+                  </span>
+                  <span class="font-mono text-[10px] text-slate-400 uppercase">
+                    ${escapeHtml(item.region)}
+                  </span>
+                </div>
+
+                <!-- Right: Clickable Fishiness Badge + Pin Bookmark -->
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button
+                    onclick="openScoreModal('${escapeHtml(item.id)}')"
+                    title="Click to inspect 4-factor Fishiness breakdown"
+                    class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-mono font-bold border transition-transform hover:scale-105 ${tier.classes}"
+                  >
+                    <span>${score}%</span>
+                    <span>${tier.label}</span>
+                  </button>
+
+                  <button
+                    onclick="togglePinDossier('${escapeHtml(item.id)}')"
+                    title="${isPinned ? 'Pinned to Connect Dots Board' : '+ Connect Dots (Pin to Board)'}"
+                    class="p-1.5 rounded-lg border transition-colors ${
+                      isPinned
+                        ? 'bg-amber-500/20 border-amber-500 text-amber-600 dark:text-amber-400'
+                        : 'border-slate-200 dark:border-slate-800 text-slate-400 hover:text-amber-500 hover:border-amber-500/50'
+                    }"
+                  >
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="${isPinned ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2">
+                      <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Headline -->
+              <h2 class="mt-3 text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-snug tracking-tight">
+                ${escapeHtml(item.headline)}
+              </h2>
+
+              <!-- Copyright-Safe Archival Visual -->
+              ${mediaBlock}
+
+              <!-- In Plain English -->
+              <div class="mt-3.5">
+                <p class="font-mono text-[10px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 mb-1">
+                  IN PLAIN ENGLISH
+                </p>
+                <p class="text-xs sm:text-[13px] text-slate-700 dark:text-slate-300 leading-relaxed">
+                  ${escapeHtml(item.plainEnglish)}
+                </p>
+              </div>
+
+              <!-- Dual-Lens Switcher: The Press Release vs Why It's Fishy? -->
+              <div class="mt-4 pt-3.5 border-t border-slate-200/80 dark:border-slate-800/80">
+                <div class="flex items-center gap-1.5 mb-2.5">
+                  <button
+                    onclick="setCardLens('${escapeHtml(item.id)}', 'official')"
+                    class="flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-bold uppercase tracking-wide border transition-all ${
+                      currentLens === 'official'
+                        ? 'bg-emerald-500/12 border-emerald-500/40 text-emerald-700 dark:text-emerald-400'
+                        : 'bg-transparent border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                    }"
+                  >
+                    THE PRESS RELEASE
+                  </button>
+                  <button
+                    onclick="setCardLens('${escapeHtml(item.id)}', 'fishy')"
+                    class="flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-bold uppercase tracking-wide border transition-all ${
+                      currentLens === 'fishy'
+                        ? 'bg-amber-500/15 border-amber-500/45 text-amber-700 dark:text-amber-300'
+                        : 'bg-transparent border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                    }"
+                  >
+                    WHY IT'S FISHY?
+                  </button>
+                </div>
+
+                <div class="p-3 rounded-xl text-xs sm:text-[13px] leading-relaxed ${
+                  currentLens === 'official'
+                    ? 'bg-emerald-500/5 border border-emerald-500/20 text-slate-700 dark:text-slate-200'
+                    : 'bg-amber-500/8 border border-amber-500/25 text-slate-800 dark:text-slate-100'
+                }">
+                  ${escapeHtml(currentLens === 'official' ? item.publicRecord : item.altHypothesis)}
+                </div>
+              </div>
+            </div>
+
+            <!-- Collapsible Receipts Footer -->
+            <div class="mt-4 pt-2.5 border-t border-slate-200/70 dark:border-slate-800/70">
+              <div class="flex items-center justify-between text-[11px]">
+                <button
+                  onclick="toggleReceipts('${escapeHtml(item.id)}')"
+                  class="inline-flex items-center gap-1 font-mono font-semibold text-slate-600 dark:text-slate-400 hover:text-amber-600 dark:hover:text-amber-400"
+                >
+                  <span>Receipts ${isReceiptsOpen ? '▴' : '▾'}</span>
+                </button>
+                <span class="font-mono text-[10px] text-slate-400 uppercase">${escapeHtml(item.date || 'ARCHIVE')}</span>
+              </div>
+
+              ${isReceiptsOpen ? `
+                <div class="mt-2.5 p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-[11px] space-y-2">
+                  <div class="flex items-center justify-between gap-2 flex-wrap">
+                    <span class="px-2 py-0.5 rounded-md font-mono text-[10px] font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border border-emerald-500/25">
+                      ${escapeHtml(item.evidenceGrade || 'Declassified Gov File')}
+                    </span>
+                    ${item.sourceUrl ? `
+                      <a href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="font-mono font-bold text-amber-600 dark:text-amber-400 hover:underline">
+                        Verify Source ↗
+                      </a>
+                    ` : ''}
+                  </div>
+                  <p class="text-slate-600 dark:text-slate-300 leading-snug">
+                    <strong>Primary Record &amp; Literature:</strong> ${escapeHtml(item.citationSource)}
+                  </p>
+                </div>
+              ` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openScoreModal(id) {
+      const item = allDossiers.find(d => d.id === id);
+      if (!item) return;
+      const score = Number(item.coincidenceLevel) || 80;
+      const tier = getFishyTier(score);
+      const b = item.breakdown || {
+        deviation: Math.min(98, score + 2),
+        timing: Math.max(60, score - 3),
+        multiSource: Math.min(98, score + 1),
+        opacity: Math.min(99, score + 3)
+      };
+
+      document.getElementById('scoreModalTitle').textContent = item.headline;
+      document.getElementById('scoreModalTier').textContent = tier.label.toUpperCase();
+      document.getElementById('scoreModalBigNum').textContent = `${score}%`;
+
+      document.getElementById('metricDeviationVal').textContent = `${b.deviation}%`;
+      document.getElementById('metricDeviationBar').style.width = `${b.deviation}%`;
+
+      document.getElementById('metricTimingVal').textContent = `${b.timing}%`;
+      document.getElementById('metricTimingBar').style.width = `${b.timing}%`;
+
+      document.getElementById('metricMultiVal').textContent = `${b.multiSource}%`;
+      document.getElementById('metricMultiBar').style.width = `${b.multiSource}%`;
+
+      document.getElementById('metricOpacityVal').textContent = `${b.opacity}%`;
+      document.getElementById('metricOpacityBar').style.width = `${b.opacity}%`;
+
+      document.getElementById('scoreModal').classList.remove('hidden');
+    }
+
+    function togglePinDossier(id) {
+      if (pinnedIds.includes(id)) {
+        pinnedIds = pinnedIds.filter(pid => pid !== id);
+      } else {
+        if (pinnedIds.length >= 3) {
+          pinnedIds.shift();
+        }
+        pinnedIds.push(id);
+      }
+      localStorage.setItem('sf_pinned_ids', JSON.stringify(pinnedIds));
+      updatePinBadge();
+      applyFilters();
+    }
+
+    function updatePinBadge() {
+      const badge = document.getElementById('pinCountBadge');
+      const boardBtn = document.getElementById('boardBtn');
+      badge.textContent = `${pinnedIds.length}/3`;
+      if (pinnedIds.length >= 2) {
+        boardBtn.classList.add('border-amber-500', 'ring-1', 'ring-amber-500/40');
+      } else {
+        boardBtn.classList.remove('border-amber-500', 'ring-1', 'ring-amber-500/40');
+      }
+    }
+
+    function openBoardModal() {
+      const container = document.getElementById('pinnedListContainer');
+      const synthBtn = document.getElementById('synthesizeBtn');
+      const outputBox = document.getElementById('synthesisOutputBox');
+      outputBox.classList.add('hidden');
+
+      const pinnedItems = pinnedIds
+        .map(id => allDossiers.find(d => d.id === id))
+        .filter(Boolean);
+
+      if (pinnedItems.length === 0) {
+        container.innerHTML = `
+          <div class="p-6 text-center rounded-xl border border-dashed border-slate-300 dark:border-slate-700 text-xs text-slate-500 dark:text-slate-400">
+            No vault files pinned yet. Click the bookmark icon in the top-right corner of any 2 or 3 cards to connect them here.
+          </div>
+        `;
+        synthBtn.disabled = true;
+      } else {
+        container.innerHTML = pinnedItems.map(item => `
+          <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 flex items-start justify-between gap-3">
+            <div>
+              <span class="font-mono text-[10px] font-bold text-amber-600 dark:text-amber-400">${escapeHtml(item.subject)} • ${item.coincidenceLevel}%</span>
+              <p class="text-xs font-bold text-slate-900 dark:text-slate-100 mt-0.5">${escapeHtml(item.headline)}</p>
+            </div>
+            <button onclick="togglePinDossier('${escapeHtml(item.id)}'); openBoardModal();" class="text-xs text-slate-400 hover:text-rose-500 shrink-0">Remove</button>
+          </div>
+        `).join('');
+        synthBtn.disabled = pinnedItems.length < 2;
+      }
+
+      document.getElementById('boardModal').classList.remove('hidden');
+    }
+
+    function clearPinnedDossiers() {
+      pinnedIds = [];
+      localStorage.setItem('sf_pinned_ids', '[]');
+      updatePinBadge();
+      applyFilters();
+      openBoardModal();
+    }
+
+    function synthesizeConnections() {
+      const pinnedItems = pinnedIds
+        .map(id => allDossiers.find(d => d.id === id))
+        .filter(Boolean);
+      if (pinnedItems.length < 2) return;
+
+      const subjects = [...new Set(pinnedItems.map(i => i.subject))];
+      const locations = [...new Set(pinnedItems.map(i => i.location))];
+      const avgScore = Math.round(pinnedItems.reduce((acc, i) => acc + (Number(i.coincidenceLevel) || 80), 0) / pinnedItems.length);
+
+      const brief = `Cross-referencing ${pinnedItems.length} pinned files across ${subjects.join(' + ')} (${locations.join(' ↔ ')}) yields a composite anomaly signal of ${avgScore}%. Every selected record shares a recurring institutional pattern: verified physical or archival anomalies (FOIA logs, military sensor telemetry, or ancient inscriptions) exist in the public record, yet critical operational layers—such as post-1970s test compartments, restricted cave/museum excavations, or spacetime metric programs—remain sealed behind classification or academic gatekeeping. Examined together, these files suggest compartmentalized continuity rather than isolated coincidences.`;
+
+      document.getElementById('synthesisOutputText').textContent = brief;
+      document.getElementById('synthesisOutputBox').classList.remove('hidden');
+    }
+
+    function openLogModal() {
+      document.getElementById('logModal').classList.remove('hidden');
+    }
+
+    function submitSighting(e) {
+      e.preventDefault();
+      const score = Math.min(99, Math.max(50, parseInt(document.getElementById('logScore').value, 10) || 85));
+      const newEntry = {
+        id: 'user-' + Date.now(),
+        date: 'MY ARCHIVE NOTE',
+        region: document.getElementById('logRegion').value,
+        location: document.getElementById('logLocation').value.trim().toUpperCase(),
+        subject: document.getElementById('logTopic').value,
+        coincidenceLevel: score,
+        breakdown: {
+          deviation: score,
+          timing: Math.max(55, score - 4),
+          multiSource: Math.max(55, score - 2),
+          opacity: Math.min(99, score + 2)
+        },
+        evidenceGrade: 'Private User Log',
+        citationSource: document.getElementById('logCitation').value.trim(),
+        sourceUrl: document.getElementById('logUrl').value.trim(),
+        mediaType: 'image',
+        mediaUrl: document.getElementById('logMediaUrl').value.trim() || null,
+        mediaCredit: document.getElementById('logMediaCredit').value.trim() || null,
+        headline: document.getElementById('logHeadline').value.trim(),
+        plainEnglish: document.getElementById('logPlain').value.trim(),
+        publicRecord: document.getElementById('logOfficial').value.trim(),
+        altHypothesis: document.getElementById('logFishy').value.trim()
+      };
+
+      let existing = [];
+      try {
+        existing = JSON.parse(localStorage.getItem('sf_user_sightings') || '[]');
+      } catch (err) {
+        existing = [];
+      }
+      existing.unshift(newEntry);
+      localStorage.setItem('sf_user_sightings', JSON.stringify(existing));
+
+      document.getElementById('sightingForm').reset();
+      closeModal('logModal');
+      loadAllDossiers();
+    }
+
+    function openHelpModal() {
+      document.getElementById('helpModal').classList.remove('hidden');
+    }
+
+    function closeModal(modalId) {
+      document.getElementById(modalId).classList.add('hidden');
+    }
+
+    function closeModalOnBackdrop(event, modalId) {
+      if (event.target && event.target.id === modalId) {
+        closeModal(modalId);
+      }
+    }
+
+    // Boot
+    initTheme();
+    loadAllDossiers();
+    initVisitorCounter();
   </script>
 </body>
 </html>
