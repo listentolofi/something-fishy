@@ -1,6 +1,150 @@
 {
-  "updatedAt": "Dec 01, 2026 13:57 UTC",
+  "updatedAt": "Dec 02, 2026 01:44 UTC",
   "items": [
+    {
+      "id": "auto-0b37593982-0",
+      "date": "DEC 02, 2026",
+      "region": "EUROPE",
+      "location": "MAX PLANCK INSTITUTE",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 85,
+        "multiSource": 78,
+        "opacity": 90
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Physical Review Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-quantum-technique-reveals-molecule-affect.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-graphic-illustration.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Quantum Surveillance of Molecular Environments",
+      "plainEnglish": "Scientists found a way to use quantum light to watch how molecules react to their surroundings in real-time. This lets us see changes that happen in less than a billionth of a second.",
+      "publicRecord": "Researchers have developed a quantum light technique to observe molecular interactions on femtosecond timescales. The study demonstrates how environmental factors fundamentally alter molecular behavior in chemical and biological systems.",
+      "altHypothesis": "If we can observe and manipulate these quadrillionth-of-a-second shifts, we are accessing the raw control layer of physical reality, potentially allowing for the rewriting of chemical bonds before they even form."
+    },
+    {
+      "id": "auto-0ed263a3ac-1",
+      "date": "DEC 02, 2026",
+      "region": "EUROPE",
+      "location": "DELFT UNIVERSITY OF TECHNOLOGY",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 88,
+        "multiSource": 80,
+        "opacity": 85
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "Phys.org / Quantum Simulations Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-quantum.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Wireless Protocols Stabilize Fragile Qubit States",
+      "plainEnglish": "Researchers are using wireless communication tricks to fix mistakes in quantum computers before they crash. This helps keep the delicate information from being destroyed by outside noise.",
+      "publicRecord": "A new simulation utilizes wireless communication techniques to enhance quantum error correction. By addressing the sensitivity of qubits to environmental noise, the method prevents the accumulation of calculation-derailing errors.",
+      "altHypothesis": "The use of standard wireless protocols to 'correct' quantum states suggests a bridge between classical signals and the quantum fabric that implies our digital infrastructure could inadvertently interact with quantum reality."
+    },
+    {
+      "id": "auto-97f3252d9e-2",
+      "date": "DEC 02, 2026",
+      "region": "EUROPE",
+      "location": "VIENNA CENTER FOR QUANTUM SCIENCE",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 97,
+      "breakdown": {
+        "deviation": 98,
+        "timing": 94,
+        "multiSource": 91,
+        "opacity": 95
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Physical Review A Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-gravity-ever-be.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Theoretical Repulsive Gravity Discovered in Quantum States",
+      "plainEnglish": "New research suggests that gravity might be able to push things away instead of just pulling them. This would only happen in the tiny world of quantum physics where particles can be in two places at once.",
+      "publicRecord": "A paper in Physical Review A explores the possibility of repulsive gravity through quantum superposition. The theory posits that particles in multiple locations simultaneously could experience a 'flip' in gravitational attraction.",
+      "altHypothesis": "If gravity can be inverted at the quantum level, the 'laws' of physics are merely local suggestions that can be bypassed with the right superposition, potentially leading to anti-gravity propulsion."
+    },
+    {
+      "id": "auto-7800d9878e-3",
+      "date": "DEC 02, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "ADELAIDE, AUSTRALIA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 80,
+        "timing": 82,
+        "multiSource": 89,
+        "opacity": 78
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org / Geological Survey Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-improves.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Prehistoric Mega-Quake Evidence Found Beneath Adelaide",
+      "plainEnglish": "Geologists found evidence of a massive ancient earthquake under a major city in Australia. They also discovered that the network of cracks in the ground is much more complex than they thought.",
+      "publicRecord": "Investigations into the Para Fault beneath Adelaide have revealed evidence of a large prehistoric seismic event. The study identifies a more intricate network of fault strands than previously mapped by geological surveys.",
+      "altHypothesis": "The sudden 'discovery' of complex fault lines under major infrastructure suggests our geological maps are missing critical data about the ground we build on, or that seismic activity is shifting in ways we don't understand."
+    },
+    {
+      "id": "auto-37a8e32c84-4",
+      "date": "DEC 02, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GLOBAL CLIMATE OBSERVATORY",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 70,
+        "timing": 90,
+        "multiSource": 85,
+        "opacity": 72
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Climate Research Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/extreme-flooding.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Statistical Surge in Record-Breaking El Niño Probability",
+      "plainEnglish": "A new study says that climate change has made a massive, record-breaking weather event six times more likely this year. This means we are seeing weather patterns that are much more intense than ever before.",
+      "publicRecord": "New research indicates that human-induced climate change has increased the probability of a record-breaking 2026 El Niño by sixfold. The study highlights significant intensification compared to preindustrial climate models.",
+      "altHypothesis": "The extreme acceleration of these cycles suggests a planetary feedback loop that is moving faster than any current mitigation strategy can handle, pointing toward a total atmospheric shift."
+    },
+    {
+      "id": "auto-3cc1d539d8-5",
+      "date": "DEC 02, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "UNIVERSITY OF SURREY",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 72,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 75,
+        "multiSource": 82,
+        "opacity": 95
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "University of Surrey / EU Commission Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-eu-environmental-footprint-hotel.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/hotel-1.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Universal Environmental Tracking Implemented via Hotel Records",
+      "plainEnglish": "A new tool proves that the government can track the environmental impact of hotels using records they already keep. This makes it easy to enforce new green rules without needing extra paperwork.",
+      "publicRecord": "Research from the University of Surrey confirms that the EU's Product Environmental Footprint rules can be applied to existing hotel records. The calculator demonstrates the feasibility of sector-wide environmental monitoring.",
+      "altHypothesis": "This 'calculator' effectively turns standard business receipts into a mandatory carbon-surveillance tool, retroactively auditing private enterprise through existing data streams."
+    },
     {
       "id": "auto-9f3cf65cae-0",
       "date": "DEC 01, 2026",
@@ -432,54 +576,6 @@
       "plainEnglish": "Intelligence officers were reportedly warned that a bomb was moving toward a town, but they didn't stop it. New evidence suggests the British security forces might have covered up what they knew to protect their secret sources.",
       "publicRecord": "Investigative findings suggest British security forces received specific warnings regarding the Omagh bombing before it occurred. The report questions why no intervention took place and examines the role of MI5 in the subsequent handling of evidence.",
       "altHypothesis": "The failure to act suggests a 'controlled' tragedy where intelligence assets were protected at the cost of civilian lives, a recurring pattern in deep-state preservation."
-    },
-    {
-      "id": "auto-d4e40471b3-4",
-      "date": "DEC 01, 2026",
-      "region": "EUROPE",
-      "location": "UNIVERSITY OF TOKYO / CERN",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 76,
-      "breakdown": {
-        "deviation": 91,
-        "timing": 72,
-        "multiSource": 80,
-        "opacity": 85
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Physical Review Letters / Phys.org, DEC 01, 2026",
-      "sourceUrl": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/black-hole-1.jpg",
-      "mediaCredit": "Phys.org / Science X",
-      "headline": "QUANTUM PROBES UNABLE TO REACH BLACK HOLE SINGULARITY",
-      "plainEnglish": "Scientists found that our best quantum tools might never be able to see the very center of a black hole. This means the 'singularity' might not even be a real physical thing, but a sign that our understanding of reality is broken.",
-      "publicRecord": "Physicists have determined that a black hole's singularity may lie forever out of reach for certain quantum probes. The study explores whether the singularity is a physical object or a mathematical breakdown indicating incomplete physics.",
-      "altHypothesis": "If the singularity is unreachable by quantum probes, it may function as a cosmic firewall, suggesting our universe is a closed system with hard-coded limits on data retrieval."
-    },
-    {
-      "id": "auto-0a17491639-5",
-      "date": "DEC 01, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PREHISTORIC EXCAVATION SITES",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 83,
-      "breakdown": {
-        "deviation": 94,
-        "timing": 75,
-        "multiSource": 82,
-        "opacity": 70
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily / Archaeological Reports, DEC 01, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "500,000-YEAR-OLD KEEPSAKES REVEAL ADVANCED ANCIENT COGNITION",
-      "plainEnglish": "Humans living half a million years ago were collecting pretty stones and old tools just to keep them, much like we collect souvenirs today. This shows they had a much more complex sense of memory and identity than we previously thought.",
-      "publicRecord": "New research suggests prehistoric humans collected colorful stones and fossils as personal keepsakes as far back as 500,000 years ago. Scientists propose this behavior was fundamental in shaping the evolution of human memory and social identity.",
-      "altHypothesis": "The collection of 'ancient' tools by even earlier humans suggests a cycle of lost civilizations where prehistoric ancestors were already acting as archaeologists of their own forgotten past."
     }
   ]
 }
