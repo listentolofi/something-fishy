@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 05, 2026 01:03 UTC",
+  "updatedAt": "Dec 05, 2026 08:44 UTC",
   "items": [
+    {
+      "id": "auto-f838f7851a-0",
+      "date": "DEC 05, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 95,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / Congressional Task Force Dec 05, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Congressional Report Confirms CIA Obstruction in JFK Investigation",
+      "plainEnglish": "A new government report says the CIA purposely hid information and lied to people investigating the death of President Kennedy. Even after decades, the full truth is still being blocked from the public.",
+      "publicRecord": "The House Committee on Oversight’s Task Force on the Declassification of Federal Secrets released a staff report examining the handling of 1963 assassination records. The report concludes that the CIA actively misled investigators and shaped public opinion to prevent full statutory disclosure.",
+      "altHypothesis": "The continued suppression suggests that the 'national security' risks cited are not about historical figures, but about institutional methods of narrative control that remain active in the present day."
+    },
+    {
+      "id": "auto-0733111afe-1",
+      "date": "DEC 05, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WRIGHT-PATTERSON AIR FORCE BASE",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 91,
+        "timing": 85,
+        "multiSource": 88,
+        "opacity": 94
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "The Black Vault / FOIA Release Dec 05, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Unidentified Drone Swarms Jammed Military Comms at Wright-Patterson",
+      "plainEnglish": "Mysterious drones flew in perfect patterns over a major Air Force base and messed up military radio signals. The FBI and Air Force still don't know who was flying them or how they were so advanced.",
+      "publicRecord": "Newly released FOIA records detail synchronized drone formations and reported radio interference affecting military personnel at Wright-Patterson Air Force Base. Despite FBI involvement and a two-year investigation, the operators and origin of the craft remain classified as unidentified.",
+      "altHypothesis": "The inability of the Air Force to intercept or identify these craft suggests a massive gap in domestic airspace security or the testing of 'ghost' technology by a non-state actor with superior electronic warfare capabilities."
+    },
+    {
+      "id": "auto-d7d4eb33e8-2",
+      "date": "DEC 05, 2026",
+      "region": "EUROPE",
+      "location": "WREXHAM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 89,
+        "multiSource": 84,
+        "opacity": 91
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK Dec 05, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Secret UK-Israel Arms Pipeline Exposed in Wrexham Factory",
+      "plainEnglish": "A factory in a small UK town has been secretly making parts for drones used by a large Israeli weapons company. These drones were reportedly involved in a strike that killed British aid workers.",
+      "publicRecord": "Cargo documents obtained by investigative journalists reveal a direct link between a manufacturing facility in Wrexham and Elbit Systems. The records suggest the factory supplies components for the Hermes 450 drone fleet used in recent combat operations.",
+      "altHypothesis": "This 'black' supply chain likely bypasses standard export scrutiny, indicating a shadow procurement network designed to maintain plausible deniability for the UK government regarding its involvement in foreign conflicts."
+    },
+    {
+      "id": "auto-e3cb8cdc77-3",
+      "date": "DEC 05, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PHNOM PENH",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 82,
+        "timing": 74,
+        "multiSource": 80,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org Dec 05, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/textile-cambodia.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "Extreme Heat Anomalies Threaten Global Textile Supply Chains",
+      "plainEnglish": "Workers in Cambodia are facing such extreme heat that it is becoming impossible for them to keep making clothes. This shift in climate is starting to break the way the global fashion industry works.",
+      "publicRecord": "A scientific report highlights the impact of rising temperatures on Cambodia's 900,000 garment workers. The data suggests that environmental shifts are reaching a tipping point that will force a total restructuring of global manufacturing hubs.",
+      "altHypothesis": "The focus on 'fashion' masks a larger ecological collapse where human labor in the Global South is becoming physically impossible, signaling a forced migration event that global powers are desperate to manage quietly."
+    },
     {
       "id": "auto-68babba314-0",
       "date": "DEC 05, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Salty lakes make up half of the world's lake water, but people usually think they are empty. New research shows they are actually full of life and very important for the planet.",
       "publicRecord": "A global study coordinated by the UFZ examined 85 saline lakes across 20 countries. The findings challenge the perception that these areas have low biodiversity, revealing them as critical ecological hubs.",
       "altHypothesis": "The sudden scientific focus on high-salinity environments may be a precursor to identifying extremophile life forms that mirror those found on Jovian moons."
-    },
-    {
-      "id": "auto-8a62a1c72d-4",
-      "date": "DEC 03, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "GREENLAND ICE SHEET",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 81,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 82
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org Dec 03, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-meltwater-greenland-ice-sheet.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/greenlands-meltwater-f.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "The Vanishing Flow: Tracking Greenland's Sub-Glacial Runoff",
-      "plainEnglish": "As Greenland's ice melts, the water is disappearing into the ocean in ways we don't fully understand. Scientists are trying to figure out where it goes and how it changes the sea.",
-      "publicRecord": "New research highlights the uncertainty regarding the destination of meltwater from the Greenland ice sheet. This influx of fresh water is expected to significantly alter ocean currents and marine ecosystems.",
-      "altHypothesis": "The missing meltwater data suggests the existence of massive sub-oceanic thermal vents or crustal fissures that are absorbing runoff at an accelerating rate."
-    },
-    {
-      "id": "auto-145acd9f96-5",
-      "date": "DEC 03, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "LAKE TOBA, SUMATRA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 85,
-        "multiSource": 82,
-        "opacity": 88
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org Dec 03, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-ambient-noise-reveals-toba-supervolcano.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ambient-noise-reveals.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Acoustic Imaging: Mapping the Toba Supervolcano's Magma Chamber",
-      "plainEnglish": "Scientists are using background noise from the Earth to see inside the Toba supervolcano. This helps them understand the structure of the volcano that almost wiped out humans long ago.",
-      "publicRecord": "Researchers have utilized ambient noise tomography to reveal the internal structure of the Toba volcano in Sumatra. This follows its massive eruption 74,000 years ago, which ejected over 5,000 cubic kilometers of magma.",
-      "altHypothesis": "Monitoring ambient noise may be a cover for detecting rhythmic seismic pulses that suggest the supervolcano is being artificially stimulated or stabilized."
-    },
-    {
-      "id": "auto-73713584d2-0",
-      "date": "DEC 03, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PHILADELPHIA-NEW YORK CORRIDOR",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 90,
-        "multiSource": 60,
-        "opacity": 95
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault - DEC 03, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/faa-releases-records-on-major-northeast-air-traffic-control-outage-but-key-technical-details-remain-missing/?utm_source=rss&utm_medium=rss&utm_campaign=faa-releases-records-on-major-northeast-air-traffic-control-outage-but-key-technical-details-remain-missing",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "FAA Redacts Technical Core of Northeast Airspace Blackout",
-      "plainEnglish": "The government released papers about a massive flight shutdown in the Northeast, but they hid the actual technical reason why it happened.",
-      "publicRecord": "FOIA documents reveal a total air traffic control failure on September 21, 2026, affecting Philadelphia and New York. While the timeline is clear, the FAA withheld specific technical logs citing security concerns.",
-      "altHypothesis": "If the failure was a simple software glitch, there would be no need to scrub the technical data; the omission suggests an external interference or a systemic vulnerability the FAA cannot admit."
-    },
-    {
-      "id": "auto-4b2b291dce-1",
-      "date": "DEC 03, 2026",
-      "region": "AMERICAS",
-      "location": "LEVELLAND, TEXAS",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 92,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 95,
-        "opacity": 80
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault - DEC 03, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-the-levelland-ufo-incident-1957",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Levelland Archive: Electrical Interference and Nuclear Proximity",
-      "plainEnglish": "A famous 1957 case where a UFO supposedly stalled car engines is being re-examined for its links to nuclear sites.",
-      "publicRecord": "The archive details multiple independent witnesses in Texas who reported their vehicles dying as a glowing object passed. Project Blue Book dismissed it as 'ball lightning,' despite clear patterns of electromagnetic interference.",
-      "altHypothesis": "The proximity to nuclear systems suggests these encounters weren't just sightings, but active probes into US strategic infrastructure that the government still classifies as atmospheric anomalies."
     }
   ]
 }
