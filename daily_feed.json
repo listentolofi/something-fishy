@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 05, 2026 20:44 UTC",
+  "updatedAt": "Dec 06, 2026 00:52 UTC",
   "items": [
+    {
+      "id": "auto-0d44e6d682-0",
+      "date": "DEC 06, 2026",
+      "region": "AMERICAS",
+      "location": "O'HARE INTERNATIONAL AIRPORT, CHICAGO",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 85,
+        "opacity": 95
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault DEC 06, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The O'Hare Hole: Declassified Records of the 2006 Disc Sighting",
+      "plainEnglish": "Pilots and airport staff saw a metallic saucer hover over a gate before punching a hole through the clouds. The government initially dismissed it as a weather phenomenon despite multiple professional witnesses.",
+      "publicRecord": "The Black Vault has compiled a comprehensive dossier on the November 7, 2006, event at O'Hare International Airport. Reports from United Airlines employees describe a disc-shaped craft that accelerated vertically, leaving a physical void in the cloud layer.",
+      "altHypothesis": "The FAA's refusal to investigate 'weather' that pilots clearly identified as a craft suggests a coordinated effort to suppress civilian sightings of advanced propulsion."
+    },
+    {
+      "id": "auto-d1cd64153a-1",
+      "date": "DEC 06, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UNITED KINGDOM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 75,
+        "multiSource": 80,
+        "opacity": 88
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "Declassified UK DEC 06, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/trump-is-accused-of-committing-war-crimes-with-this-missile-now-were-buying-it/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Hellfire Legacy: UK Proceeds with Controversial Missile Acquisition",
+      "plainEnglish": "The British government is spending £190 million on a missile system previously linked to potential war crimes. This purchase moves forward despite international concerns about how the weapon was used in the past.",
+      "publicRecord": "Declassified UK reports that Britain is finalizing a multi-million pound deal for a missile system associated with US operations under the Trump administration. The UN has previously flagged the use of this specific hardware in incidents involving civilian casualties.",
+      "altHypothesis": "Procurement of 'black-listed' munitions suggests a standardization of high-collateral weaponry that bypasses traditional ethical oversight."
+    },
+    {
+      "id": "auto-d9f5aab3a2-2",
+      "date": "DEC 06, 2026",
+      "region": "EUROPE",
+      "location": "LAUSANNE, SWITZERLAND",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 86,
+      "breakdown": {
+        "deviation": 94,
+        "timing": 82,
+        "multiSource": 78,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org DEC 06, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/false-colored-optical.jpg",
+      "mediaCredit": "EPFL / Phys.org",
+      "headline": "Quantum Scaling: EPFL Engineers First 'Giant Atom' for Light Manipulation",
+      "plainEnglish": "Scientists have built a massive artificial atom that interacts with light in ways that normal atoms cannot. This allows them to control quantum information much more easily than before.",
+      "publicRecord": "Researchers at EPFL have successfully demonstrated a 'giant atom' within a controlled photonic environment. This breakthrough allows for the study of light-matter interactions at a scale previously thought impossible in quantum physics.",
+      "altHypothesis": "Scaling quantum effects to 'giant' proportions may inadvertently bridge the gap between microscopic uncertainty and macroscopic reality, potentially allowing for the manipulation of physical constants."
+    },
     {
       "id": "auto-3de7318fc5-0",
       "date": "DEC 05, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "Hidden movements deep in the ocean are actually controlling the massive waves of air that cause deadly cold snaps. Understanding this link explains why some winters become suddenly and unexpectedly fatal.",
       "publicRecord": "Researchers identified a mechanism where ocean-driven atmospheric waves trigger extreme winter weather events. The study links specific oceanic thermal patterns to the destabilization of the polar vortex and subsequent cold outbreaks.",
       "altHypothesis": "The 'hidden' nature of this influence suggests we have been looking at the wrong variables for climate stability. If the ocean can trigger atmospheric collapse this precisely, it implies a level of planetary 'tuning' or geo-engineering we don't yet control."
-    },
-    {
-      "id": "auto-0302b6cc2f-5",
-      "date": "DEC 04, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "HEFEI / CHINESE ACADEMY OF SCIENCES",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 97,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 95,
-        "multiSource": 82,
-        "opacity": 94
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org / Chinese Academy of Sciences DEC 04, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-ground-based-lidar-ice-crystal.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ground-based-lidar-ide.jpg",
-      "mediaCredit": "Liu Dong / Hefei Institutes",
-      "headline": "Advanced Lidar Mapping Unveils Secret Composition of High-Altitude Clouds",
-      "plainEnglish": "New laser technology can now identify the exact type of ice crystals hiding inside clouds. This helps scientists understand how clouds reflect heat and affect the weather.",
-      "publicRecord": "The Hefei Institutes of Physical Science developed a ground-based lidar system capable of distinguishing between various ice crystal geometries. This provides unprecedented data on cloud microphysics and radiative forcing.",
-      "altHypothesis": "Distinguishing specific crystal types allows for the detection of artificial seeding agents previously invisible to standard radar. This technology effectively ends the era of 'invisible' atmospheric modification programs and clandestine weather warfare."
-    },
-    {
-      "id": "auto-2e02daa5b7-0",
-      "date": "DEC 04, 2026",
-      "region": "EUROPE",
-      "location": "GENEVA, CERN / UNIVERSITY OF BASEL",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 91,
-        "multiSource": 85,
-        "opacity": 78
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / University of Basel - Dec 04, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-wireless-communications-technique-quantum-error.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2019/1-quantum.jpg",
-      "mediaCredit": "University of Basel",
-      "headline": "Quantum Noise Suppression Mimics Signal Cloaking",
-      "plainEnglish": "Scientists found a way to stop quantum computers from making mistakes by using a trick from cell phone technology. This makes the fragile data bits much more stable.",
-      "publicRecord": "Researchers at the University of Basel applied wireless communication techniques to stabilize qubits against environmental noise. The study demonstrates that error correction can be significantly improved by treating quantum interference as a signal processing challenge.",
-      "altHypothesis": "If quantum errors are actually 'leakage' from parallel timelines, this technique doesn't just fix math; it effectively seals the barrier between realities."
-    },
-    {
-      "id": "auto-699f7c1395-1",
-      "date": "DEC 04, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "UNIVERSITY OF MARYLAND",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 75,
-        "multiSource": 88,
-        "opacity": 94
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Phys.org / University of Maryland - Dec 04, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/pinpointing-pollution-1.jpg",
-      "mediaCredit": "University of Maryland",
-      "headline": "Nanoscale Aerosol Mapping Reveals Unidentified Atmospheric Solids",
-      "plainEnglish": "A new way of looking at tiny particles in the air shows exactly what they are made of at a microscopic level. It helps us understand how pollution and clouds really work.",
-      "publicRecord": "Professor Akua Asa-Awuku is utilizing advanced chemical engineering to measure the nanoscale properties of aerosols. The research focuses on how these suspended particles interact with solar radiation and cloud formation.",
-      "altHypothesis": "The sudden focus on 'nanoscale chemistry' of the sky coincides with increased reports of persistent high-altitude trails. Are we measuring natural pollution or monitoring the dispersal of undisclosed atmospheric modifiers?"
     }
   ]
 }
