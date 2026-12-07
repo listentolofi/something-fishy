@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 07, 2026 05:12 UTC",
+  "updatedAt": "Dec 07, 2026 09:23 UTC",
   "items": [
+    {
+      "id": "auto-0651425cdf-0",
+      "date": "DEC 07, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UK",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 60,
+        "timing": 82,
+        "multiSource": 70,
+        "opacity": 95
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK, DEC 07, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/uk-anti-torture-policy-broken-as-high-risk-intelligence-requests-jump/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Systemic Failure: UK Intelligence Requests to Torture-Prone Nations Surge 60%",
+      "plainEnglish": "British spies are significantly increasing the amount of information they share with countries that use torture. This makes it much more likely that the UK is helping or benefiting from illegal physical abuse.",
+      "publicRecord": "The Investigatory Powers Commissioner’s Office (IPCO) has documented a 60 percent increase in high-risk intelligence sharing requests. The report highlights that the current anti-torture policy is 'broken,' failing to prevent British officials from engaging with foreign regimes that violate human rights.",
+      "altHypothesis": "This surge likely masks a coordinated effort to outsource 'enhanced interrogation' to third-party nations where UK laws do not apply. The breakdown in oversight suggests a return to the era of extraordinary rendition under the guise of administrative necessity."
+    },
     {
       "id": "auto-dfadf36ddb-0",
       "date": "DEC 07, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "Large eagles used to hunt baboons the size of humans, suggesting our ancestors were constantly under attack from the sky. This fear likely forced early humans to learn how to work together to survive.",
       "publicRecord": "Archaeological evidence confirms that prehistoric eagles successfully preyed on large primates comparable in size to early humans. The findings suggest that 'death from above' was a primary driver for the evolution of social cooperation and communication.",
       "altHypothesis": "The fossil record shows a specific pattern of skull trauma that matches raptor talons, yet many of these 'kills' appear ritualistic. We may be looking at a lost era where human development was suppressed by a dominant aerial species that has since vanished."
-    },
-    {
-      "id": "auto-fd28a0dabb-3",
-      "date": "DEC 04, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "ALMONTE / DOÑANA BIOLOGICAL STATION",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 76,
-      "breakdown": {
-        "deviation": 60,
-        "timing": 80,
-        "multiSource": 72,
-        "opacity": 91
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org / Doñana National Park DEC 04, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/doana-national-parks-i.jpg",
-      "mediaCredit": "Doñana Biological Station",
-      "headline": "Ecological Shift in Doñana Signals Rapid Ecosystem Replacement",
-      "plainEnglish": "A famous yellow flower in a Spanish national park is being pushed out by rosemary plants. This change is altering the look and health of one of Europe's most important wetlands.",
-      "publicRecord": "Monitoring in Doñana National Park shows the yellow rockrose is losing territory to rosemary. This shift in the 'monte blanco' shrubland indicates changing soil or climatic conditions affecting local biodiversity and the park's visual identity.",
-      "altHypothesis": "The rapid displacement of a keystone species in a protected zone suggests an underlying soil toxicity or magnetic shift. The 'monte blanco' is turning gray, potentially masking the loss of specific bio-indicators used to track subterranean seismic changes."
     }
   ]
 }
