@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 06, 2026 16:41 UTC",
+  "updatedAt": "Dec 07, 2026 05:12 UTC",
   "items": [
+    {
+      "id": "auto-dfadf36ddb-0",
+      "date": "DEC 07, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "CASCADIA SUBDUCTION ZONE",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 82,
+        "timing": 91,
+        "multiSource": 85,
+        "opacity": 78
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "USGS & MBARI / PHYS.ORG DEC 07, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-research-reveals-h-15.jpg",
+      "mediaCredit": "MBARI / USGS",
+      "headline": "CASCADIA'S HIDDEN SCARS: ROBOTIC SURVEYS UNCOVER UNREPORTED SEAFLOOR RUPTURES",
+      "plainEnglish": "Scientists used underwater robots to find new evidence of massive earthquakes on the ocean floor. These findings show the ground is moving in ways we didn't fully understand before.",
+      "publicRecord": "A joint study by the USGS and MBARI utilized high-resolution seismic imaging and autonomous underwater vehicles to map the Cascadia Subduction Zone. The data reveals specific geological signatures left by recent mega-earthquakes along the seafloor from California to British Columbia.",
+      "altHypothesis": "The presence of 'recent' geological signatures suggests the Cascadia fault is far more active than historical records indicate. This discrepancy hints at a suppressed timeline of seismic events that challenges current coastal safety protocols."
+    },
     {
       "id": "auto-b9495612b9-0",
       "date": "DEC 06, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "A famous yellow flower in a Spanish national park is being pushed out by rosemary plants. This change is altering the look and health of one of Europe's most important wetlands.",
       "publicRecord": "Monitoring in Doñana National Park shows the yellow rockrose is losing territory to rosemary. This shift in the 'monte blanco' shrubland indicates changing soil or climatic conditions affecting local biodiversity and the park's visual identity.",
       "altHypothesis": "The rapid displacement of a keystone species in a protected zone suggests an underlying soil toxicity or magnetic shift. The 'monte blanco' is turning gray, potentially masking the loss of specific bio-indicators used to track subterranean seismic changes."
-    },
-    {
-      "id": "auto-6d3bc40999-4",
-      "date": "DEC 04, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WOODS HOLE / OCEANOGRAPHIC INSTITUTION",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 88,
-        "multiSource": 93,
-        "opacity": 75
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "Phys.org / Atmospheric Science Letters DEC 04, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-ocean-influence.jpg",
-      "mediaCredit": "Atmospheric Science Letters",
-      "headline": "Sub-Surface Ocean Currents Linked to Lethal Atmospheric Waves",
-      "plainEnglish": "Hidden movements deep in the ocean are actually controlling the massive waves of air that cause deadly cold snaps. Understanding this link explains why some winters become suddenly and unexpectedly fatal.",
-      "publicRecord": "Researchers identified a mechanism where ocean-driven atmospheric waves trigger extreme winter weather events. The study links specific oceanic thermal patterns to the destabilization of the polar vortex and subsequent cold outbreaks.",
-      "altHypothesis": "The 'hidden' nature of this influence suggests we have been looking at the wrong variables for climate stability. If the ocean can trigger atmospheric collapse this precisely, it implies a level of planetary 'tuning' or geo-engineering we don't yet control."
     }
   ]
 }
