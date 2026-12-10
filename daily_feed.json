@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 10, 2026 01:22 UTC",
+  "updatedAt": "Dec 10, 2026 05:37 UTC",
   "items": [
+    {
+      "id": "auto-a7100d6833-0",
+      "date": "DEC 10, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C. / NNSA HQ",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 45,
+        "timing": 70,
+        "multiSource": 60,
+        "opacity": 95
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release, Dec 10, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Security Data Compromised in Massive SharePoint Breach",
+      "plainEnglish": "Hackers broke into the computer systems used by the agency that manages America's nuclear bombs. The government released some papers about it but is hiding the most important parts of what happened.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages of records regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy's oversight of the national nuclear weapons stockpile, though key investigative findings remain withheld.",
+      "altHypothesis": "While the NNSA claims it was a standard software vulnerability, the heavy redaction of 'investigative findings' suggests specific nuclear design data or deployment schedules may have been exfiltrated by a state actor."
+    },
+    {
+      "id": "auto-61e81addab-1",
+      "date": "DEC 10, 2026",
+      "region": "AMERICAS",
+      "location": "LEVELLAND, TEXAS",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 90,
+        "multiSource": 95,
+        "opacity": 80
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault Archive, Dec 10, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-the-levelland-ufo-incident-1957",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Levelland Files: Re-evaluating the 1957 Electromagnetic UFO Encounters",
+      "plainEnglish": "In 1957, dozens of people in Texas saw a glowing object that caused their car engines and lights to die instantly. The government tried to say it was just a thunderstorm, but the witnesses disagree.",
+      "publicRecord": "Archive files detail the 1957 Levelland incident where multiple independent witnesses reported elliptical crafts causing localized electrical failure. Project Blue Book officially attributed the events to 'ball lightning' despite clear weather conditions and multiple engine stalls.",
+      "altHypothesis": "The simultaneous failure of ignition systems across a wide geographic area points to a directed energy or propulsion field that current physics still struggles to replicate without a massive power source."
+    },
+    {
+      "id": "auto-ff16f2c5c0-2",
+      "date": "DEC 10, 2026",
+      "region": "EUROPE",
+      "location": "VOGELHERD CAVE, GERMANY",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 75,
+      "breakdown": {
+        "deviation": 60,
+        "timing": 40,
+        "multiSource": 85,
+        "opacity": 30
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / University of Tübingen, Dec 10, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Mammoth Ivory Masterpieces Challenge Timeline of Human Artistic Evolution",
+      "plainEnglish": "Scientists found tiny, incredibly detailed bird statues carved from mammoth tusks that are 40,000 years old. These carvings are so realistic they show that ancient humans were much more advanced artists than we thought.",
+      "publicRecord": "Archaeologists discovered two 2-centimeter-long bird figurines in a German cave, dated to the Aurignacian period. The sculptures exhibit sophisticated anatomical detail and behavioral observation previously thought impossible for that era.",
+      "altHypothesis": "The sudden appearance of high-fidelity representational art with no 'primitive' precursors suggests a rapid cognitive leap or an undocumented cultural exchange with a more advanced group."
+    },
+    {
+      "id": "auto-f061ed6b3c-3",
+      "date": "DEC 10, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "DAEJEON, SOUTH KOREA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 72,
+      "breakdown": {
+        "deviation": 50,
+        "timing": 30,
+        "multiSource": 70,
+        "opacity": 40
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org / KRICT, Dec 10, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-atmospheric-pressure-plastic-feedstock-sawdust.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/krict-develops-atmosph.jpg",
+      "mediaCredit": "Korea Research Institute of Chemical Technology (KRICT)",
+      "headline": "Atmospheric Pressure Breakthrough: Turning Wood Waste into High-Purity Plastic",
+      "plainEnglish": "Researchers figured out a way to turn old sawdust into high-quality plastic without needing dangerous high-pressure machines. This could make plastic production much cleaner and cheaper using just wood scraps.",
+      "publicRecord": "The Korea Research Institute of Chemical Technology (KRICT) developed a process to produce bioplastic feedstock from sawdust at atmospheric pressure. The method achieves 99% purity while eliminating several energy-intensive industrial steps.",
+      "altHypothesis": "While framed as an environmental win, the ability to synthesize high-purity polymers from common biomass at low pressure could decentralize plastic production, bypassing global supply chains and regulatory oversight."
+    },
     {
       "id": "auto-29e78c4cd0-0",
       "date": "DEC 10, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "A small factory in Wales is reportedly sending parts to a major foreign arms company in secret. These parts might be used in drones that have been involved in high-profile strikes.",
       "publicRecord": "Cargo documents obtained by investigative journalists link a UK-based manufacturing facility to Elbit Systems. The reports suggest these components are integral to drone fleets currently active in conflict zones.",
       "altHypothesis": "The lack of public oversight on these specific shipping manifests points to a 'ghost' supply chain. It bypasses standard export transparency to maintain deniability for the host nation."
-    },
-    {
-      "id": "auto-2120fb776e-2",
-      "date": "DEC 09, 2026",
-      "region": "EUROPE",
-      "location": "BUDAPEST, HUNGARY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 70
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Physics of Fluids / DEC 09, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-law-thermodynamics-links-fluid-newtonian.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-law-above-all.jpg",
-      "mediaCredit": "Mátyás Szücs / BME",
-      "headline": "The Universal Fluid: Thermodynamics Unites Gravity and Quantum Mechanics",
-      "plainEnglish": "Scientists found that the same math used for flowing water also explains gravity and how tiny atoms behave. This suggests everything in the universe might follow one single, simple rule.",
-      "publicRecord": "Researchers Mátyás Szücs and Péter Ván have published a paper deriving the Schrödinger equation and Newtonian gravity from the second law of thermodynamics. This unified framework treats self-gravitating gas and quantum systems as thermodynamic fluids.",
-      "altHypothesis": "If gravity and quantum states are merely expressions of fluid thermodynamics, the 'vacuum' of space may be a physical medium. This validates long-suppressed 'ether' theories and suggests reality is more interconnected than current models allow."
-    },
-    {
-      "id": "auto-d73a195027-3",
-      "date": "DEC 09, 2026",
-      "region": "EUROPE",
-      "location": "RIVERSIDE, CA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 75,
-        "multiSource": 82,
-        "opacity": 78
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "University of California, Riverside / DEC 09, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/hidden-quantum-state-i.jpg",
-      "mediaCredit": "University of California, Riverside",
-      "headline": "Discovery of 2p Orbital State in 2D Materials Unlocks New Data Storage",
-      "plainEnglish": "Researchers found a hidden 'state' inside ultra-thin materials that we didn't know existed. This discovery could change how we build super-fast quantum computers.",
-      "publicRecord": "A team led by UC Riverside physicists observed the first clear evidence of a 2p orbital state in an excitonic system. This finding identifies a new quantum property within two-dimensional materials.",
-      "altHypothesis": "Accessing these 'hidden' states suggests we are only seeing a fraction of the available dimensions in matter. These states could be utilized for non-local communication that bypasses traditional encryption."
-    },
-    {
-      "id": "auto-fb6af90cb6-4",
-      "date": "DEC 09, 2026",
-      "region": "EUROPE",
-      "location": "MUNICH, GERMANY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 79,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 70,
-        "multiSource": 75,
-        "opacity": 85
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / DEC 09, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-quantum-precise-additional.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/making-quantum-calcula.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Eliminating Information Decay in Quantum Calculation Arrays",
-      "plainEnglish": "Scientists have found a way to keep quantum information from getting 'garbled' as it moves through a computer. It’s like playing a game of telephone where the message never changes.",
-      "publicRecord": "New research demonstrates a method for increasing the precision of quantum calculations without adding extra computational steps. The study addresses the 'telephone game' effect where quantum superposition states degrade over time.",
-      "altHypothesis": "Perfecting information retention in quantum systems is the final hurdle for 'Quantum Supremacy.' This level of precision allows for the simulation of complex biological and chemical structures that are currently classified."
-    },
-    {
-      "id": "auto-be5fea856e-5",
-      "date": "DEC 09, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "EQUATORIAL PACIFIC",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 82,
-        "multiSource": 88,
-        "opacity": 75
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Phys.org / DEC 09, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-el-nio-food-lessons-europe.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/flooded-corn-field.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Climate Teleconnections: Pacific Warming Linked to Historic European Famines",
-      "plainEnglish": "New research shows that ocean warming in the Pacific caused massive food shortages in Europe hundreds of years ago. It proves that the Earth's weather is connected across huge distances.",
-      "publicRecord": "A study of European famines between 1500 and 1800 identifies El Niño as a primary driver of agricultural failure. The research links equatorial sea surface temperatures to historical socio-political collapses in the Northern Hemisphere.",
-      "altHypothesis": "The discovery of these 'teleconnections' suggests a level of planetary synchronization that defies localized weather models. It implies that ancient civilizations may have been aware of these cycles to predict societal stability."
     }
   ]
 }
