@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 12, 2026 16:59 UTC",
+  "updatedAt": "Dec 12, 2026 20:55 UTC",
   "items": [
+    {
+      "id": "auto-6e04ca54aa-0",
+      "date": "DEC 12, 2026",
+      "region": "AMERICAS",
+      "location": "WASHINGTON, D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 95,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "House Committee on Oversight and Government Reform Staff Report, DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Congressional Task Force Confirms CIA Misled Investigators on JFK Records",
+      "plainEnglish": "A new government report says the CIA intentionally hid information and lied to people investigating the death of President John F. Kennedy. Even decades later, they are still refusing to release all the files they were legally required to share.",
+      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released a staff report examining the federal government’s handling of records related to the 1963 assassination of President John F. Kennedy. The report concludes that the CIA misled investigators, withheld records, and shaped public opinion, leaving the statutory mandate for full disclosure unfulfilled.",
+      "altHypothesis": "The CIA's continued defiance of federal disclosure laws suggests that the 'national security' risk isn't about protecting old sources, but about concealing institutional culpability. This persistent obstruction points to a deep-state mechanism that remains active and untouchable by congressional oversight."
+    },
     {
       "id": "auto-075df344f8-0",
       "date": "DEC 12, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "Giant eagles used to hunt baboons as big as humans, which might be why our ancestors learned to work together. We weren't just hunters; we were being hunted from the sky.",
       "publicRecord": "New research indicates that prehistoric eagles were capable of preying on adult baboons that rivaled early human ancestors in size. This discovery challenges the idea that ground-based predators were the primary drivers of primate evolution and suggests aerial threats shaped human cooperation.",
       "altHypothesis": "If aerial predators were the primary threat, the 'Savannah Hypothesis' of human evolution is incomplete. Our ancestors didn't just stand up to see over grass; they stood up to watch a sky filled with apex predators that have since been erased from the collective memory."
-    },
-    {
-      "id": "auto-bffb23adc5-2",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "ADELAIDE, AUSTRALIA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 95,
-        "multiSource": 70,
-        "opacity": 88
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-capture-rainwater-garden.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/better-way-to-capture.jpg",
-      "mediaCredit": "Flinders University",
-      "headline": "THE ADELAIDE BYPASS: DISMANTLING DOMESTIC WATER INDEPENDENCE",
-      "plainEnglish": "A new system in Australia moves rainwater directly into the ground instead of storing it in tanks. This happens just as the government stops requiring people to have their own water storage.",
-      "publicRecord": "Flinders University researchers have developed a system that channels rooftop runoff directly into garden soil rather than conventional tanks. This coincides with South Australia's decision to scrap mandatory rainwater tanks for new residential builds, citing a shift in water management strategy.",
-      "altHypothesis": "By removing mandatory storage tanks and promoting 'direct-to-soil' systems, the state effectively eliminates decentralized water reserves. This ensures citizens remain entirely dependent on the municipal grid during future drought-induced rationing or infrastructure control."
     }
   ]
 }
