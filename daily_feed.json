@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 12, 2026 01:16 UTC",
+  "updatedAt": "Dec 12, 2026 05:15 UTC",
   "items": [
+    {
+      "id": "auto-327a8c3cfc-0",
+      "date": "DEC 12, 2026",
+      "region": "EUROPE",
+      "location": "VIENNA",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 85,
+        "multiSource": 78,
+        "opacity": 96
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "TU Wien / Phys.org DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
+      "mediaCredit": "TU Wien",
+      "headline": "Ghost Imaging: Seeing the Unseen via Quantum Entanglement",
+      "plainEnglish": "Scientists used a quantum trick to take pictures of things without any light or particles actually touching the object. It is like seeing a shadow without a light source or a reflection without a mirror.",
+      "publicRecord": "Researchers at TU Wien successfully demonstrated 'ghost imaging' using an electron microscope and quantum entanglement. The study confirms that information about an object can be retrieved without direct electron-sample interaction, bypassing traditional imaging limitations.",
+      "altHypothesis": "If we can observe matter without interacting with it, the fundamental 'observer effect' is effectively bypassed, opening the door for undetectable surveillance at the subatomic level."
+    },
+    {
+      "id": "auto-5f298fde0d-1",
+      "date": "DEC 12, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "SOUTHERN CHINA",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 80,
+        "multiSource": 88,
+        "opacity": 70
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily / Archaeological Review DEC 12, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Rainforest Survivors: Homo Erectus Timeline Shattered",
+      "plainEnglish": "Old human teeth found in China show that an extinct species lived in the jungle much longer than we thought. They did not die out when the climate changed like we previously believed.",
+      "publicRecord": "A study of fossilized remains in southern China indicates that Homo erectus inhabited tropical rainforest environments during the Middle Pleistocene. This discovery challenges the long-held theory that the species was limited to open savanna-like landscapes and died out earlier.",
+      "altHypothesis": "The persistence of Homo erectus in isolated biomes suggests that 'extinct' lineages may have survived in the shadows of history far longer than the fossil record currently admits."
+    },
+    {
+      "id": "auto-5a9961efd6-2",
+      "date": "DEC 12, 2026",
+      "region": "EUROPE",
+      "location": "BRUSSELS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 70,
+        "multiSource": 92,
+        "opacity": 85
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "EU Strategic Report / Phys.org DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-biodiversity-europe-strategic-asset-priorities.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2019/puffin.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Nature as National Security: The 2050 Strategic Biodiversity Pivot",
+      "plainEnglish": "Europe is making a plan to treat all plants and animals as important military and economic tools. They want to control how nature is used to keep their countries strong and independent.",
+      "publicRecord": "A new scientific expert report outlines 127 research priorities for the EU Strategy for Biodiversity 2030. The document frames biological diversity as a core component of 'strategic autonomy' and economic resilience for the next three decades.",
+      "altHypothesis": "Classifying the natural world as a 'strategic asset' mirrors the language of corporate takeovers, hinting at a future where access to the biosphere is restricted by security clearance."
+    },
+    {
+      "id": "auto-b76c27f4da-3",
+      "date": "DEC 12, 2026",
+      "region": "AMERICAS",
+      "location": "WASHINGTON D.C.",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 78,
+        "multiSource": 72,
+        "opacity": 80
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "AGU Annual Meeting / Phys.org DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/farm-soil.jpg",
+      "mediaCredit": "AGU",
+      "headline": "The Neutral Soil Paradox: Hidden Metal Toxicity Risks Uncovered",
+      "plainEnglish": "New tests show that 'safe' soil can actually be more toxic than 'bad' soil because of how plant roots react. This means our current tests for dangerous metals might be totally wrong.",
+      "publicRecord": "Preliminary data presented at the AGU 2026 Annual Meeting indicates that salicylic acid in plant roots triggers the release of copper and nickel in near-neutral soils. This contradicts the standard regulatory assumption that only acidic soils pose a high risk for metal mobility.",
+      "altHypothesis": "This finding suggests that global soil safety standards are based on a fundamental misunderstanding of chemistry, potentially masking a massive, ongoing heavy-metal contamination crisis in 'safe' farmlands."
+    },
     {
       "id": "auto-97ebc2daf1-0",
       "date": "DEC 12, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "NASA has updated its computer models to better predict weird weather weeks in advance. They are using new satellite data to try and understand why this year's weather is so unpredictable.",
       "publicRecord": "NASA’s Earth Science Division has upgraded its modeling system to bridge the gap between short-term weather and long-term climate trends. The system integrates satellite observations with a new atmosphere-ocean model to provide more accurate three-week outlooks during the current El Niño.",
       "altHypothesis": "The sudden 'upgrade' in modeling suggests that previous systems were completely blind to the rapid atmospheric shifts occurring in 2026. NASA may be scrambling to track a variable in the atmosphere-ocean interface that they aren't publicly disclosing yet."
-    },
-    {
-      "id": "auto-95f6fc44ee-0",
-      "date": "DEC 11, 2026",
-      "region": "AMERICAS",
-      "location": "CHICAGO, O'HARE INTERNATIONAL AIRPORT",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 92,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 95,
-        "opacity": 88
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault DEC 11, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The O'Hare Disc: Re-Evaluating the 2006 Physical Displacement Event",
-      "plainEnglish": "A metallic, saucer-shaped object hovered over a busy airport gate before shooting through the clouds and leaving a perfect circular hole. Despite many pilot reports, the government called it a weather trick and refused to investigate.",
-      "publicRecord": "The Black Vault has compiled a comprehensive dossier on the November 7, 2006, sighting involving United Airlines employees and pilots. The NARCAP investigation highlighted significant radar anomalies and visual testimonies that contradicted the FAA's official 'hole-punch cloud' explanation.",
-      "altHypothesis": "The physical displacement of the cloud layer proves this was a solid craft utilizing high-energy propulsion. The FAA's refusal to open a formal safety investigation suggests a directive to ignore clear incursions into controlled airspace."
-    },
-    {
-      "id": "auto-a7714c958c-1",
-      "date": "DEC 11, 2026",
-      "region": "AMERICAS",
-      "location": "ANCHORAGE, ALASKA",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 75,
-        "multiSource": 92,
-        "opacity": 94
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault DEC 11, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "JAL 1628: The Massive Carrier-Sized Craft Over Alaska",
-      "plainEnglish": "A cargo plane was followed by two small glowing objects and one massive ship that was twice the size of an aircraft carrier. Radar confirmed the objects were there, but the data was reportedly seized by federal agents.",
-      "publicRecord": "Archival records detail Captain Terauchi's 1986 encounter with multiple UAPs over Alaska, supported by FAA radar data. The case remains one of the most well-documented instances of a large-scale aerial anomaly tracked by both civilian and military sensors.",
-      "altHypothesis": "The sheer scale of the 'mother ship' described by the crew exceeds any known human technology of the era. The reported confiscation of the FAA's data by intelligence agencies points to a coordinated effort to bury evidence of massive off-world assets."
-    },
-    {
-      "id": "auto-c984445cb0-2",
-      "date": "DEC 11, 2026",
-      "region": "EUROPE",
-      "location": "WREXHAM, WALES",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 60,
-        "timing": 90,
-        "multiSource": 85,
-        "opacity": 97
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK DEC 11, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Wrexham Connection: Secret Supply Lines for Foreign Drone Warfare",
-      "plainEnglish": "A factory in a small UK town has been secretly making parts for drones used in international conflicts. Cargo documents show a hidden link between local manufacturing and high-tech weapons used in Gaza.",
-      "publicRecord": "Investigative reports from Declassified UK have uncovered cargo documents linking Wrexham-based factories to Elbit Systems, Israel's largest arms firm. The findings suggest these components are integral to the drone fleet currently operational in active combat zones.",
-      "altHypothesis": "The use of 'cargo documents' to trace these links suggests the official export registries are being bypassed or obfuscated. This indicates a 'black' supply chain designed to shield the UK government from the legal ramifications of international arms treaties."
-    },
-    {
-      "id": "auto-f69c9ea603-3",
-      "date": "DEC 11, 2026",
-      "region": "EUROPE",
-      "location": "ZURICH, ETH ZURICH",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/big-step-forward-for-q.jpg",
-      "mediaCredit": "ETH Zurich",
-      "headline": "Surface Qubits: The New Frontier of Atomic-Level Surveillance",
-      "plainEnglish": "Scientists have created a new quantum sensor that can sit right on the surface of a chip to measure tiny magnetic fields and individual atoms. This allows them to see things at a much closer range than ever before.",
-      "publicRecord": "Researchers have developed a 'surface qubit' that functions as a highly sensitive quantum sensor, overcoming the limitations of sensors embedded deep within crystals. This proximity allows for the detection of individual molecular spins and atomic-scale magnetic fluctuations.",
-      "altHypothesis": "While marketed for 'medical research,' a sensor that can detect individual electron spins at the surface level is the ultimate tool for non-invasive biological monitoring. This technology could theoretically be used to map neural activity or DNA sequences remotely."
     }
   ]
 }
