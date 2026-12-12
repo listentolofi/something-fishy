@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 12, 2026 09:16 UTC",
+  "updatedAt": "Dec 12, 2026 16:59 UTC",
   "items": [
+    {
+      "id": "auto-075df344f8-0",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PENTAGON, WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 85,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault Archive - DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Lost Pentagon Audio: The 1952 DC UFO Incursion Re-Examined",
+      "plainEnglish": "Newly released audio from a 1952 press conference shows how the Air Force tried to explain away mysterious objects over the capital. It captures the moment officials struggled to dismiss radar hits and pilot sightings.",
+      "publicRecord": "The Black Vault has archived newly digitized audio from the July 29, 1952, Pentagon press conference. This event followed two weekends of unidentified objects appearing on radar and being visually confirmed by pilots over Washington, D.C.",
+      "altHypothesis": "While the official line blamed 'temperature inversions,' the audio reveals a level of internal confusion that suggests the military was tracking technology they could not replicate. The timing of this release hints at missing segments of the original transcript that remain classified."
+    },
+    {
+      "id": "auto-7fc4aa1677-1",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "TULANE UNIVERSITY, NEW ORLEANS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 70,
+        "multiSource": 80,
+        "opacity": 75
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Tulane University - DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-scientists-river-campus-waterways-evolve.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/photograph-of-a-meande.jpg",
+      "mediaCredit": "Tulane University",
+      "headline": "Synthetic Hydrology: The Tulane Indoor River Simulation",
+      "plainEnglish": "Scientists have built a massive, computer-controlled river inside a university building to see how water shapes the land. They are using sand and artificial floods to predict how real rivers will change over time.",
+      "publicRecord": "Researchers at Tulane University’s Blessey Hall have constructed a laboratory-scale river system to study waterway evolution. The setup uses precision mapping and automated flood cycles to observe sediment transport and bank erosion in a controlled environment.",
+      "altHypothesis": "Modeling 'natural' evolution in a closed-loop system assumes we understand all variables of planetary geomorphology. If these simulations fail to match real-world delta shifts, it suggests our fundamental models of earth-crust interaction are missing a key energetic component."
+    },
+    {
+      "id": "auto-14927efdd3-2",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "COLORADO RIVER BASIN",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 82,
+        "multiSource": 88,
+        "opacity": 80
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org - DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-cities-term-solution-colorado-river.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/colorado-river.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "The Great Dehydration: Urban Survival Strategies for the Colorado River",
+      "plainEnglish": "Major cities in the American West are desperately trying to find ways to save water as the Colorado River dries up. Local leaders are making their own plans because a big, long-term agreement between states is still missing.",
+      "publicRecord": "Water managers across the Western United States are implementing aggressive conservation measures to mitigate the ongoing Colorado River shortage. Despite the lack of a federal long-term sharing agreement, cities are investing in infrastructure to reduce reliance on the dwindling reservoir levels.",
+      "altHypothesis": "The 'murky' nature of the long-term solution points to a geopolitical gridlock that could lead to the first domestic 'water wars.' The focus on urban efficiency might be a distraction from larger, undisclosed industrial or military water-rights acquisitions happening behind the scenes."
+    },
     {
       "id": "auto-63d3376a4e-0",
       "date": "DEC 12, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "A new system in Australia moves rainwater directly into the ground instead of storing it in tanks. This happens just as the government stops requiring people to have their own water storage.",
       "publicRecord": "Flinders University researchers have developed a system that channels rooftop runoff directly into garden soil rather than conventional tanks. This coincides with South Australia's decision to scrap mandatory rainwater tanks for new residential builds, citing a shift in water management strategy.",
       "altHypothesis": "By removing mandatory storage tanks and promoting 'direct-to-soil' systems, the state effectively eliminates decentralized water reserves. This ensures citizens remain entirely dependent on the municipal grid during future drought-induced rationing or infrastructure control."
-    },
-    {
-      "id": "auto-58d1987c0d-3",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "OSAKA, JAPAN",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 76,
-      "breakdown": {
-        "deviation": 72,
-        "timing": 80,
-        "multiSource": 85,
-        "opacity": 65
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-visualizing-osaka-urban-island.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/where-the-heat-is-visu.jpg",
-      "mediaCredit": "Osaka Metropolitan University",
-      "headline": "THERMAL SIGNATURES: MAPPING THE INVISIBLE HEAT DOMES OF OSAKA",
-      "plainEnglish": "Scientists are mapping how cities like Osaka trap heat, creating 'islands' that are much hotter than the surrounding countryside. These megacities are literally changing the local weather.",
-      "publicRecord": "A new visualization study of Osaka's urban heat island effect highlights how modern infrastructure intensifies local warming. The research suggests that megacity architecture is now a primary driver of localized climate shifts, overshadowing broader global trends in specific urban zones.",
-      "altHypothesis": "The focus on 'urban heat islands' masks the reality that megacities are becoming closed-loop thermal systems. These heat domes may be serving as unintended experimental zones for large-scale atmospheric modification or energy harvesting from ambient urban heat."
-    },
-    {
-      "id": "auto-f348542a1d-4",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WEST KALIMANTAN, INDONESIA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 84,
-        "timing": 88,
-        "multiSource": 79,
-        "opacity": 91
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-hungry-indonesian-orangutans-rehab-center.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-female-and-a-young-b.jpg",
-      "mediaCredit": "Phys.org / AFP",
-      "headline": "BORNEO BLAZES: THE DISPLACEMENT OF ANCIENT FOREST SENTINELS",
-      "plainEnglish": "Wildfires in Indonesia are destroying the homes of orangutans, forcing them into rehab centers to survive. These fires are wiping out some of the oldest forests on Earth.",
-      "publicRecord": "Rehabilitation centers in West Kalimantan are seeing an influx of orangutans rescued from devastating wildfires. The animals are suffering from malnutrition and burns as their natural habitats are systematically destroyed by fires that continue to plague the region.",
-      "altHypothesis": "The frequency of these 'wildfires' in West Kalimantan aligns suspiciously with land-clearing interests for industrial expansion. The displacement of orangutans is a biological indicator of a rapid, forced terraforming of the Indonesian archipelago for corporate resource extraction."
-    },
-    {
-      "id": "auto-29545dfced-0",
-      "date": "DEC 11, 2026",
-      "region": "AMERICAS",
-      "location": "U.S. CAPITOL / CIA HEADQUARTERS",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 94,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "House Committee on Oversight Staff Report DEC 11, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "CIA Accused of Systematic Obstruction in JFK Records Declassification",
-      "plainEnglish": "A new government report says the CIA purposely hid information and lied to investigators about the JFK assassination. Even after 60 years, they are still refusing to release all the files.",
-      "publicRecord": "The House Committee on Oversight’s Task Force released a staff report detailing the federal government’s failure to comply with the JFK Records Act. The report concludes that the CIA actively shaped public opinion and withheld key documents from congressional investigators.",
-      "altHypothesis": "The continued refusal to release specific files suggests the 'lone wolf' narrative remains vulnerable to evidence still held in classified vaults. This institutional deception points to a cover-up that transcends generations."
     }
   ]
 }
