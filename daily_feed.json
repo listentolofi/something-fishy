@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 12, 2026 05:15 UTC",
+  "updatedAt": "Dec 12, 2026 09:16 UTC",
   "items": [
+    {
+      "id": "auto-63d3376a4e-0",
+      "date": "DEC 12, 2026",
+      "region": "AMERICAS",
+      "location": "CHICAGO",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 70,
+        "multiSource": 95,
+        "opacity": 90
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The O'Hare Breach: FAA Files Re-Examined",
+      "plainEnglish": "A group of airline employees at Chicago's O'Hare airport saw a silver disc hovering over a gate before it shot straight up and punched a hole in the clouds. The FAA claimed it was a weather trick, but the witnesses, who are trained to know planes, disagree.",
+      "publicRecord": "The Black Vault's 2026 release re-examines the 2006 O'Hare UFO case, focusing on the NARCAP technical report. It highlights the testimony of United Airlines pilots and mechanics who observed the craft for several minutes before its rapid vertical ascent.",
+      "altHypothesis": "The physical hole left in the cloud layer indicates a displacement of matter or a high-energy thermal discharge. This contradicts the weather phenomenon claim, suggesting the craft utilized a propulsion system that interacts directly with atmospheric pressure."
+    },
+    {
+      "id": "auto-c50085caea-1",
+      "date": "DEC 12, 2026",
+      "region": "AMERICAS",
+      "location": "ALASKA",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 95,
+      "breakdown": {
+        "deviation": 90,
+        "timing": 60,
+        "multiSource": 98,
+        "opacity": 85
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Giant Craft Over Alaska: The Terauchi Dossier",
+      "plainEnglish": "In 1986, a cargo plane over Alaska was followed by a massive UFO that was twice the size of a carrier ship. Both the pilot and ground radar saw it, but the government later tried to say it was just a trick of the light.",
+      "publicRecord": "Archive files detail the encounter of Japan Air Lines Flight 1628 with a massive unidentified object over Alaska. FAA radar logs and Captain Terauchi's hand-drawn sketches provide a multi-source validation of the craft's presence and maneuvers.",
+      "altHypothesis": "The FAA's decision to confiscate the radar data and silence the crew points to a National Security override. The sheer size of the craft suggests it was a mothership-class vessel operating with impunity in US airspace."
+    },
+    {
+      "id": "auto-c7eae21397-2",
+      "date": "DEC 12, 2026",
+      "region": "EUROPE",
+      "location": "WREXHAM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 60,
+        "timing": 80,
+        "multiSource": 75,
+        "opacity": 95
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK DEC 12, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/made-in-wrexham-the-uk-factory-secretly-supplying-israels-largest-arms-firm/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Wrexham Pipeline: Secret UK-Israel Drone Logistics",
+      "plainEnglish": "A factory in Wrexham, UK, has been found secretly shipping parts to a major Israeli weapons company. These parts are used in drones that have been linked to controversial strikes in conflict zones.",
+      "publicRecord": "Cargo manifests and shipping logs obtained in late 2026 reveal a direct supply link between a North Wales manufacturing site and Elbit Systems. The documentation tracks the movement of specialized components used in the assembly of the Hermes drone series.",
+      "altHypothesis": "The secrecy surrounding this facility suggests a deniable manufacturing node. It bypasses parliamentary scrutiny by masking military exports as commercial industrial components."
+    },
+    {
+      "id": "auto-7c61cccf2c-3",
+      "date": "DEC 12, 2026",
+      "region": "EUROPE",
+      "location": "ZURICH",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 40,
+        "timing": 90,
+        "multiSource": 50,
+        "opacity": 60
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/big-step-forward-for-q.jpg",
+      "mediaCredit": "Phys.org / Research Team",
+      "headline": "Quantum Proximity: The Surface Qubit Breakthrough",
+      "plainEnglish": "Scientists built a tiny sensor that sits on the very edge of a computer chip to detect the smallest possible magnetic signals. This lets them see how individual atoms behave without the sensor being buried inside a crystal.",
+      "publicRecord": "A report from December 2026 describes the surface qubit, a quantum sensing device that overcomes the depth problem. By placing the sensing element at the surface, researchers can now measure external molecular structures with unprecedented proximity.",
+      "altHypothesis": "This level of sensitivity allows for the detection of bio-magnetic signatures at a distance. It effectively turns any quantum-enabled surface into a passive biological scanner."
+    },
     {
       "id": "auto-327a8c3cfc-0",
       "date": "DEC 12, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "A new government report says the CIA purposely hid information and lied to investigators about the JFK assassination. Even after 60 years, they are still refusing to release all the files.",
       "publicRecord": "The House Committee on Oversight’s Task Force released a staff report detailing the federal government’s failure to comply with the JFK Records Act. The report concludes that the CIA actively shaped public opinion and withheld key documents from congressional investigators.",
       "altHypothesis": "The continued refusal to release specific files suggests the 'lone wolf' narrative remains vulnerable to evidence still held in classified vaults. This institutional deception points to a cover-up that transcends generations."
-    },
-    {
-      "id": "auto-babf26c38a-1",
-      "date": "DEC 11, 2026",
-      "region": "AMERICAS",
-      "location": "WRIGHT-PATTERSON AIR FORCE BASE",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 92,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 85,
-        "multiSource": 89,
-        "opacity": 94
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / FOIA Release DEC 11, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Synchronized Drone Swarms and Radio Interference at Wright-Patterson AFB",
-      "plainEnglish": "Mysterious drones flew in perfect patterns over a major military base, causing radio problems for the guards. The FBI looked into it but couldn't figure out who was flying them or how they were so advanced.",
-      "publicRecord": "FOIA documents reveal unauthorized drone activity at Wright-Patterson Air Force Base involving synchronized maneuvers and electronic disruptions. Despite FBI involvement and military sensor logs, the operators and origin of the craft remain unidentified two years later.",
-      "altHypothesis": "The ability to jam military frequencies and operate with impunity over a high-security base suggests either a massive failure in domestic defense or the testing of 'black budget' technology on unsuspecting personnel. The lack of an arrest implies the operators may have had untouchable clearance."
-    },
-    {
-      "id": "auto-4304565dde-2",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PACIFIC OCEAN / NOAA CENTERS",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 91,
-        "timing": 82,
-        "multiSource": 85,
-        "opacity": 78
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / Climate Science Journal DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-el-nio-dangerous-meteorologists-strongest.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/climate-el-nio.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Unprecedented Pacific Thermal Split Defies Standard Climate Models",
-      "plainEnglish": "The current El Niño weather pattern is acting very strangely, getting extremely hot in one spot while cooling down in another. Scientists are arguing because the weather isn't following the rules they've used for decades.",
-      "publicRecord": "Meteorologists report that the current El Niño has intensified to record levels in specific Pacific sectors while simultaneously weakening in others. This 'split' behavior has created a divide in the scientific community regarding whether this event qualifies as the strongest on record.",
-      "altHypothesis": "Standard atmospheric models are failing to account for this localized intensification, suggesting a possible shift in deep-ocean thermal vents or unmonitored geomagnetic influences. This 'split' might be a symptom of a fundamental change in how the Earth's core distributes heat."
-    },
-    {
-      "id": "auto-f162e5be97-3",
-      "date": "DEC 11, 2026",
-      "region": "EUROPE",
-      "location": "VIENNA, AUSTRIA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 74,
-      "breakdown": {
-        "deviation": 65,
-        "timing": 70,
-        "multiSource": 80,
-        "opacity": 82
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Austrian Strategy for Adaptation to Climate Change DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-irrigating-green-spaces.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2022/city-green-space.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Austrian Climate Strategy Mandates Urban Cooling Infrastructure",
-      "plainEnglish": "Austria is ordering cities to plant more trees and green roofs to stop extreme heat and flooding. They want to use plants as a natural air conditioning system for entire neighborhoods.",
-      "publicRecord": "The Austrian Strategy for Adaptation to Climate Change has officially enshrined the expansion of urban green spaces to mitigate rising temperatures. The plan utilizes evaporation from flora and water retention techniques to cool urban centers during heavy rainfall events.",
-      "altHypothesis": "The rapid push for 'green facades' and 'water retention' in urban centers may serve as a dual-purpose camouflage for decentralized infrastructure. Integrating high-density vegetation into city grids provides significant thermal masking for sensitive subterranean facilities."
-    },
-    {
-      "id": "auto-e3acaba924-4",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "NASA GODDARD SPACE FLIGHT CENTER",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 81,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 88,
-        "multiSource": 82,
-        "opacity": 79
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "NASA Earth Science Division DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-nasa-weather-weeks-months.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasa-upgrades-weather.jpg",
-      "mediaCredit": "NASA",
-      "headline": "NASA Deploys Advanced Atmosphere-Ocean Modeling to Predict Extreme Shifts",
-      "plainEnglish": "NASA has updated its computer models to better predict weird weather weeks in advance. They are using new satellite data to try and understand why this year's weather is so unpredictable.",
-      "publicRecord": "NASA’s Earth Science Division has upgraded its modeling system to bridge the gap between short-term weather and long-term climate trends. The system integrates satellite observations with a new atmosphere-ocean model to provide more accurate three-week outlooks during the current El Niño.",
-      "altHypothesis": "The sudden 'upgrade' in modeling suggests that previous systems were completely blind to the rapid atmospheric shifts occurring in 2026. NASA may be scrambling to track a variable in the atmosphere-ocean interface that they aren't publicly disclosing yet."
     }
   ]
 }
