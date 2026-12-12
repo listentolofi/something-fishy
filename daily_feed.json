@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 11, 2026 21:00 UTC",
+  "updatedAt": "Dec 12, 2026 01:16 UTC",
   "items": [
+    {
+      "id": "auto-97ebc2daf1-0",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C. / NNSA HEADQUARTERS",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 94,
+        "multiSource": 80,
+        "opacity": 98
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Weapons Data Breach Records Released with Heavy Redactions",
+      "plainEnglish": "Hackers broke into the computer system used by the agency that manages America's nuclear bombs. The government released papers about it but hid the most important parts about what was actually stolen.",
+      "publicRecord": "The NNSA released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. This breach affected the Department of Energy's oversight of the national nuclear weapons stockpile and prompted a multi-agency response.",
+      "altHypothesis": "The refusal to disclose 'key investigative findings' suggests the breach may have compromised actual weapon design specs or launch protocols rather than just administrative files."
+    },
+    {
+      "id": "auto-f67a560fc9-1",
+      "date": "DEC 12, 2026",
+      "region": "AMERICAS",
+      "location": "LEVELLAND, TEXAS",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 96,
+        "timing": 85,
+        "multiSource": 92,
+        "opacity": 88
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Project Blue Book Archive / The Black Vault DEC 12, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-the-levelland-ufo-incident-1957",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Re-Examining the 1957 Levelland Electromagnetic Interference Event",
+      "plainEnglish": "In 1957, multiple drivers in Texas reported their car engines and lights died as a glowing object passed by. The government tried to explain it away, but the electrical failures remain a mystery.",
+      "publicRecord": "Archive files detail the 1957 Levelland encounters where multiple witnesses reported stalled vehicles near a large, egg-shaped object. Project Blue Book officially attributed the event to 'ball lightning,' a claim disputed by many researchers due to the clear weather.",
+      "altHypothesis": "The simultaneous failure of multiple independent ignition systems suggests a directed electromagnetic pulse capability far beyond 1950s human technology."
+    },
+    {
+      "id": "auto-c9df8a6f34-2",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "LAKE CADAGNO, SWITZERLAND",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 75,
+        "multiSource": 84,
+        "opacity": 60
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Nature Geosciences DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/tracing-ancient-microb.jpg",
+      "mediaCredit": "Phys.org / Lake Cadagno Research Team",
+      "headline": "Modern Lake Mud Decodes How Life Survived 2.7 Billion Years Ago",
+      "plainEnglish": "Scientists found that microbes in a Swiss lake breathe sulfur when there is no oxygen, just like life did billions of years ago. This helps us understand how the very first living things on Earth survived in a toxic environment.",
+      "publicRecord": "Researchers used sediment from Lake Cadagno to model microbial respiration in oxygen-depleted environments from the Neoarchean era. The study demonstrates how sulfate-reducing bacteria leave chemical signatures in the geological record that match ancient ocean deposits.",
+      "altHypothesis": "If these 'ancient' survival mechanisms are still active in modern lakes, it implies a hidden, parallel biosphere that hasn't evolved in billions of years, potentially serving as a backup for Earth's life."
+    },
+    {
+      "id": "auto-3fd4b31bd0-3",
+      "date": "DEC 12, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "THAM DROM MAGICAL CAVE, LAOS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 90,
+        "timing": 82,
+        "multiSource": 74,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Nature Communications / Jena University DEC 12, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-microbial-dna-tracks-layer-age.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/dna-as-a-timekeeper.jpg",
+      "mediaCredit": "Friedrich Schiller University Jena",
+      "headline": "Stalagmite DNA Acts as a 38,000-Year Biological Clock",
+      "plainEnglish": "Researchers found that old DNA trapped inside cave rocks breaks down at a very steady speed. This allows them to use the DNA itself as a stopwatch to tell exactly how old the rock layers are.",
+      "publicRecord": "A study published in Nature Communications reveals that microbial DNA preserved in stalagmite growth layers degrades systematically over time. This 'molecular archive' provides a new method for dating geological formations spanning tens of thousands of years.",
+      "altHypothesis": "The preservation of 'readable' DNA for 38,000 years in a tropical environment contradicts standard models of genetic decay, suggesting the mineral casing provides a near-perfect stasis field."
+    },
     {
       "id": "auto-cd1e11f3c6-0",
       "date": "DEC 11, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Scientists have created a new quantum sensor that can sit right on the surface of a chip to measure tiny magnetic fields and individual atoms. This allows them to see things at a much closer range than ever before.",
       "publicRecord": "Researchers have developed a 'surface qubit' that functions as a highly sensitive quantum sensor, overcoming the limitations of sensors embedded deep within crystals. This proximity allows for the detection of individual molecular spins and atomic-scale magnetic fluctuations.",
       "altHypothesis": "While marketed for 'medical research,' a sensor that can detect individual electron spins at the surface level is the ultimate tool for non-invasive biological monitoring. This technology could theoretically be used to map neural activity or DNA sequences remotely."
-    },
-    {
-      "id": "auto-5f298fde0d-4",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "SOUTHERN CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 80,
-        "multiSource": 75,
-        "opacity": 82
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily DEC 11, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Rainforest Survivors: Homo Erectus Timeline Shattered",
-      "plainEnglish": "Ancient teeth found in China show that an 'extinct' human species lived in thick rainforests much longer than we thought. This proves they were much smarter and more adaptable than history books claim.",
-      "publicRecord": "New fossil evidence indicates that Homo erectus inhabited dense tropical environments in southern China hundreds of thousands of years ago. This discovery challenges the traditional view that early humans were restricted to open savannahs and suggests a much later extinction date.",
-      "altHypothesis": "If Homo erectus survived in isolation for hundreds of thousands of years longer than recorded, the 'linear' model of human evolution is false. It raises the possibility that other 'extinct' branches of humanity may have persisted into the modern era in unexplored regions."
-    },
-    {
-      "id": "auto-1e85b308ea-5",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "HIMALAYAS, NEPAL",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 87,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 96,
-        "multiSource": 88,
-        "opacity": 90
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-pre-collapse-seismic-nepal-deadly.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/detecting-pre-collapse.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "The 20-Day Warning: Seismic Signals Preceded Nepal Catastrophe",
-      "plainEnglish": "Scientists found that the ground was shaking in a specific way for 20 days before a massive flood killed many people in Nepal. The signals were there, but no one sounded the alarm in time.",
-      "publicRecord": "Seismic data analysis reveals that the catastrophic rock-ice collapse in Nepal in August 2026 was preceded by 20 days of progressive instability signals. These pre-collapse tremors were distinct and detectable by standard monitoring equipment.",
-      "altHypothesis": "The existence of a 20-day lead time transforms this 'natural disaster' into a systemic failure of global monitoring. The question remains why these specific frequencies were ignored by international agencies who possess the telemetry to predict such events."
-    },
-    {
-      "id": "auto-b60f00fd57-0",
-      "date": "DEC 10, 2026",
-      "region": "EUROPE",
-      "location": "VIENNA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 88,
-        "multiSource": 92,
-        "opacity": 90
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / TU Wien - DEC 10, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
-      "mediaCredit": "TU Wien",
-      "headline": "THE GHOST IN THE MICROSCOPE: IMAGING WITHOUT INTERACTION",
-      "plainEnglish": "Scientists used a trick with light particles to take a picture of something without the light ever actually touching it.",
-      "publicRecord": "TU Wien researchers have demonstrated a quantum imaging technique where electrons produce images of objects they never physically encountered. This breakthrough utilizes quantum entanglement to bypass traditional interaction requirements in electron microscopy.",
-      "altHypothesis": "If information can be extracted without interaction, the fundamental law of cause and effect is effectively bypassed, suggesting a backdoor in physical reality where data exists independent of observation."
-    },
-    {
-      "id": "auto-89564a6653-1",
-      "date": "DEC 10, 2026",
-      "region": "EUROPE",
-      "location": "INNSBRUCK",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 88
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / Quantum Protocol - DEC 10, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-protocol-purifies-qubits-fragile-states.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-bits.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "QUANTUM PURIFICATION: THE BATTLE TO STABILIZE FRAGILE REALITIES",
-      "plainEnglish": "Researchers found a way to clean up messy quantum data so it stays stable longer, helping quantum computers keep their special powers.",
-      "publicRecord": "A new protocol has been developed to 'purify' qubits, the basic units of quantum information, by filtering out environmental noise. The study aims to solve the decoherence problem that prevents large-scale quantum computing.",
-      "altHypothesis": "The obsession with 'purifying' qubits suggests we are struggling to maintain a simulation that is naturally decaying; if reality requires constant error correction, the underlying substrate may be unstable."
     }
   ]
 }
