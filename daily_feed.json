@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 13, 2026 05:56 UTC",
+  "updatedAt": "Dec 13, 2026 09:39 UTC",
   "items": [
+    {
+      "id": "auto-64364c4d8f-0",
+      "date": "DEC 13, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "JURASSIC COAST EXCAVATION SITES",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 70,
+        "multiSource": 85,
+        "opacity": 40
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / Paleontology Journal DEC 13, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Plesiosaur Regurgitalites Reveal Deep-Sea Hunting Patterns",
+      "plainEnglish": "Scientists found fossilized dinosaur vomit that shows sea monsters hunted in the deep ocean but came to the shore to throw up. This proves they had specific routines and territories we didn't know about.",
+      "publicRecord": "Analysis of fossilized gastric ejecta from Jurassic-era plesiosaurs indicates a distinct behavioral pattern of deep-water predation followed by shallow-water expulsion. This discovery provides the first direct evidence of the digestive cycles and migratory feeding habits of these extinct marine reptiles.",
+      "altHypothesis": "The consistency of these 'vomit sites' suggests a ritualized or biological necessity that mirrors modern cetacean behavior, hinting at a much more complex social structure than previously attributed to these apex predators."
+    },
     {
       "id": "auto-a2e251bf9a-0",
       "date": "DEC 13, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "British spies are increasingly asking to share information with countries known for torture. This suggests a massive breakdown in the rules meant to prevent human rights abuses.",
       "publicRecord": "A watchdog report reveals a 60 percent surge in high-risk intelligence requests from UK security officials. These requests involve sharing data with foreign regimes where the risk of torture is significantly elevated, suggesting the current anti-torture policy is effectively non-functional.",
       "altHypothesis": "The surge in 'high-risk' requests suggests a deliberate pivot toward proxy-interrogation methods where the UK maintains plausible deniability. This isn't a policy failure; it's a calculated outsourcing of 'enhanced' intelligence gathering to avoid domestic legal scrutiny."
-    },
-    {
-      "id": "auto-533fc9df78-1",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "TAUNG, SOUTH AFRICA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 91,
-        "timing": 75,
-        "multiSource": 82,
-        "opacity": 70
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily DEC 11, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "PREDATORS FROM ABOVE: AERIAL THREATS REDEFINE HUMAN ANCESTRY",
-      "plainEnglish": "Giant eagles used to hunt baboons as big as humans, which might be why our ancestors learned to work together. We weren't just hunters; we were being hunted from the sky.",
-      "publicRecord": "New research indicates that prehistoric eagles were capable of preying on adult baboons that rivaled early human ancestors in size. This discovery challenges the idea that ground-based predators were the primary drivers of primate evolution and suggests aerial threats shaped human cooperation.",
-      "altHypothesis": "If aerial predators were the primary threat, the 'Savannah Hypothesis' of human evolution is incomplete. Our ancestors didn't just stand up to see over grass; they stood up to watch a sky filled with apex predators that have since been erased from the collective memory."
     }
   ]
 }
