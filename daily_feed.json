@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 13, 2026 09:39 UTC",
+  "updatedAt": "Dec 13, 2026 16:59 UTC",
   "items": [
+    {
+      "id": "auto-e730f32f27-0",
+      "date": "DEC 13, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PALEOANTHROPOLOGY ARCHIVE",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 72,
+        "multiSource": 88,
+        "opacity": 65
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / University Research Archive DEC 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Aerial Apex Predators Challenged Human Ancestry",
+      "plainEnglish": "Scientists found that giant eagles used to hunt baboons as big as humans. This means our ancestors had to learn to work together specifically to avoid being snatched from the sky.",
+      "publicRecord": "New research indicates that prehistoric eagles were capable of preying on primates equivalent in size to early hominids. This discovery forces a reevaluation of the selective pressures that drove human social evolution and defensive communication.",
+      "altHypothesis": "The sudden focus on 'threats from above' in the evolutionary record suggests a missing chapter regarding aerial dominance. If these predators were this effective, it implies early human migration patterns were dictated by sky-monitoring rather than just land resources."
+    },
+    {
+      "id": "auto-d7a7852bdc-1",
+      "date": "DEC 13, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WESTERN UNITED STATES",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 74,
+      "breakdown": {
+        "deviation": 68,
+        "timing": 82,
+        "multiSource": 70,
+        "opacity": 55
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org / Snow Science Dispatch DEC 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/skiers-1.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "El Niño Atmospheric Shifts Destabilize Mountain Terrains",
+      "plainEnglish": "Warmer weather from El Niño is creating a specific type of heavy, wet snow that makes mountains much more likely to collapse in avalanches. This is changing how experts have to predict winter safety.",
+      "publicRecord": "Meteorological reports confirm that El Niño's current cycle is producing high-density 'wet' snow layers across the Western U.S. mountain ranges. These conditions are significantly increasing the frequency of slab avalanches, posing a new challenge for traditional snow science models.",
+      "altHypothesis": "The rapid destabilization of high-altitude snowpacks aligns with broader, unacknowledged shifts in atmospheric pressure gradients. The 'safety tips' may be masking a larger trend of unpredictable environmental volatility that standard climate models are struggling to track."
+    },
     {
       "id": "auto-64364c4d8f-0",
       "date": "DEC 13, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "Scientists are studying wind storms on Mars to figure out how Earth's own air moves and holds heat. Because Mars is simpler, it acts like a giant lab for testing our weather theories.",
       "publicRecord": "Researchers are using Martian atmospheric turbulence and vortices as a simplified model to understand Earth's complex weather systems. By observing how heat and energy exchange occurs on Mars, scientists hope to refine terrestrial climate models.",
       "altHypothesis": "The sudden urgency to use Mars as a proxy for Earth's atmosphere suggests our current terrestrial models are failing to explain recent, rapid anomalies. We are looking at another planet because our own atmospheric physics no longer make sense."
-    },
-    {
-      "id": "auto-1aa1be5898-5",
-      "date": "DEC 11, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "CAMBRIDGE CHALK STREAMS",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 90,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 92
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Phys.org DEC 11, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-survey-high-ammonia-phosphates-nitrates.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/autumn-sees-spike-in-l.jpg",
-      "mediaCredit": "Anglia Ruskin University",
-      "headline": "THE TOXIC COLLAPSE OF CAMBRIDGE STREAMS",
-      "plainEnglish": "Tests found that local streams in Cambridge are filled with dangerous levels of chemicals like ammonia. One spot had 40 times more than it should, threatening the entire ecosystem.",
-      "publicRecord": "A survey by Anglia Ruskin University has detected alarming concentrations of ammonia, phosphates, and nitrates in Cambridge’s chalk streams. Ammonia levels at one site were recorded at 4000% over the recommended safety threshold.",
-      "altHypothesis": "The extreme 40x spike in ammonia cannot be explained by simple agricultural runoff alone. The localized nature of the 'hotspot' suggests an unreported industrial discharge or the failure of a classified underground waste system."
-    },
-    {
-      "id": "auto-87b5bfffe9-0",
-      "date": "DEC 11, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UK",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 85,
-        "opacity": 97
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK DEC 11, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/uk-anti-torture-policy-broken-as-high-risk-intelligence-requests-jump/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "THE TORTURE PIPELINE: UK INTELLIGENCE BYPASSES ETHICAL SAFEGUARDS",
-      "plainEnglish": "British spies are increasingly asking to share information with countries known for torture. This suggests a massive breakdown in the rules meant to prevent human rights abuses.",
-      "publicRecord": "A watchdog report reveals a 60 percent surge in high-risk intelligence requests from UK security officials. These requests involve sharing data with foreign regimes where the risk of torture is significantly elevated, suggesting the current anti-torture policy is effectively non-functional.",
-      "altHypothesis": "The surge in 'high-risk' requests suggests a deliberate pivot toward proxy-interrogation methods where the UK maintains plausible deniability. This isn't a policy failure; it's a calculated outsourcing of 'enhanced' intelligence gathering to avoid domestic legal scrutiny."
     }
   ]
 }
