@@ -1,11 +1,11 @@
 {
-  "updatedAt": "Dec 12, 2026 20:55 UTC",
+  "updatedAt": "Dec 13, 2026 01:26 UTC",
   "items": [
     {
-      "id": "auto-6e04ca54aa-0",
-      "date": "DEC 12, 2026",
+      "id": "auto-d726982e85-0",
+      "date": "DEC 13, 2026",
       "region": "AMERICAS",
-      "location": "WASHINGTON, D.C.",
+      "location": "WASHINGTON D.C.",
       "subject": "BLACK VAULTS & SECRET BASES",
       "coincidenceLevel": 94,
       "breakdown": {
@@ -15,15 +15,135 @@
         "opacity": 97
       },
       "evidenceGrade": "Declassified Gov File",
-      "citationSource": "House Committee on Oversight and Government Reform Staff Report, DEC 12, 2026",
+      "citationSource": "The Black Vault / House Committee on Oversight Report DEC 13, 2026",
       "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
       "mediaType": "image",
       "mediaUrl": null,
       "mediaCredit": null,
-      "headline": "Congressional Task Force Confirms CIA Misled Investigators on JFK Records",
-      "plainEnglish": "A new government report says the CIA intentionally hid information and lied to people investigating the death of President John F. Kennedy. Even decades later, they are still refusing to release all the files they were legally required to share.",
-      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force on the Declassification of Federal Secrets released a staff report examining the federal government’s handling of records related to the 1963 assassination of President John F. Kennedy. The report concludes that the CIA misled investigators, withheld records, and shaped public opinion, leaving the statutory mandate for full disclosure unfulfilled.",
-      "altHypothesis": "The CIA's continued defiance of federal disclosure laws suggests that the 'national security' risk isn't about protecting old sources, but about concealing institutional culpability. This persistent obstruction points to a deep-state mechanism that remains active and untouchable by congressional oversight."
+      "headline": "Congressional Report Confirms CIA Obstruction of JFK Declassification Mandate",
+      "plainEnglish": "A new government report says the CIA purposely hid records and tricked investigators about the JFK assassination. It proves the government still hasn't told the whole truth even after 60 years.",
+      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force released a staff report concluding that the statutory mandate for full disclosure remains unfulfilled. The report finds the CIA intentionally misled investigators and withheld records to shape public opinion.",
+      "altHypothesis": "The persistent refusal to release specific 60-year-old files suggests the records contain active operational methods or identities that still impact modern intelligence structures."
+    },
+    {
+      "id": "auto-49857efee7-1",
+      "date": "DEC 13, 2026",
+      "region": "EUROPE",
+      "location": "VIENNA, AUSTRIA",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 70,
+        "multiSource": 82,
+        "opacity": 75
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / TU Wien DEC 13, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
+      "mediaCredit": "TU Wien",
+      "headline": "Quantum Ghost Imaging: Capturing Objects Without Physical Particle Contact",
+      "plainEnglish": "Scientists used a quantum trick to take pictures of objects using particles that never actually touched the object. This breaks the normal rule that you have to hit something with light or electrons to see it.",
+      "publicRecord": "Researchers at TU Wien have successfully used quantum entanglement to create images of objects using electrons that never came into contact with the target. This 'ghost imaging' feat utilizes the non-local properties of quantum mechanics to bypass traditional observational requirements.",
+      "altHypothesis": "If information can be extracted without interaction, it implies a 'shadow' layer of reality where data is accessible without leaving a trace or disturbing the source."
+    },
+    {
+      "id": "auto-c3d92aa848-2",
+      "date": "DEC 13, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE, ALASKA",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 90,
+        "timing": 78,
+        "multiSource": 94,
+        "opacity": 88
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "The Black Vault / FAA Archive DEC 13, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Re-Analysis of JAL 1628: Massive Craft Confirmed by FAA Radar Logs",
+      "plainEnglish": "A cargo pilot saw a giant UFO over Alaska that was much bigger than his plane. Radar confirmed something was there, but the official story remains a mystery.",
+      "publicRecord": "The archive revisits the 1986 encounter where Captain Terauchi and his crew observed massive unidentified objects for 50 minutes. FAA radar data confirmed the presence of a primary return trailing the Boeing 747, which the pilot described as being the size of two aircraft carriers.",
+      "altHypothesis": "The scale and duration of the encounter, combined with radar confirmation, suggest a physical craft operating with impunity within restricted airspace."
+    },
+    {
+      "id": "auto-dbab2cc577-3",
+      "date": "DEC 13, 2026",
+      "region": "EUROPE",
+      "location": "PORTON DOWN, UK",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 88,
+        "multiSource": 80,
+        "opacity": 96
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK DEC 13, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Covert Nerve Agent Testing: UK Veterans Demand Truth on Chemical Exposure",
+      "plainEnglish": "Veterans who were exposed to deadly nerve agents during secret tests are still being denied the truth. The government is being accused of hiding the medical records of people they used as human guinea pigs.",
+      "publicRecord": "Reports indicate a long-standing cover-up regarding Britain's chemical weapons testing on its own service members. While nuclear test veterans have been promised transparency, victims of nerve agent experiments at Porton Down continue to face institutional silence and withheld medical data.",
+      "altHypothesis": "The ongoing secrecy suggests that the long-term biological effects of these agents are more severe—or more intentional—than the government is willing to admit."
+    },
+    {
+      "id": "auto-04bf845aa9-4",
+      "date": "DEC 13, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "SOUTHERN CHINA",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 75,
+        "multiSource": 84,
+        "opacity": 70
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily / Southern China Research DEC 13, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Homo Erectus Survival in Rainforests Challenges Evolutionary Timeline",
+      "plainEnglish": "Ancient teeth show that an early human relative lived in thick jungles much longer than we thought. This means they were way smarter and more adaptable than scientists previously believed.",
+      "publicRecord": "Fossilized teeth discovered in southern China reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago. This discovery overturns the assumption that this species was limited to open savannahs and suggests a much later extinction date.",
+      "altHypothesis": "The survival of 'extinct' species in remote environments for millennia suggests our current fossil record is missing massive chapters of co-existing human lineages."
+    },
+    {
+      "id": "auto-d3fe236835-5",
+      "date": "DEC 13, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "NNSA HEADQUARTERS",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 95,
+        "multiSource": 88,
+        "opacity": 94
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release DEC 13, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Security Agency Redacts Key Findings in SharePoint Breach Report",
+      "plainEnglish": "The agency in charge of nuclear weapons had a major computer breach but is refusing to release the most important parts of the investigation. We don't know exactly what the hackers saw or stole from the nuclear stockpile records.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages regarding a 2025 exploitation of Microsoft SharePoint. However, the agency heavily redacted the investigative findings, leaving the extent of the compromise to the nation's nuclear weapons oversight data unknown.",
+      "altHypothesis": "The level of redaction suggests the breach was not a simple exploit but a deep-tier exfiltration of sensitive nuclear stockpile logistics."
     },
     {
       "id": "auto-075df344f8-0",
@@ -122,30 +242,6 @@
       "altHypothesis": "The physical hole left in the cloud layer indicates a displacement of matter or a high-energy thermal discharge. This contradicts the weather phenomenon claim, suggesting the craft utilized a propulsion system that interacts directly with atmospheric pressure."
     },
     {
-      "id": "auto-c50085caea-1",
-      "date": "DEC 12, 2026",
-      "region": "AMERICAS",
-      "location": "ALASKA",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 60,
-        "multiSource": 98,
-        "opacity": 85
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault DEC 12, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Giant Craft Over Alaska: The Terauchi Dossier",
-      "plainEnglish": "In 1986, a cargo plane over Alaska was followed by a massive UFO that was twice the size of a carrier ship. Both the pilot and ground radar saw it, but the government later tried to say it was just a trick of the light.",
-      "publicRecord": "Archive files detail the encounter of Japan Air Lines Flight 1628 with a massive unidentified object over Alaska. FAA radar logs and Captain Terauchi's hand-drawn sketches provide a multi-source validation of the craft's presence and maneuvers.",
-      "altHypothesis": "The FAA's decision to confiscate the radar data and silence the crew points to a National Security override. The sheer size of the craft suggests it was a mothership-class vessel operating with impunity in US airspace."
-    },
-    {
       "id": "auto-c7eae21397-2",
       "date": "DEC 12, 2026",
       "region": "EUROPE",
@@ -194,54 +290,6 @@
       "altHypothesis": "This level of sensitivity allows for the detection of bio-magnetic signatures at a distance. It effectively turns any quantum-enabled surface into a passive biological scanner."
     },
     {
-      "id": "auto-327a8c3cfc-0",
-      "date": "DEC 12, 2026",
-      "region": "EUROPE",
-      "location": "VIENNA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 85,
-        "multiSource": 78,
-        "opacity": 96
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "TU Wien / Phys.org DEC 12, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
-      "mediaCredit": "TU Wien",
-      "headline": "Ghost Imaging: Seeing the Unseen via Quantum Entanglement",
-      "plainEnglish": "Scientists used a quantum trick to take pictures of things without any light or particles actually touching the object. It is like seeing a shadow without a light source or a reflection without a mirror.",
-      "publicRecord": "Researchers at TU Wien successfully demonstrated 'ghost imaging' using an electron microscope and quantum entanglement. The study confirms that information about an object can be retrieved without direct electron-sample interaction, bypassing traditional imaging limitations.",
-      "altHypothesis": "If we can observe matter without interacting with it, the fundamental 'observer effect' is effectively bypassed, opening the door for undetectable surveillance at the subatomic level."
-    },
-    {
-      "id": "auto-5f298fde0d-1",
-      "date": "DEC 12, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "SOUTHERN CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 80,
-        "multiSource": 88,
-        "opacity": 70
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily / Archaeological Review DEC 12, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Rainforest Survivors: Homo Erectus Timeline Shattered",
-      "plainEnglish": "Old human teeth found in China show that an extinct species lived in the jungle much longer than we thought. They did not die out when the climate changed like we previously believed.",
-      "publicRecord": "A study of fossilized remains in southern China indicates that Homo erectus inhabited tropical rainforest environments during the Middle Pleistocene. This discovery challenges the long-held theory that the species was limited to open savanna-like landscapes and died out earlier.",
-      "altHypothesis": "The persistence of Homo erectus in isolated biomes suggests that 'extinct' lineages may have survived in the shadows of history far longer than the fossil record currently admits."
-    },
-    {
       "id": "auto-5a9961efd6-2",
       "date": "DEC 12, 2026",
       "region": "EUROPE",
@@ -288,30 +336,6 @@
       "plainEnglish": "New tests show that 'safe' soil can actually be more toxic than 'bad' soil because of how plant roots react. This means our current tests for dangerous metals might be totally wrong.",
       "publicRecord": "Preliminary data presented at the AGU 2026 Annual Meeting indicates that salicylic acid in plant roots triggers the release of copper and nickel in near-neutral soils. This contradicts the standard regulatory assumption that only acidic soils pose a high risk for metal mobility.",
       "altHypothesis": "This finding suggests that global soil safety standards are based on a fundamental misunderstanding of chemistry, potentially masking a massive, ongoing heavy-metal contamination crisis in 'safe' farmlands."
-    },
-    {
-      "id": "auto-97ebc2daf1-0",
-      "date": "DEC 12, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON D.C. / NNSA HEADQUARTERS",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 94,
-        "multiSource": 80,
-        "opacity": 98
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / NNSA FOIA Release DEC 12, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Nuclear Weapons Data Breach Records Released with Heavy Redactions",
-      "plainEnglish": "Hackers broke into the computer system used by the agency that manages America's nuclear bombs. The government released papers about it but hid the most important parts about what was actually stolen.",
-      "publicRecord": "The NNSA released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. This breach affected the Department of Energy's oversight of the national nuclear weapons stockpile and prompted a multi-agency response.",
-      "altHypothesis": "The refusal to disclose 'key investigative findings' suggests the breach may have compromised actual weapon design specs or launch protocols rather than just administrative files."
     },
     {
       "id": "auto-f67a560fc9-1",
@@ -384,30 +408,6 @@
       "plainEnglish": "Researchers found that old DNA trapped inside cave rocks breaks down at a very steady speed. This allows them to use the DNA itself as a stopwatch to tell exactly how old the rock layers are.",
       "publicRecord": "A study published in Nature Communications reveals that microbial DNA preserved in stalagmite growth layers degrades systematically over time. This 'molecular archive' provides a new method for dating geological formations spanning tens of thousands of years.",
       "altHypothesis": "The preservation of 'readable' DNA for 38,000 years in a tropical environment contradicts standard models of genetic decay, suggesting the mineral casing provides a near-perfect stasis field."
-    },
-    {
-      "id": "auto-cd1e11f3c6-0",
-      "date": "DEC 11, 2026",
-      "region": "EUROPE",
-      "location": "PORTON DOWN",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 85,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "Declassified UK DEC 11, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "THE PORTON DOWN BLINDNESS PROTOCOL",
-      "plainEnglish": "British soldiers were blinded during secret nerve agent tests, and the government has been hiding the truth for decades. Veterans are still fighting to get their medical records and an apology.",
-      "publicRecord": "Recent investigations reveal a systematic cover-up regarding chemical weapons testing on human subjects in the UK. While nuclear test veterans are finally receiving attention, those exposed to nerve agents remain sidelined by official secrecy and missing files.",
-      "altHypothesis": "The 'accidental' blindness may have been a controlled study on sensory deprivation and neural recovery under toxic stress. The refusal to release files suggests the chemical agents used were far more experimental than admitted."
     },
     {
       "id": "auto-11bc371ab7-1",
