@@ -1,6 +1,150 @@
 {
-  "updatedAt": "Dec 14, 2026 05:40 UTC",
+  "updatedAt": "Dec 14, 2026 10:20 UTC",
   "items": [
+    {
+      "id": "auto-89335ebc6d-0",
+      "date": "DEC 14, 2026",
+      "region": "AMERICAS",
+      "location": "WASHINGTON DC",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 90,
+        "multiSource": 95,
+        "opacity": 98
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / House Committee on Oversight Report DEC 14, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Congressional Task Force Confirms CIA Sabotage of JFK Declassification",
+      "plainEnglish": "A new government report admits the CIA intentionally hid records and lied to investigators about the JFK assassination for decades. Even now, the law requiring all files to be released is still being ignored by intelligence agencies.",
+      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force released a staff report concluding that the statutory mandate for full disclosure of JFK records remains unfulfilled. The report details how the CIA misled investigators and shaped public opinion to protect institutional secrets.",
+      "altHypothesis": "The continued withholding of these specific files suggests the 'secrets' aren't just historical errors, but involve active operational methods or personnel that remained relevant long after 1963."
+    },
+    {
+      "id": "auto-d22bd918fd-1",
+      "date": "DEC 14, 2026",
+      "region": "EUROPE",
+      "location": "TU WIEN",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 70,
+        "multiSource": 80,
+        "opacity": 85
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / TU Wien DEC 14, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
+      "mediaCredit": "TU Wien",
+      "headline": "Quantum Ghost Imaging: Electrons Photograph Objects They Never Touched",
+      "plainEnglish": "Scientists used a quantum trick to take a picture of an object using electrons that never actually hit or saw the object. It is like getting a perfect reflection in a mirror that isn't even facing you.",
+      "publicRecord": "Researchers at TU Wien have successfully used quantum entanglement within an electron microscope to create images of objects without direct interaction. This 'ghost imaging' technique relies on the non-local properties of entangled particles to relay information across a vacuum.",
+      "altHypothesis": "This proves that information can be extracted from a system without physical observation, potentially allowing for 'invisible' surveillance at the subatomic level that leaves no trace of measurement."
+    },
+    {
+      "id": "auto-196795c2f1-2",
+      "date": "DEC 14, 2026",
+      "region": "EUROPE",
+      "location": "PORTON DOWN",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 80,
+        "timing": 85,
+        "multiSource": 88,
+        "opacity": 96
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK DEC 14, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Porton Down Files: Britain’s Secret Nerve Agent Testing on Veterans",
+      "plainEnglish": "Military veterans who were blinded or injured during secret chemical weapons tests in the UK are still being denied the full truth about what was done to them. While nuclear test victims are finally getting answers, those exposed to nerve agents remain ignored.",
+      "publicRecord": "Declassified documents reveal a long-standing cover-up regarding the effects of nerve agent testing on British military personnel. Despite promises of transparency for nuclear veterans, victims of chemical weapons research continue to face official silence and withheld medical data.",
+      "altHypothesis": "The refusal to acknowledge these victims suggests the specific nerve agents or exposure protocols used are still classified components of modern chemical warfare doctrine."
+    },
+    {
+      "id": "auto-55c7042438-3",
+      "date": "DEC 14, 2026",
+      "region": "AMERICAS",
+      "location": "LEVELLAND TEXAS",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 95,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 88,
+        "multiSource": 94,
+        "opacity": 90
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "The Black Vault Case Files DEC 14, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Levelland 1957: Re-Examining UFO-Induced Power Failures and Nuclear Links",
+      "plainEnglish": "In 1957, multiple drivers in Texas reported their car engines and lights died as a glowing object passed by. New analysis looks at how these objects specifically interfered with electrical systems and nearby nuclear weapon sites.",
+      "publicRecord": "The Levelland UFO incident involved multiple independent witnesses reporting engine stalls and electrical failures coinciding with the presence of a large, egg-shaped craft. Project Blue Book dismissed the event as 'ball lightning,' despite the systematic nature of the electrical interference.",
+      "altHypothesis": "The correlation between these sightings and electrical 'dead zones' points to a propulsion technology that generates a high-intensity electromagnetic pulse, a feature often noted near sensitive nuclear infrastructure."
+    },
+    {
+      "id": "auto-3e64f419ef-4",
+      "date": "DEC 14, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "SOUTHERN CHINA",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 75,
+        "multiSource": 82,
+        "opacity": 70
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily / Quaternary Science Reviews DEC 14, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Homo Erectus Survival in Forbidden Rainforests Challenges Evolutionary Timeline",
+      "plainEnglish": "Scientists found ancient human teeth in a tropical rainforest where they thought early humans couldn't survive. This shows our ancestors were much tougher and lived in difficult environments much longer than we ever realized.",
+      "publicRecord": "Fossilized teeth discovered in southern China indicate that Homo erectus inhabited dense tropical rainforests far longer than previously hypothesized. This discovery contradicts the 'savannah hypothesis' and suggests a high degree of environmental adaptability in early hominids.",
+      "altHypothesis": "If Homo erectus thrived in environments we deemed 'impossible' for them, it suggests our understanding of the geographical and temporal boundaries of 'extinct' species is fundamentally flawed."
+    },
+    {
+      "id": "auto-3c6d5a73da-5",
+      "date": "DEC 14, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "NNSA HEADQUARTERS",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 92,
+        "multiSource": 80,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release DEC 14, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Security Agency Releases Breach Reports While Redacting Key Findings",
+      "plainEnglish": "The agency that guards America's nuclear weapons released 148 pages about a major computer hack, but they blacked out all the most important parts about what was actually stolen or how it happened.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) released records regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. While the documents confirm the breach affected the Department of Energy, the NNSA withheld the core investigative findings and the extent of the data compromise.",
+      "altHypothesis": "The heavy redaction of a year-old breach suggests the 'vulnerability' was not just a software bug, but a compromise of the internal protocols governing the nuclear stockpile itself."
+    },
     {
       "id": "auto-5d43f780c4-0",
       "date": "DEC 14, 2026",
@@ -194,30 +338,6 @@
       "altHypothesis": "The consistency of these 'vomit sites' suggests a ritualized or biological necessity that mirrors modern cetacean behavior, hinting at a much more complex social structure than previously attributed to these apex predators."
     },
     {
-      "id": "auto-a2e251bf9a-0",
-      "date": "DEC 13, 2026",
-      "region": "AMERICAS",
-      "location": "WASHINGTON DC",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 90,
-        "multiSource": 92,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault DEC 13, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Congressional Task Force Confirms CIA Deception in JFK Record Handling",
-      "plainEnglish": "A new government report says the CIA purposely hid information and misled investigators about the JFK assassination. Even decades later, the full truth is being blocked by the agency.",
-      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force released a staff report concluding that the statutory mandate for full disclosure remains unfulfilled. The report details how the CIA actively withheld records and shaped public opinion to protect institutional secrets.",
-      "altHypothesis": "The persistent refusal to release specific files suggests the 'historical' event involves active operational protocols or lineages that the CIA considers currently sensitive."
-    },
-    {
       "id": "auto-81ed66e1b2-1",
       "date": "DEC 13, 2026",
       "region": "GLOBAL / ORBITAL",
@@ -242,30 +362,6 @@
       "altHypothesis": "The redacted findings likely mask the specific nature of the nuclear stockpile data accessed, suggesting the breach was far more invasive than a simple software exploit."
     },
     {
-      "id": "auto-08380a3529-2",
-      "date": "DEC 13, 2026",
-      "region": "EUROPE",
-      "location": "VIENNA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 70,
-        "multiSource": 80,
-        "opacity": 85
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org DEC 13, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
-      "mediaCredit": "TU Wien",
-      "headline": "Quantum Ghost Imaging: Electrons Map Objects They Never Touched",
-      "plainEnglish": "Scientists used a quantum trick to take pictures of objects using particles that never actually hit the object. This breaks the normal logic of how we see things.",
-      "publicRecord": "Researchers at TU Wien have successfully used quantum entanglement to create images in an electron microscope without the electrons ever coming into contact with the object. This 'ghost imaging' feat utilizes non-local correlations to extract information from a distance.",
-      "altHypothesis": "This technology proves that information can be harvested from environments without physical interaction, potentially enabling undetectable surveillance at the subatomic level."
-    },
-    {
       "id": "auto-06b2b243be-3",
       "date": "DEC 13, 2026",
       "region": "AMERICAS",
@@ -288,54 +384,6 @@
       "plainEnglish": "Multiple people in Texas saw glowing objects that caused car engines and lights to fail simultaneously. Some reports suggest these objects were specifically interacting with nearby nuclear weapon sites.",
       "publicRecord": "The Levelland UFO incident involved multiple independent witnesses reporting egg-shaped crafts that caused localized electromagnetic interference. Project Blue Book officially dismissed the case as 'ball lightning,' despite the simultaneous failure of multiple vehicle engines.",
       "altHypothesis": "The correlation between these sightings and electrical disturbances at nuclear facilities points to a deliberate testing of EMP-like capabilities by non-terrestrial or advanced terrestrial craft."
-    },
-    {
-      "id": "auto-e8690ac9df-4",
-      "date": "DEC 13, 2026",
-      "region": "EUROPE",
-      "location": "PORTON DOWN",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 93,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 91,
-        "multiSource": 85,
-        "opacity": 96
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Declassified UK DEC 13, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "British Chemical Weapons Cover-Up Exposed as Veterans Seek Truth",
-      "plainEnglish": "UK veterans who were blinded or injured during secret nerve agent tests are still being ignored by the government. There is a long-standing effort to keep the details of these chemical experiments hidden.",
-      "publicRecord": "A new investigation highlights the ongoing cover-up regarding Britain's chemical weapons testing on its own veterans. While nuclear test veterans have been promised transparency, those affected by nerve agent trials continue to face official silence and withheld medical records.",
-      "altHypothesis": "The continued suppression of these records suggests that the 'testing' may have involved experimental compounds that are still in the active UK or NATO chemical arsenal."
-    },
-    {
-      "id": "auto-d7544e7a38-5",
-      "date": "DEC 13, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "SOUTHERN CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 75,
-        "multiSource": 88,
-        "opacity": 70
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily DEC 13, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Extinct Human Species Survived in 'Impossible' Rainforest Environments",
-      "plainEnglish": "Ancient teeth found in China show that an extinct human relative lived in thick rainforests much longer than anyone thought possible. This changes the timeline of when they went extinct and how they lived.",
-      "publicRecord": "Fossilized teeth analysis reveals that Homo erectus inhabited dense tropical rainforests in southern China hundreds of thousands of years ago. This discovery challenges the theory that early humans were restricted to open savannas and suggests a much later extinction date.",
-      "altHypothesis": "The ability of Homo erectus to thrive in isolated rainforests for millennia suggests they may have developed complex social structures that left no traditional archaeological footprint."
     },
     {
       "id": "auto-c3d92aa848-2",
@@ -528,54 +576,6 @@
       "plainEnglish": "Europe is making a plan to treat all plants and animals as important military and economic tools. They want to control how nature is used to keep their countries strong and independent.",
       "publicRecord": "A new scientific expert report outlines 127 research priorities for the EU Strategy for Biodiversity 2030. The document frames biological diversity as a core component of 'strategic autonomy' and economic resilience for the next three decades.",
       "altHypothesis": "Classifying the natural world as a 'strategic asset' mirrors the language of corporate takeovers, hinting at a future where access to the biosphere is restricted by security clearance."
-    },
-    {
-      "id": "auto-b76c27f4da-3",
-      "date": "DEC 12, 2026",
-      "region": "AMERICAS",
-      "location": "WASHINGTON D.C.",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 78,
-        "multiSource": 72,
-        "opacity": 80
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "AGU Annual Meeting / Phys.org DEC 12, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-early-soil-ph-metal-contamination.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/farm-soil.jpg",
-      "mediaCredit": "AGU",
-      "headline": "The Neutral Soil Paradox: Hidden Metal Toxicity Risks Uncovered",
-      "plainEnglish": "New tests show that 'safe' soil can actually be more toxic than 'bad' soil because of how plant roots react. This means our current tests for dangerous metals might be totally wrong.",
-      "publicRecord": "Preliminary data presented at the AGU 2026 Annual Meeting indicates that salicylic acid in plant roots triggers the release of copper and nickel in near-neutral soils. This contradicts the standard regulatory assumption that only acidic soils pose a high risk for metal mobility.",
-      "altHypothesis": "This finding suggests that global soil safety standards are based on a fundamental misunderstanding of chemistry, potentially masking a massive, ongoing heavy-metal contamination crisis in 'safe' farmlands."
-    },
-    {
-      "id": "auto-c9df8a6f34-2",
-      "date": "DEC 12, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "LAKE CADAGNO, SWITZERLAND",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 72,
-        "timing": 75,
-        "multiSource": 84,
-        "opacity": 60
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / Nature Geosciences DEC 12, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-swiss-lake-mud-uncover-microbial.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/tracing-ancient-microb.jpg",
-      "mediaCredit": "Phys.org / Lake Cadagno Research Team",
-      "headline": "Modern Lake Mud Decodes How Life Survived 2.7 Billion Years Ago",
-      "plainEnglish": "Scientists found that microbes in a Swiss lake breathe sulfur when there is no oxygen, just like life did billions of years ago. This helps us understand how the very first living things on Earth survived in a toxic environment.",
-      "publicRecord": "Researchers used sediment from Lake Cadagno to model microbial respiration in oxygen-depleted environments from the Neoarchean era. The study demonstrates how sulfate-reducing bacteria leave chemical signatures in the geological record that match ancient ocean deposits.",
-      "altHypothesis": "If these 'ancient' survival mechanisms are still active in modern lakes, it implies a hidden, parallel biosphere that hasn't evolved in billions of years, potentially serving as a backup for Earth's life."
     }
   ]
 }
