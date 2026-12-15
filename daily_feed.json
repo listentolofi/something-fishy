@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 15, 2026 05:33 UTC",
+  "updatedAt": "Dec 15, 2026 13:25 UTC",
   "items": [
+    {
+      "id": "auto-9f1fd073c6-0",
+      "date": "DEC 15, 2026",
+      "region": "EUROPE",
+      "location": "GENEVA, SWITZERLAND",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 85,
+        "multiSource": 78,
+        "opacity": 95
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org Archive - DEC 15, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/chaotic-quantum-system.jpg",
+      "mediaCredit": "Phys.org / Quantum Chaos Research",
+      "headline": "Quantum Chaos Exploited for Sub-Atomic Temporal Tracking",
+      "plainEnglish": "Scientists found that messy quantum particles can actually be used to measure time more accurately than ever before. It turns out that the more chaotic a system is, the better it works as a clock.",
+      "publicRecord": "Researchers have demonstrated that interacting quantum particles spread information in a way that allows a small part of the system to function as a high-precision stopwatch. This utilizes the 'hallmark of quantum chaos' to recover temporal data that was previously thought to be lost or unreadable.",
+      "altHypothesis": "This technology suggests that 'lost' information isn't gone, but merely encoded in a temporal dimension we are just now learning to harvest, hinting at a non-linear reality."
+    },
+    {
+      "id": "auto-f6024ef313-1",
+      "date": "DEC 15, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "HONOLULU, HAWAII",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 74,
+      "breakdown": {
+        "deviation": 70,
+        "timing": 72,
+        "multiSource": 80,
+        "opacity": 75
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "University of Hawaiʻi at Mānoa - DEC 15, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-warmer-mahimahi-habitat-north.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/warmer-waters-may-be-e.jpg",
+      "mediaCredit": "University of Hawaiʻi at Mānoa",
+      "headline": "Marine Migration Patterns Shift Toward Polar Latitudes",
+      "plainEnglish": "Mahimahi fish are moving further north into colder waters because the oceans are getting warmer. This is changing where fishermen find them and how the local food supply works.",
+      "publicRecord": "A study led by oceanographers at the University of Hawaiʻi at Mānoa indicates that mahimahi availability is shifting northward as sea surface temperatures rise. While seasonal catch cycles remain, the geographic distribution is expanding into previously uninhabitable zones.",
+      "altHypothesis": "The rapid relocation of apex predators suggests the ocean's magnetic or thermal equilibrium is re-centering faster than official climate models predicted, signaling a crustal shift."
+    },
+    {
+      "id": "auto-c8026966b7-2",
+      "date": "DEC 15, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "CANBERRA, AUSTRALIA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 78,
+        "multiSource": 90,
+        "opacity": 70
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Milestone Climate Report - DEC 15, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-hotter-australia-drought.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-report-warns-tha.jpg",
+      "mediaCredit": "Climate Report Archive / Phys.org",
+      "headline": "Continental Heat-Sync: Australia Faces Multi-Hazard Extremes",
+      "plainEnglish": "A new report says Australia is guaranteed to get much hotter, leading to more fires, droughts, and floods all at once. This will likely destroy coral reefs and change the landscape forever.",
+      "publicRecord": "The latest climate assessment for the Australian continent warns of 'virtually certain' temperature increases. These conditions are expected to synchronize wildfires, marine heatwaves, and severe droughts, creating a feedback loop of ecological degradation.",
+      "altHypothesis": "The simultaneous nature of these disasters points to a total systemic collapse of regional atmospheric pressure zones, possibly linked to failed large-scale geoengineering attempts."
+    },
+    {
+      "id": "auto-0b1a76febc-3",
+      "date": "DEC 15, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "NADI, FIJI",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 97,
+        "timing": 88,
+        "multiSource": 82,
+        "opacity": 89
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "Fiji Meteorological Service - DEC 15, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-fiji-town-november-years.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/burnt-and-dry-vegetati.jpg",
+      "mediaCredit": "Fiji Meteorological Service / Phys.org",
+      "headline": "Century-Scale Rainfall Deficit Hits Pacific Island Nation",
+      "plainEnglish": "For the first time in 100 years, parts of Fiji saw absolutely zero rain during the month of November. The ground is so dry it's baking, causing a massive water crisis.",
+      "publicRecord": "Meteorological stations in Fiji have confirmed zero rainfall for the month of November, a phenomenon not seen in a century. The drought is being attributed to an intensified El Niño cycle that has stalled moisture transport across the archipelago.",
+      "altHypothesis": "The total cessation of rain in a tropical zone indicates a localized 'atmospheric block' that defies standard meteorological fluid dynamics, suggesting artificial ionospheric heating."
+    },
     {
       "id": "auto-100ada80f2-0",
       "date": "DEC 15, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Scientists found that spraying diseased tomato plants with fermented pineapple scraps helps them process sunlight as well as healthy plants. This could replace expensive and toxic chemicals used on farms.",
       "publicRecord": "Lingnan University researchers developed a method to convert pineapple peel and core waste into a treatment for diseased crops. The fermented solution allows infected leaves to maintain normal photosynthetic rates despite fungal or bacterial pressure.",
       "altHypothesis": "The suppression of simple, organic waste-to-medicine solutions by the multi-billion dollar synthetic fungicide industry may be the only thing keeping global food security in a state of artificial crisis."
-    },
-    {
-      "id": "auto-c6980acdb4-4",
-      "date": "DEC 14, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "GENEVA, WMO",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 91,
-        "timing": 97,
-        "multiSource": 93,
-        "opacity": 82
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org DEC 14, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/one-of-the-strongest-e.jpg",
-      "mediaCredit": "Phys.org / Science X",
-      "headline": "RECORD-BREAKING EL NIÑO PEAK THREATENS CLIMATE EQUILIBRIUM",
-      "plainEnglish": "A massive weather event in the Pacific is about to hit its strongest point this month. It's expected to be one of the most powerful ever recorded, changing weather patterns all over the world.",
-      "publicRecord": "Atmospheric sensors indicate the current El Niño event in the tropical Pacific will peak in December 2026. Data suggests this cycle will rank among the most intense in historical records, significantly impacting global temperature averages and precipitation patterns.",
-      "altHypothesis": "The unprecedented strength of this cycle suggests a fundamental shift in the Pacific's thermal battery, potentially signaling a permanent transition to a more volatile 'Super-Niño' state."
-    },
-    {
-      "id": "auto-89335ebc6d-0",
-      "date": "DEC 14, 2026",
-      "region": "AMERICAS",
-      "location": "WASHINGTON DC",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 90,
-        "multiSource": 95,
-        "opacity": 98
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / House Committee on Oversight Report DEC 14, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Congressional Task Force Confirms CIA Sabotage of JFK Declassification",
-      "plainEnglish": "A new government report admits the CIA intentionally hid records and lied to investigators about the JFK assassination for decades. Even now, the law requiring all files to be released is still being ignored by intelligence agencies.",
-      "publicRecord": "The House Committee on Oversight and Government Reform’s Task Force released a staff report concluding that the statutory mandate for full disclosure of JFK records remains unfulfilled. The report details how the CIA misled investigators and shaped public opinion to protect institutional secrets.",
-      "altHypothesis": "The continued withholding of these specific files suggests the 'secrets' aren't just historical errors, but involve active operational methods or personnel that remained relevant long after 1963."
-    },
-    {
-      "id": "auto-d22bd918fd-1",
-      "date": "DEC 14, 2026",
-      "region": "EUROPE",
-      "location": "TU WIEN",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 70,
-        "multiSource": 80,
-        "opacity": 85
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / TU Wien DEC 14, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ghost-images-from-the.jpg",
-      "mediaCredit": "TU Wien",
-      "headline": "Quantum Ghost Imaging: Electrons Photograph Objects They Never Touched",
-      "plainEnglish": "Scientists used a quantum trick to take a picture of an object using electrons that never actually hit or saw the object. It is like getting a perfect reflection in a mirror that isn't even facing you.",
-      "publicRecord": "Researchers at TU Wien have successfully used quantum entanglement within an electron microscope to create images of objects without direct interaction. This 'ghost imaging' technique relies on the non-local properties of entangled particles to relay information across a vacuum.",
-      "altHypothesis": "This proves that information can be extracted from a system without physical observation, potentially allowing for 'invisible' surveillance at the subatomic level that leaves no trace of measurement."
-    },
-    {
-      "id": "auto-196795c2f1-2",
-      "date": "DEC 14, 2026",
-      "region": "EUROPE",
-      "location": "PORTON DOWN",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 85,
-        "multiSource": 88,
-        "opacity": 96
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK DEC 14, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Porton Down Files: Britain’s Secret Nerve Agent Testing on Veterans",
-      "plainEnglish": "Military veterans who were blinded or injured during secret chemical weapons tests in the UK are still being denied the full truth about what was done to them. While nuclear test victims are finally getting answers, those exposed to nerve agents remain ignored.",
-      "publicRecord": "Declassified documents reveal a long-standing cover-up regarding the effects of nerve agent testing on British military personnel. Despite promises of transparency for nuclear veterans, victims of chemical weapons research continue to face official silence and withheld medical data.",
-      "altHypothesis": "The refusal to acknowledge these victims suggests the specific nerve agents or exposure protocols used are still classified components of modern chemical warfare doctrine."
     }
   ]
 }
