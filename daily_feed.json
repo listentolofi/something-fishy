@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 17, 2026 00:44 UTC",
+  "updatedAt": "Dec 17, 2026 04:39 UTC",
   "items": [
+    {
+      "id": "auto-38a8e1c241-0",
+      "date": "DEC 17, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UNITED KINGDOM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 72,
+        "multiSource": 91,
+        "opacity": 96
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK, DEC 17, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/guilty-confessions-the-unofficial-british-army-forum-where-users-brag-about-bullying-kids/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "UNOFFICIAL MILITARY FORUMS EXPOSE SYSTEMIC ABUSE OF MINORS IN CONFLICT ZONES",
+      "plainEnglish": "Soldiers have been using private online forums to brag about mistreating children during overseas missions. These posts have been visible for years, but no official action was taken until now.",
+      "publicRecord": "A report by Declassified UK highlights a series of 'guilty confessions' on an unofficial British Army forum. The posts detail the bullying and abuse of children in Iraq, Afghanistan, and Sierra Leone, revealing a lack of oversight.",
+      "altHypothesis": "The long-term existence of these digital confessionals suggests they may serve as a covert psychological outlet or that military intelligence intentionally ignored them to maintain unit cohesion."
+    },
+    {
+      "id": "auto-e47fd08bfe-1",
+      "date": "DEC 17, 2026",
+      "region": "AMERICAS",
+      "location": "SASKATOON, CANADA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 70,
+        "timing": 82,
+        "multiSource": 78,
+        "opacity": 65
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org, DEC 17, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/seeding-resilience-in.jpg",
+      "mediaCredit": "Nutrien Digital Agriculture Centre / USask",
+      "headline": "AI-DRIVEN TERRAIN MAPPING COVERS 180 MILLION ACRES AT GRANULAR SCALE",
+      "plainEnglish": "Researchers are using artificial intelligence to map out almost every inch of Western Canada's farmland. This allows them to track soil, water, and weather in tiny 10-foot squares across a massive area.",
+      "publicRecord": "The University of Saskatchewan's Nutrien Digital Agriculture Centre has mapped 180 million acres of Western Canada. Using AI, the project captures data at three-meter increments to optimize farming practices and resource management.",
+      "altHypothesis": "Such high-resolution mapping of the Earth's surface facilitates a level of resource surveillance that could be weaponized for total control over the food supply chain."
+    },
+    {
+      "id": "auto-6623cc827c-2",
+      "date": "DEC 17, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GLOBAL RESEARCH INSTITUTES",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 72,
+      "breakdown": {
+        "deviation": 45,
+        "timing": 55,
+        "multiSource": 62,
+        "opacity": 40
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org, DEC 17, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-environmental-conc.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "THREE-DECADE STUDY TRACKS THE EVOLUTION OF ENVIRONMENTAL TOURISM BEHAVIOR",
+      "plainEnglish": "A new study shows how people's travel choices have changed over the last 30 years to be more eco-friendly. It explains how 'green' thinking now influences where we stay and how we travel.",
+      "publicRecord": "A comprehensive review of tourism research over the last thirty years indicates a significant shift toward environmental sustainability. The study analyzes how consumer behavior has been reshaped by concerns over renewable energy and ecosystem preservation.",
+      "altHypothesis": "The systematic reshaping of tourism research suggests a long-term initiative to normalize the restriction of human travel under the banner of environmental protection."
+    },
     {
       "id": "auto-ea87463d85-0",
       "date": "DEC 17, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "Scientists found a way to see tiny, invisible mistakes inside the building blocks of quantum computers using powerful X-rays. These defects are what cause quantum computers to crash or make errors.",
       "publicRecord": "Researchers at SLAC have pioneered a white-beam X-ray diffraction technique to map structural defects in superconducting qubits. This study in Physical Review Applied identifies how microscopic strain and material imperfections disrupt quantum coherence.",
       "altHypothesis": "If structural defects in qubits are inherent to the material, the quantum advantage may be a physical impossibility, suggesting we are hitting a hard wall in the simulation of reality."
-    },
-    {
-      "id": "auto-a497206735-2",
-      "date": "DEC 16, 2026",
-      "region": "EUROPE",
-      "location": "UNIVERSITY OF CALIFORNIA RIVERSIDE",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 97,
-      "breakdown": {
-        "deviation": 98,
-        "timing": 88,
-        "multiSource": 85,
-        "opacity": 92
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Physical Review A, DEC 16, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-year-theory-metals.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-experiment-challen.jpg",
-      "mediaCredit": "UC Riverside / Umar Mohideen",
-      "headline": "THE REFLECTION PARADOX: 125-YEAR-OLD PHYSICS LAW BROKEN",
-      "plainEnglish": "A fundamental rule about how light bounces off metal has been proven wrong after more than a century. This discovery solves a long-standing mystery about how tiny particles attract each other in a vacuum.",
-      "publicRecord": "Physicist Umar Mohideen has demonstrated that the standard formula for light reflection on metallic surfaces fails under specific quantum conditions. The findings resolve the Casimir puzzle, suggesting our understanding of electromagnetic fluctuations in metals is incomplete.",
-      "altHypothesis": "Breaking a 125-year-old law of light suggests that our standard model of electromagnetism is a convenient fiction that fails at the very scales where we are trying to build the future."
-    },
-    {
-      "id": "auto-af938d51b2-3",
-      "date": "DEC 16, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "JURASSIC COAST ARCHIVE",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 70,
-        "multiSource": 75,
-        "opacity": 60
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily, DEC 16, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "DEEP SEA RITUALS: PREHISTORIC VOMIT REVEALS HIDDEN FEEDING CYCLES",
-      "plainEnglish": "Scientists found fossilized sick from giant sea monsters that lived millions of years ago. It shows they hunted in the deep dark ocean but came to the shore specifically to throw up the bones they couldn't digest.",
-      "publicRecord": "Analysis of Jurassic-era bromalites indicates that plesiosaurs engaged in specific vertical migration patterns for feeding. The evidence suggests a sophisticated digestive strategy involving deep-water predation followed by shallow-water expulsion.",
-      "altHypothesis": "The ritualistic nature of returning to shore to purge suggests these creatures possessed a localized cemetery or nursery behavior that contradicts the image of mindless predators."
-    },
-    {
-      "id": "auto-4e014f5b46-4",
-      "date": "DEC 16, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "CHILEAN COASTAL ISLANDS",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 92,
-        "multiSource": 80,
-        "opacity": 85
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org, DEC 16, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/signs-of-a-historic-hu.jpg",
-      "mediaCredit": "Phys.org / Geological Survey",
-      "headline": "THE VANISHING SCAR: EARTH'S LARGEST QUAKE EVIDENCE IS DISAPPEARING",
-      "plainEnglish": "The physical marks left by the biggest earthquake ever recorded are mysteriously fading away faster than expected. Islands that were shoved up out of the ocean 60 years ago are losing the evidence of that massive shift.",
-      "publicRecord": "New geological surveys of the 1960 Chile magnitude 9.5 megathrust site show that the 6-meter crustal deformations are being erased by rapid environmental processes. This disappearance of physical data complicates the long-term tracking of super-cycle seismic events.",
-      "altHypothesis": "The accelerated erasure of the 1960 deformation suggests the Earth is healing or re-leveling itself at a rate that defies current tectonic models, potentially masking future risks."
     }
   ]
 }
