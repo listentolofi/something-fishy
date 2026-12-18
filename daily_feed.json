@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 18, 2026 04:40 UTC",
+  "updatedAt": "Dec 18, 2026 08:44 UTC",
   "items": [
+    {
+      "id": "auto-8372f8439f-0",
+      "date": "DEC 18, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GLOBAL RECYCLING INFRASTRUCTURE",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 40,
+        "multiSource": 65,
+        "opacity": 92
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org - DEC 18, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/those-three-arrows-don.jpg",
+      "mediaCredit": "Phys.org / Science X",
+      "headline": "THE RECYCLING SYMBOL PSYOP: SYSTEMIC WASTE MISDIRECTION",
+      "plainEnglish": "Just because a box has the three-arrow recycling symbol doesn't mean it can actually be recycled. Most of this holiday waste is ending up in landfills despite the labels.",
+      "publicRecord": "Reports indicate that the universal recycling symbol is often used as a marketing tool rather than a technical guarantee of recyclability. Current waste management systems lack the capacity to process specific polymers used in festive packaging.",
+      "altHypothesis": "This isn't just bad labeling; it's a semiotic shell game designed to maintain consumerism by providing a false sense of ecological absolution. The 'loop' is a psychological closed-circuit, not a physical one."
+    },
     {
       "id": "auto-92660a8cbb-0",
       "date": "DEC 18, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "A new study shows how people's travel choices have changed over the last 30 years to be more eco-friendly. It explains how 'green' thinking now influences where we stay and how we travel.",
       "publicRecord": "A comprehensive review of tourism research over the last thirty years indicates a significant shift toward environmental sustainability. The study analyzes how consumer behavior has been reshaped by concerns over renewable energy and ecosystem preservation.",
       "altHypothesis": "The systematic reshaping of tourism research suggests a long-term initiative to normalize the restriction of human travel under the banner of environmental protection."
-    },
-    {
-      "id": "auto-ea87463d85-0",
-      "date": "DEC 17, 2026",
-      "region": "EUROPE",
-      "location": "PORTON DOWN, UNITED KINGDOM",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 78,
-        "opacity": 97
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK, DEC 17, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/blinded-by-nerve-agent-britains-chemical-weapons-cover-up/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "PORTON DOWN NERVE AGENT COVER-UP EXPOSED",
-      "plainEnglish": "British soldiers were blinded during secret chemical weapons tests, and the government is still hiding the full story while helping other veterans.",
-      "publicRecord": "Veterans of Britain's secret nerve agent trials are demanding transparency following promises made to nuclear test survivors. Official records regarding the long-term health impacts of these chemical exposures remain largely classified or withheld from the victims.",
-      "altHypothesis": "The selective declassification of nuclear records while maintaining a blackout on chemical testing suggests that the specific agents used at Porton Down may still be in active, undeclared inventories."
     }
   ]
 }
