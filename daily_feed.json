@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 19, 2026 00:42 UTC",
+  "updatedAt": "Dec 19, 2026 12:34 UTC",
   "items": [
+    {
+      "id": "auto-8f9a7b29bd-0",
+      "date": "DEC 19, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "THE PENTAGON, ARLINGTON",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 92,
+        "multiSource": 78,
+        "opacity": 95
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault, Dec 19, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The 1952 Pentagon Tapes: Audio of the Great UFO Flap",
+      "plainEnglish": "The government released audio from a famous 1952 meeting where the Air Force tried to explain why UFOs were flying over Washington D.C.",
+      "publicRecord": "On July 29, 1952, the U.S. Air Force held a press conference at the Pentagon to address radar and visual sightings of unidentified objects over the capital. The official explanation cited 'temperature inversions' as the cause for the radar returns.",
+      "altHypothesis": "The release of this audio highlights the discrepancy between pilot observations and the official weather explanation, suggesting a coordinated effort to mask advanced aerial incursions."
+    },
+    {
+      "id": "auto-c5da848372-1",
+      "date": "DEC 19, 2026",
+      "region": "AMERICAS",
+      "location": "O'HARE INTERNATIONAL AIRPORT, CHICAGO",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 97,
+        "timing": 80,
+        "multiSource": 94,
+        "opacity": 88
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault, Dec 19, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Chicago O'Hare 2006: The Gate C17 Anomaly Re-Examined",
+      "plainEnglish": "Pilots and airport workers saw a metallic saucer hover over a Chicago airport gate before it punched a hole through the clouds.",
+      "publicRecord": "On November 7, 2006, multiple United Airlines employees reported a disc-shaped object hovering over O'Hare International Airport. Despite the physical evidence of a cloud hole, the FAA declined to launch a formal investigation.",
+      "altHypothesis": "The lack of a formal FAA investigation into a clear safety hazard at one of the world's busiest airports points to a policy of deliberate ignorance regarding non-human technology."
+    },
+    {
+      "id": "auto-8de575e669-2",
+      "date": "DEC 19, 2026",
+      "region": "EUROPE",
+      "location": "BBC BROADCASTING HOUSE, LONDON",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 88,
+        "multiSource": 91,
+        "opacity": 96
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK, Dec 19, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/mi5-vetting-of-bbc-was-excessive-official-admitted/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Operation Christmas Tree: MI5's BBC Infiltration Exposed",
+      "plainEnglish": "Secret documents show that British intelligence agents spent years spying on thousands of BBC employees to control their political influence.",
+      "publicRecord": "Declassified files from the UK government admit that MI5's vetting of BBC staff for left-wing sympathies was 'excessive.' The program, known as 'Christmas Tree,' involved screening thousands of personnel over several decades.",
+      "altHypothesis": "Admitting the vetting was 'excessive' serves as a limited hang-out to distract from the reality that such ideological monitoring likely evolved into modern algorithmic censorship."
+    },
     {
       "id": "auto-570f5216e2-0",
       "date": "DEC 19, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "Hackers broke into the computer systems of the agency that manages America's nuclear weapons. While the government released some papers about it, they are hiding the most important details about what actually happened.",
       "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy's oversight of the nation's nuclear weapons stockpile, yet significant portions of the investigative findings remain withheld from the public.",
       "altHypothesis": "The level of redaction suggests the 'vulnerability' may have been a sophisticated state-sponsored back-door rather than a simple software bug. If the integrity of nuclear stockpile data was compromised, the official narrative of a 'contained incident' is a strategic fabrication."
-    },
-    {
-      "id": "auto-08e96866ef-1",
-      "date": "DEC 18, 2026",
-      "region": "AMERICAS",
-      "location": "ANCHORAGE",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 95,
-      "breakdown": {
-        "deviation": 97,
-        "timing": 80,
-        "multiSource": 94,
-        "opacity": 88
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "The Black Vault / FAA Archive DEC 18, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Alaska Encounter: Radar-Confirmed UAP Shadowed JAL Flight 1628",
-      "plainEnglish": "A Japanese cargo plane was followed by a massive, glowing object over Alaska that was also seen on radar. The pilot described the craft as being many times larger than his own Boeing 747.",
-      "publicRecord": "Archival review of the 1986 JAL Flight 1628 incident confirms that Captain Terauchi and his crew observed two small objects and one massive 'mothership' for over 50 minutes. FAA radar data and military sensor logs from the time corroborate the presence of an unidentified physical craft in restricted airspace.",
-      "altHypothesis": "The simultaneous radar confirmation by both civilian and military controllers eliminates the possibility of mass hallucination or atmospheric reflection. The scale of the craft described suggests technology that bypasses conventional inertia and propulsion, pointing to a non-terrestrial origin that the FAA was ordered to ignore."
-    },
-    {
-      "id": "auto-f566433e53-2",
-      "date": "DEC 18, 2026",
-      "region": "EUROPE",
-      "location": "LONDON",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 92,
-        "multiSource": 85,
-        "opacity": 97
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Declassified UK DEC 18, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Diplomatic Shield: UK Government Intervened to Prevent War Crime Arrests",
-      "plainEnglish": "Newly released secret files show the UK government worked to protect an Israeli general from being arrested in London. They changed the rules to make sure foreign officials couldn't be easily detained for war crimes.",
-      "publicRecord": "Declassified documents reveal that Tony Blair’s government actively maneuvered to shield Israeli officials from arrest warrants issued by British courts. The files detail high-level coordination to prevent legal actions related to alleged war crimes, ensuring diplomatic relations remained undisturbed.",
-      "altHypothesis": "This wasn't just about diplomacy; it was the implementation of a 'legal immunity' framework that allows high-ranking operatives to move globally without fear of prosecution. It suggests a shadow agreement between intelligence agencies to keep certain 'assets' above the reach of international law."
-    },
-    {
-      "id": "auto-dba9ddb5f6-3",
-      "date": "DEC 18, 2026",
-      "region": "EUROPE",
-      "location": "MARSEILLE",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 75,
-        "multiSource": 80,
-        "opacity": 70
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / Loop Quantum Gravity Review DEC 18, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Quantum Geometry: 40 Years of Redefining the Fabric of Space-Time",
-      "plainEnglish": "Scientists are looking back at 40 years of a theory that says space isn't smooth, but actually made of tiny loops. This idea helps explain how the universe began and how gravity works on a tiny scale.",
-      "publicRecord": "Loop Quantum Gravity (LQG) has reached a 40-year milestone in its attempt to merge general relativity with quantum mechanics. The theory proposes that space-time is quantized, consisting of discrete 'loops' rather than a continuous fabric, offering new insights into black hole singularities and the Big Bang.",
-      "altHypothesis": "If space-time is truly made of discrete loops, it implies that reality is essentially digital or 'pixelated.' This provides a mathematical foundation for the simulation hypothesis, suggesting our universe is a structured construct rather than a random physical occurrence."
     }
   ]
 }
