@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 19, 2026 16:27 UTC",
+  "updatedAt": "Dec 19, 2026 20:26 UTC",
   "items": [
+    {
+      "id": "auto-8941e33cd9-0",
+      "date": "DEC 19, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 85,
+        "multiSource": 92,
+        "opacity": 96
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release - DEC 19, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Security Breach: NNSA Redacts Core Findings of SharePoint Exploit",
+      "plainEnglish": "Hackers broke into the computer systems used by the agency that manages America's nuclear weapons. While the government released some papers about it, they hid the most important details about how it happened and what was stolen.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) has released 148 pages of records concerning a July 2025 exploitation of Microsoft SharePoint vulnerabilities. This breach impacted the Department of Energy systems responsible for overseeing the nation's nuclear weapons stockpile. While the documents confirm the incident response, the agency has withheld the specific investigative findings regarding the extent of the data compromise.",
+      "altHypothesis": "The heavy redaction of investigative conclusions suggests that the breach was far more invasive than a simple software bug. If state-level actors gained persistent access to nuclear stewardship data, the true extent of the compromise remains a classified liability that the agency is not yet ready to admit."
+    },
+    {
+      "id": "auto-54d2607d27-1",
+      "date": "DEC 19, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "LONDON",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 88,
+        "multiSource": 82,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Nature Communications - DEC 19, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/cleaner-shipping-fuels.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "The Cooling Paradox: Cleaner Fuel Regulations Accelerate Global Warming",
+      "plainEnglish": "New rules meant to clean up ship pollution accidentally removed a layer of particles that were reflecting sunlight away from Earth. By making the air cleaner, we inadvertently made the planet get hotter much faster.",
+      "publicRecord": "Research indicates that the 2020 International Maritime Organization (IMO) mandate to reduce sulfur in shipping fuel has backfired climatically. While sulfur dioxide emissions dropped by 80%, the loss of reflective sulfate aerosols has significantly reduced the planet's albedo. This shift has led to an unexpected spike in ocean heat absorption and accelerated warming trends.",
+      "altHypothesis": "This discovery proves that industrial pollution was unintentionally masking the true extent of climate instability for decades. The sudden removal of this 'accidental geoengineering' creates a crisis that may be used to justify intentional, high-risk atmospheric manipulation under the guise of an emergency."
+    },
     {
       "id": "auto-816c67937d-0",
       "date": "DEC 19, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "Scientists found a way to keep quantum computers extremely cold so they can talk to each other over long distances. This is a big step toward building a massive, global quantum network.",
       "publicRecord": "Researchers at Chalmers University of Technology have developed a cooling method that allows quantum systems to maintain stability while interconnected. This breakthrough addresses the 'scaling problem,' potentially allowing for thousands of qubits to operate in a unified state.",
       "altHypothesis": "If quantum systems become globally interconnected at these temperatures, we risk creating a 'non-local' processing environment where information could theoretically bypass traditional time-space constraints."
-    },
-    {
-      "id": "auto-b5138a27ae-2",
-      "date": "DEC 18, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "HENAN PROVINCE, CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 85,
-        "multiSource": 82,
-        "opacity": 78
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Science Daily - Dec 18, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The 146,000-Year Ice Age Genius: Prehistoric Tech Leap Uncovered",
-      "plainEnglish": "Archaeologists found advanced stone tools in China that are 146,000 years old, much older and better than they expected for that time. It shows that ancient humans were much smarter and more innovative during the Ice Age than we thought.",
-      "publicRecord": "A study confirms the discovery of sophisticated lithic technology in central China dating back to the late Middle Pleistocene. These tools exhibit complex manufacturing techniques previously thought to have emerged much later in human evolution.",
-      "altHypothesis": "The sudden appearance of 'advanced' tech during a brutal ice age suggests a forgotten civilization or a rapid cognitive leap that standard evolutionary models cannot explain."
-    },
-    {
-      "id": "auto-28e31bd614-3",
-      "date": "DEC 18, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UNITED KINGDOM",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 88,
-        "multiSource": 75,
-        "opacity": 92
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Science Daily - Dec 18, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Gage Manuscript: Secret Preservation of Forbidden Tudor Knowledge",
-      "plainEnglish": "A high-ranking official for King Henry VIII was caught secretly hiding a religious book he was supposed to burn. This shows that even the King's most trusted men were keeping secrets and protecting banned information.",
-      "publicRecord": "New archival research reveals that Sir John Gage, a key figure in the Dissolution of the Monasteries, surreptitiously preserved a Catholic manuscript. The discovery of missing pages indicates a coordinated effort to safeguard intellectual property during a period of state-mandated destruction.",
-      "altHypothesis": "This suggests a high-level shadow network within the Tudor court dedicated to preserving 'dangerous' knowledge from total erasure by the crown."
     }
   ]
 }
