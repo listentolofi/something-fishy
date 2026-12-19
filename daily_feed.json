@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 19, 2026 12:34 UTC",
+  "updatedAt": "Dec 19, 2026 16:27 UTC",
   "items": [
+    {
+      "id": "auto-816c67937d-0",
+      "date": "DEC 19, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE, ALASKA",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 88,
+        "multiSource": 92,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault, DEC 19, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The JAL 1628 Re-Examination: Massive Craft Over Alaska",
+      "plainEnglish": "A Japanese cargo plane was followed by a giant UFO over Alaska in 1986. New analysis of sketches and FAA records shows the object was much larger than a typical aircraft.",
+      "publicRecord": "FAA documentation and crew testimony describe a walnut-shaped craft twice the size of an aircraft carrier. The pilot, Captain Terauchi, provided detailed sketches of the encounter which were suppressed for years.",
+      "altHypothesis": "The radar data and visual confirmation suggest a physical object of impossible scale, yet official reports attempted to dismiss it as ice crystals. The discrepancy between the pilot's detailed drawings and the sanitized FAA summary points to a coordinated cover-up of non-human technology."
+    },
+    {
+      "id": "auto-489005daa0-1",
+      "date": "DEC 19, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UK",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 82,
+        "timing": 90,
+        "multiSource": 85,
+        "opacity": 96
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK, DEC 19, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Blair Shield: Suppressed Files on Diplomatic Immunity",
+      "plainEnglish": "Newly released documents show the UK government went to great lengths to stop an Israeli general from being arrested in London. This reveals how high-level politics can override international law.",
+      "publicRecord": "Declassified files indicate that Tony Blair's administration actively intervened to prevent the arrest of Israeli officials facing war crime allegations. The records detail the legal gymnastics used to ensure 'special mission' status for visiting dignitaries.",
+      "altHypothesis": "The rapid classification of these diplomatic maneuvers suggests a shadow agreement that bypasses standard judicial oversight. This raises the question of whether 'sovereign immunity' is being used as a permanent loophole for state-sponsored actions that would otherwise be illegal."
+    },
+    {
+      "id": "auto-0c6d8d83bb-2",
+      "date": "DEC 19, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "OTTAWA, CANADA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 72,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 70,
+        "multiSource": 88,
+        "opacity": 60
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Science Journal, DEC 19, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/plastic-ban-cut-target.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "The Plastic Paradox: Why Banning Straws Isn't Saving the Oceans",
+      "plainEnglish": "Canada banned some single-use plastics, and while there's less trash on the ground, the overall plastic pollution problem isn't getting better. Scientists are finding that the 'visible' fix doesn't address the hidden, larger sources of waste.",
+      "publicRecord": "A 2026 study confirms that while specific banned items like straws and bags decreased in litter surveys, total plastic volume remains high. Researchers argue that regulatory focus on consumer items ignores the industrial-scale plastic production that continues unabated.",
+      "altHypothesis": "The focus on 'visible' litter serves as a psychological distraction from the massive, unregulated microplastic shedding from industrial processes. By making the public feel responsible for small items, the larger systemic contributors to ecological collapse remain shielded from scrutiny."
+    },
     {
       "id": "auto-8f9a7b29bd-0",
       "date": "DEC 19, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "A high-ranking official for King Henry VIII was caught secretly hiding a religious book he was supposed to burn. This shows that even the King's most trusted men were keeping secrets and protecting banned information.",
       "publicRecord": "New archival research reveals that Sir John Gage, a key figure in the Dissolution of the Monasteries, surreptitiously preserved a Catholic manuscript. The discovery of missing pages indicates a coordinated effort to safeguard intellectual property during a period of state-mandated destruction.",
       "altHypothesis": "This suggests a high-level shadow network within the Tudor court dedicated to preserving 'dangerous' knowledge from total erasure by the crown."
-    },
-    {
-      "id": "auto-477f88f408-4",
-      "date": "DEC 18, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "KING RIVER, TASMANIA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 75,
-        "multiSource": 90,
-        "opacity": 82
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org - Dec 18, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-king-river-in-aust.jpg",
-      "mediaCredit": "Tasmania Environment Protection Authority",
-      "headline": "The Toxic Toll of the Data Age: Critical Mineral Extraction Anomalies",
-      "plainEnglish": "To build our phones and data centers, mining companies are polluting rivers with toxic waste that lasts for over a hundred years. The 'clean' tech future is actually leaving a permanent, poisonous scar on the planet's water.",
-      "publicRecord": "Environmental reports from Tasmania highlight the ongoing acid drainage from the Mount Lyell mine, fueled by the global demand for copper and critical minerals. Millions of tons of toxic tailings have permanently altered the river's chemistry, creating a long-term ecological crisis.",
-      "altHypothesis": "The 'Green Revolution' is masking a massive transfer of environmental debt, where the digital world's expansion is physically dissolving the Earth's primary freshwater systems."
-    },
-    {
-      "id": "auto-70a849d735-5",
-      "date": "DEC 18, 2026",
-      "region": "AMERICAS",
-      "location": "AUSTIN, TEXAS",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 81,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 85,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "University of Texas at Austin - Dec 18, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/strong-hurricanes-are.jpg",
-      "mediaCredit": "University of Texas at Austin",
-      "headline": "Atmospheric Decoupling: The Bizarre New Behavior of Tropical Storms",
-      "plainEnglish": "Big, powerful hurricanes are now dying out faster once they hit land, but smaller, weaker storms are lasting much longer than they used to. The way our atmosphere handles storms is changing in a way scientists didn't expect.",
-      "publicRecord": "A University of Texas at Austin study identifies a divergence in storm decay rates, where intense cyclones lose power rapidly while weaker systems persist. This shift is attributed to changing wind patterns and moisture levels in a warming climate.",
-      "altHypothesis": "The rapid decay of strong storms versus the persistence of weak ones suggests a fundamental shift in atmospheric energy distribution that could be a precursor to a total climate phase shift."
-    },
-    {
-      "id": "auto-2321d163a4-0",
-      "date": "DEC 18, 2026",
-      "region": "AMERICAS",
-      "location": "WASHINGTON D.C.",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 92,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 90,
-        "opacity": 95
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / NNSA DEC 18, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Nuclear Security Breach: NNSA Redacts Key Investigative Findings",
-      "plainEnglish": "Hackers broke into the computer systems of the agency that manages America's nuclear weapons. While the government released some papers about it, they are hiding the most important details about what actually happened.",
-      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy's oversight of the nation's nuclear weapons stockpile, yet significant portions of the investigative findings remain withheld from the public.",
-      "altHypothesis": "The level of redaction suggests the 'vulnerability' may have been a sophisticated state-sponsored back-door rather than a simple software bug. If the integrity of nuclear stockpile data was compromised, the official narrative of a 'contained incident' is a strategic fabrication."
     }
   ]
 }
