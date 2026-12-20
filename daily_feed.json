@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 20, 2026 16:47 UTC",
+  "updatedAt": "Dec 20, 2026 20:43 UTC",
   "items": [
+    {
+      "id": "auto-495d504471-0",
+      "date": "DEC 20, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "LONDON, INTERNATIONAL MARITIME ORGANIZATION",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 94,
+        "multiSource": 62,
+        "opacity": 91
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org / IMO Records DEC 20, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/cargo-ship.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "THE GREAT ANCHOR: IMO STALLS GLOBAL MARITIME CLIMATE ACCORD FOR SECOND TIME",
+      "plainEnglish": "International shipping regulators have delayed new environmental rules for the second time. This keeps old, less transparent standards in place for the world's largest cargo fleets.",
+      "publicRecord": "During the MEPC 85 session in London, the International Maritime Organization failed to finalize a global climate framework. This second postponement prevents the implementation of mandatory emissions reductions and fuel transparency for international shipping.",
+      "altHypothesis": "The persistent failure to regulate suggests a strategic 'blackout' period for maritime operations. This delay likely masks the expansion of unauthorized oceanic geoengineering projects that use commercial shipping lanes as cover for atmospheric aerosol injection."
+    },
     {
       "id": "auto-e787757cfc-0",
       "date": "DEC 20, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "Scientists have found a way to see hidden patterns in light that were previously invisible. This discovery allows them to control how light interacts with matter at a much more precise level.",
       "publicRecord": "Researchers have successfully used quantum light to decode vector beams, revealing complex polarization patterns like swirls and spokes. This breakthrough facilitates tighter light focusing and tailored interactions with atomic structures that standard imaging cannot detect.",
       "altHypothesis": "The ability to reveal 'hidden' geometric patterns in light suggests that our current understanding of the electromagnetic spectrum has been missing an entire layer of structural data used to manipulate physical reality."
-    },
-    {
-      "id": "auto-f57fade1fe-1",
-      "date": "DEC 18, 2026",
-      "region": "AMERICAS",
-      "location": "ROCHESTER, NY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 93,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 85,
-        "multiSource": 78,
-        "opacity": 91
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "University of Rochester / phys.org DEC 18, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg",
-      "mediaCredit": "University of Rochester",
-      "headline": "THE SILICON SYNC: MASSIVE ATOMIC COHERENCE ACHIEVED",
-      "plainEnglish": "Researchers found a way to make thousands of tiny atomic magnets inside a computer chip spin together perfectly using moving electrons. This makes quantum computers much more stable and powerful than before.",
-      "publicRecord": "A new technique for controlling nuclear spins in silicon qubits has been demonstrated, utilizing electron movement to synchronize thousands of atomic magnets. This replaces the need for external magnetic fields, significantly improving the reliability of quantum computing building blocks.",
-      "altHypothesis": "Achieving mass synchronization of atomic spins without external magnetic fields hints at a mechanism for large-scale 'reality tuning' within standard silicon hardware, bypassing traditional physical constraints."
     }
   ]
 }
