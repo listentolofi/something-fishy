@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 20, 2026 20:43 UTC",
+  "updatedAt": "Dec 21, 2026 01:02 UTC",
   "items": [
+    {
+      "id": "auto-905f6abaa6-0",
+      "date": "DEC 21, 2026",
+      "region": "EUROPE",
+      "location": "UNIVERSITY OF ROCHESTER",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 82,
+        "timing": 91,
+        "multiSource": 78,
+        "opacity": 95
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / University of Rochester DEC 21, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-discover-a.jpg",
+      "mediaCredit": "University of Rochester",
+      "headline": "Quantum Synchronization: Mass Nuclear Spin Control Achieved Without External Fields",
+      "plainEnglish": "Scientists found a way to control thousands of tiny atomic magnets inside a computer chip all at once using moving electrons. This allows them to manage quantum computer parts without needing big, clunky external magnets.",
+      "publicRecord": "Researchers at the University of Rochester have demonstrated a novel method for controlling nuclear spins in silicon by utilizing electron-mediated interactions. This approach allows for the simultaneous alignment of thousands of qubits, significantly improving the reliability and scalability of quantum computing architectures.",
+      "altHypothesis": "The ability to induce collective atomic 'spin' across thousands of nuclei without an external force suggests a breakthrough in manipulating non-local coherence. This technology could theoretically be used to 'tune' matter to specific frequencies, potentially bypassing standard physical barriers or encryption."
+    },
+    {
+      "id": "auto-cc22f6db21-1",
+      "date": "DEC 21, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "NORTHERN AUSTRALIA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 84,
+        "multiSource": 88,
+        "opacity": 72
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org / Indigenous Knowledge Partners DEC 21, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-satellites-traditional-knowledge-nature-grocery.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/using-satellites-and-t.jpg",
+      "mediaCredit": "Phys.org / Satellite Imagery",
+      "headline": "Orbital Foraging: AI and Indigenous Lore Map Nature's Hidden Supply Chains",
+      "plainEnglish": "Satellites and ancient local knowledge are being combined with AI to find hidden food and water sources in remote Australian wetlands. This creates a high-tech map of natural resources that were previously impossible to track from the ground.",
+      "publicRecord": "A new initiative in Northern Australia integrates satellite imagery, machine learning, and Indigenous ecological knowledge to map wetland ecosystems. The project aims to identify seasonal resource availability and monitor environmental health in regions that are notoriously difficult to access due to extreme weather.",
+      "altHypothesis": "The sudden push to map 'nature's grocery stores' using high-resolution orbital surveillance suggests a strategic pivot toward identifying non-industrial food sources. This data may be intended for elite survival planning in the event of a total global supply chain collapse."
+    },
+    {
+      "id": "auto-2f30e4e505-2",
+      "date": "DEC 21, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PUERTO RICO TRENCH",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 90,
+        "timing": 87,
+        "multiSource": 93,
+        "opacity": 96
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "SMU / Phys.org DEC 21, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/puerto-rico-trench.jpg",
+      "mediaCredit": "SMU Research Team",
+      "headline": "Seismic Rupture: AI Uncovers Massive Undetected Tectonic Tear Near Puerto Rico",
+      "plainEnglish": "AI tools found thousands of small earthquakes that humans missed near Puerto Rico. The data shows a strange 'hole' deep in the Earth, which might mean a giant piece of the planet's crust is actually tearing apart.",
+      "publicRecord": "A research team led by SMU has utilized machine learning to double the number of detected earthquakes in the seismically active zone north of Puerto Rico. The findings highlight a significant gap in deep-level seismicity, suggesting a structural tear in the subducting tectonic plate beneath the region.",
+      "altHypothesis": "A structural tear in a tectonic plate within the Atlantic's most anomalous zone is a major geological red flag. The 'gap' in seismicity suggests the area is either being hollowed out or is experiencing a form of crustal displacement that traditional geology cannot explain."
+    },
     {
       "id": "auto-495d504471-0",
       "date": "DEC 20, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "In East Asia, extreme heat waves are now being followed by massive floods almost immediately. Disasters that used to happen once every two centuries are now occurring every ten years.",
       "publicRecord": "A new study confirms that compound climate extremes—where heat waves are directly followed by heavy rainfall—have become significantly more frequent in East Asia. The recurrence interval for these events has dropped from 223 years to roughly once a decade.",
       "altHypothesis": "The mathematical acceleration of these cycles suggests the Earth's climate has hit a non-linear tipping point. The rapid synchronization of opposing weather extremes indicates a systemic failure of traditional atmospheric stabilization mechanisms."
-    },
-    {
-      "id": "auto-fbaaabbb09-3",
-      "date": "DEC 19, 2026",
-      "region": "AMERICAS",
-      "location": "ASUNCIÓN, PARAGUAY",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 88,
-        "multiSource": 80,
-        "opacity": 70
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "AFP / Phys.org - DEC 19, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-paraguayan-village.jpg",
-      "mediaCredit": "AFP / Phys.org",
-      "headline": "Total Inundation: El Niño Submerges Entire Paraguayan Settlement",
-      "plainEnglish": "A massive flood has completely swallowed an entire village in Paraguay, forcing tens of thousands of people to flee. The water rose so fast and so high that the town is now almost entirely underwater.",
-      "publicRecord": "AFP journalists report that flooding powered by the El Niño phenomenon has displaced tens of thousands across Paraguay. One village was reported as almost entirely submerged as emergency services struggle to contain the displacement crisis.",
-      "altHypothesis": "The total submergence of an inland village suggests a volume of water displacement that exceeds standard El Niño modeling. The speed of the event points to a radical shift in regional hydrology that local infrastructure was never designed to handle."
-    },
-    {
-      "id": "auto-0c77e508fd-4",
-      "date": "DEC 19, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "BANGOR UNIVERSITY, WALES",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 81,
-        "multiSource": 87,
-        "opacity": 89
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Nature Ecology & Evolution - DEC 19, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/algal-blooms-are-on-th.jpg",
-      "mediaCredit": "Nature Ecology & Evolution / Phys.org",
-      "headline": "Toxic Migration: Harmful Algal Blooms Redrawing Coastal Danger Zones",
-      "plainEnglish": "Poisonous algae are moving into new parts of the ocean where they have never been seen before. This migration is threatening coastlines and seafood in regions that were previously considered safe.",
-      "publicRecord": "A paper published in Nature Ecology & Evolution documents the redistribution of harmful coastal algal blooms (HABs) across the Northern Hemisphere. Researchers warn that climate-driven shifts are pushing these toxic events into new geographic territories.",
-      "altHypothesis": "The migration of these toxins isn't just a response to warming; it represents a fundamental breach of ecological boundaries. The sudden appearance of these blooms in 'virgin' waters suggests a breakdown in the biological barriers that once isolated toxic species."
-    },
-    {
-      "id": "auto-74c8f2b0fe-0",
-      "date": "DEC 18, 2026",
-      "region": "EUROPE",
-      "location": "GLASGOW, SCOTLAND",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 75,
-        "multiSource": 90,
-        "opacity": 94
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Nature Photonics / phys.org DEC 18, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/reading-hidden-polariz.jpg",
-      "mediaCredit": "University of Glasgow / phys.org",
-      "headline": "QUANTUM SIGHT: NEW METHOD EXPOSES INVISIBLE LIGHT VECTORS",
-      "plainEnglish": "Scientists have found a way to see hidden patterns in light that were previously invisible. This discovery allows them to control how light interacts with matter at a much more precise level.",
-      "publicRecord": "Researchers have successfully used quantum light to decode vector beams, revealing complex polarization patterns like swirls and spokes. This breakthrough facilitates tighter light focusing and tailored interactions with atomic structures that standard imaging cannot detect.",
-      "altHypothesis": "The ability to reveal 'hidden' geometric patterns in light suggests that our current understanding of the electromagnetic spectrum has been missing an entire layer of structural data used to manipulate physical reality."
     }
   ]
 }
