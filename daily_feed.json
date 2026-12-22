@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 22, 2026 08:47 UTC",
+  "updatedAt": "Dec 22, 2026 12:45 UTC",
   "items": [
+    {
+      "id": "auto-6670cb9cfb-0",
+      "date": "DEC 22, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "ALBERTA OIL SANDS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 22,
+        "timing": 15,
+        "multiSource": 30,
+        "opacity": 21
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / University of York DEC 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-bacteria-toxic-impact-naphthenic-acids.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/glowing-bacteria-pick.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "BIOLUMINESCENT SENTINELS: BACTERIA REVEAL HIDDEN TOXICITY IN WASTEWATER",
+      "plainEnglish": "Scientists have found a way to use glowing bacteria to spot invisible poisons in industrial water. If the water is toxic, the bacteria's light changes, acting like a living alarm system.",
+      "publicRecord": "A new study details the use of light-producing bacteria to detect naphthenic acids in oil sands wastewater. By monitoring how these contaminants damage bacterial cell membranes, researchers can quantify toxicity levels that traditional sensors might miss.",
+      "altHypothesis": "The deployment of living biosensors suggests that traditional chemical testing is failing to capture the full scope of environmental degradation. This shift to 'biological reporting' could allow for the reclassification of toxicity standards based on organism resilience rather than absolute chemical presence."
+    },
+    {
+      "id": "auto-33cdca2638-1",
+      "date": "DEC 22, 2026",
+      "region": "EUROPE",
+      "location": "LONDON",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 12,
+        "timing": 24,
+        "multiSource": 20,
+        "opacity": 20
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org / University of York DEC 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/traffic-pollution-1.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "ATMOSPHERIC ANOMALY: UK CITIES REPORT 50% DROP IN TRAFFIC POLLUTION",
+      "plainEnglish": "Air pollution from cars in major UK cities has dropped by half over the last ten years. This massive improvement is happening faster than most environmental models predicted.",
+      "publicRecord": "Research indicates that nitrogen dioxide (NO2) levels in UK and Western European cities have been declining by 5% annually since 2015. The study attributes this success to the implementation of Clean Air Zones and the rapid adoption of low-emission vehicle technology.",
+      "altHypothesis": "The uniformity of this decline across diverse urban environments suggests a potential 'data smoothing' effect in centralized reporting. If the air is truly clearing this rapidly, it undermines the necessity for increasingly restrictive urban movement policies currently being implemented."
+    },
     {
       "id": "auto-c481a2e0c9-0",
       "date": "DEC 22, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "Scientists found ancient marine worms with DNA that hasn't changed much in half a billion years. This discovery is forcing experts to rethink how all animals, including humans, actually evolved.",
       "publicRecord": "Research into Priapulida, or 'penis worms,' has uncovered remarkably preserved genomes dating back to the Cambrian explosion. The study challenges the standard model of evolutionary innovation by showing that complex genetic structures were present much earlier than anticipated.",
       "altHypothesis": "The stasis of this genetic code suggests a pre-programmed biological blueprint rather than a series of random mutations. If these organisms haven't changed in 500 million years, the evolutionary engine we've been taught might be missing a fundamental gear."
-    },
-    {
-      "id": "auto-b1a56eafc7-3",
-      "date": "DEC 21, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "ANTARCTIC ICE SHELVES",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 79,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 82,
-        "multiSource": 75,
-        "opacity": 88
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org, Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-salty-depths-ice-shelves-bit.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-salty-depths-of-ic.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "The Saline Slide: Why Antarctica is Moving Faster Than Predicted",
-      "plainEnglish": "Salt trapped deep inside Antarctic ice makes it softer and more slippery than we thought. This means the massive ice sheets are sliding into the ocean much faster than our current models predicted.",
-      "publicRecord": "New research indicates that the deformation of ice shelves, known as 'creep,' is significantly influenced by salt concentrations at depth. This salinity reduces the viscosity of the ice, leading to accelerated movement toward the Southern Ocean.",
-      "altHypothesis": "Current climate models are failing because they treat ice as a uniform solid rather than a chemically reactive mass. The missing speed in our calculations suggests we are vastly underestimating the timeline for global sea-level shifts."
-    },
-    {
-      "id": "auto-b3a3a1a396-4",
-      "date": "DEC 21, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "SOUTHERN OCEAN",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 75,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 70,
-        "multiSource": 85,
-        "opacity": 80
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Phys.org, Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-antarctic-sea-ice-loss-reshapes.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/embargoed-antarctic-se.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Ecosystem Collapse: The Great Southern Krill Migration",
-      "plainEnglish": "As Antarctic sea ice disappears, the tiny shrimp-like krill that feed the world's oceans are moving. This is causing a massive shift in where fishing boats go and how the entire ocean food chain works.",
-      "publicRecord": "Observations of Antarctic sea ice loss show a direct correlation with the redistribution of krill populations. This shift is forcing the global krill fishery to move further south, impacting the nutrient cycle that supports marine life worldwide.",
-      "altHypothesis": "The industrial-scale harvesting of krill in these new, sensitive zones may be accelerating the collapse of the Southern Ocean's carbon-sink capacity. We are witnessing a resource grab in a dying ecosystem that could trigger a global nutrient famine."
     }
   ]
 }
