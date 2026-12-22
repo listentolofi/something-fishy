@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 22, 2026 04:43 UTC",
+  "updatedAt": "Dec 22, 2026 08:47 UTC",
   "items": [
+    {
+      "id": "auto-c481a2e0c9-0",
+      "date": "DEC 22, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GEORGE W. BUSH PRESIDENTIAL LIBRARY",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 45,
+        "timing": 90,
+        "multiSource": 75,
+        "opacity": 95
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / Bush Library Archive, Dec 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&utm_medium=rss&utm_campaign=bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Bush Library Releases UAP Files Amidst Decade-Long FOIA Backlog",
+      "plainEnglish": "The former President's library finally shared documents about UFOs and Area 51. However, many other related requests are being delayed for another 12 years.",
+      "publicRecord": "The George W. Bush Presidential Library released records concerning unidentified anomalous phenomena, including National Security Council materials and Roswell inquiries. These documents cover White House correspondence and reports of unidentified objects during the administration.",
+      "altHypothesis": "The release of low-level correspondence while slapping a 12-year delay on critical files suggests a strategic slow-roll of disclosure. Specific NSC records remain deemed too sensitive for public viewing until the late 2030s."
+    },
+    {
+      "id": "auto-1fdb177b31-1",
+      "date": "DEC 22, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "NATIONAL NUCLEAR SECURITY ADMINISTRATION",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 60,
+        "timing": 85,
+        "multiSource": 80,
+        "opacity": 98
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NNSA FOIA Release, Dec 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Weapons Agency Withholds Key Details of Massive Data Breach",
+      "plainEnglish": "The agency that guards America's nuclear weapons admitted their computer systems were hacked through a software flaw. They released 148 pages about it but blacked out the most important parts of the investigation.",
+      "publicRecord": "The NNSA released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy and agencies responsible for the U.S. nuclear weapons stockpile.",
+      "altHypothesis": "By withholding the key investigative findings, the NNSA obscures whether the breach was a simple software exploit or a state-sponsored exfiltration of nuclear secrets. The redacted sections likely contain the true extent of the data loss."
+    },
+    {
+      "id": "auto-26784f9f9a-2",
+      "date": "DEC 22, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE, ALASKA",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 95,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 70,
+        "multiSource": 90,
+        "opacity": 85
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault / FAA Case Files, Dec 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Re-Examining the Giant Walnut: The JAL 1628 Alaskan Encounter",
+      "plainEnglish": "A Japanese cargo pilot reported being followed by a massive, walnut-shaped object over Alaska in 1986. New visual interpretations of his sketches and FAA logs bring this classic case back into the spotlight.",
+      "publicRecord": "Case files for Japan Air Lines Flight 1628 detail a 1986 encounter where Captain Terauchi and his crew observed two small objects and one massive craft. FAA documentation and radar data from the time support the crew's testimony of an anomalous aerial presence.",
+      "altHypothesis": "Despite radar confirmation and multiple witnesses, the official explanation remains inconclusive. The sheer scale of the craft described—twice the size of an aircraft carrier—points to a technology that remains unacknowledged in any public aerospace inventory."
+    },
+    {
+      "id": "auto-8cfeb8af35-3",
+      "date": "DEC 22, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WORLD METEOROLOGICAL ORGANIZATION",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 74,
+      "breakdown": {
+        "deviation": 80,
+        "timing": 95,
+        "multiSource": 90,
+        "opacity": 40
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Science X, Dec 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/el-nino-raises-ocean-t.jpg",
+      "mediaCredit": "Science X / Phys.org",
+      "headline": "Record-Breaking El Niño Triggers Global Climate Emergencies",
+      "plainEnglish": "Extreme weather is hitting countries all over the world, from floods in Ecuador to droughts in Fiji. Scientists say this specific El Niño cycle is breaking historical records for intensity.",
+      "publicRecord": "Recent reports indicate deadly flooding in Ecuador and Tanzania, alongside drought emergencies in Fiji, linked to the current El Niño cycle. This phenomenon is being monitored for its unprecedented impact on ocean temperatures and global weather patterns.",
+      "altHypothesis": "The record-breaking intensity and simultaneous global failures suggest a shift in planetary equilibrium. The rapid acceleration of these anomalies may indicate a deeper geophysical transition that standard climate models are struggling to predict."
+    },
     {
       "id": "auto-c590330ba4-0",
       "date": "DEC 22, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "As Antarctic sea ice disappears, the tiny shrimp-like krill that feed the world's oceans are moving. This is causing a massive shift in where fishing boats go and how the entire ocean food chain works.",
       "publicRecord": "Observations of Antarctic sea ice loss show a direct correlation with the redistribution of krill populations. This shift is forcing the global krill fishery to move further south, impacting the nutrient cycle that supports marine life worldwide.",
       "altHypothesis": "The industrial-scale harvesting of krill in these new, sensitive zones may be accelerating the collapse of the Southern Ocean's carbon-sink capacity. We are witnessing a resource grab in a dying ecosystem that could trigger a global nutrient famine."
-    },
-    {
-      "id": "auto-54c164f7d9-5",
-      "date": "DEC 21, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "KUMASI, GHANA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 71,
-      "breakdown": {
-        "deviation": 65,
-        "timing": 80,
-        "multiSource": 70,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "University of Göttingen, Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-city-kumasi-urban-maize-fields.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/trash-to-treasure-2.jpg",
-      "mediaCredit": "University of Göttingen",
-      "headline": "The Phosphorus Paradox: Urban Waste as Unintentional Fertilizer",
-      "plainEnglish": "Farmers in a West African city found their corn fields are incredibly rich in nutrients, even without buying fertilizer. It turns out the city's own trash and waste are naturally feeding the soil in ways scientists didn't expect.",
-      "publicRecord": "A study in Kumasi, Ghana, found that urban maize fields contain more than double the phosphorus of rural fields. This enrichment is attributed to the unintentional integration of city waste into the topsoil, creating highly productive anthropogenic farming zones.",
-      "altHypothesis": "This accidental fertility highlights how modern industrial agriculture ignores natural nutrient recycling loops. The fact that city waste outperforms commercial fertilizer suggests our current global food system is built on a fundamental misunderstanding of soil health."
-    },
-    {
-      "id": "auto-e9e19f9481-0",
-      "date": "DEC 21, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON D.C.",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 45,
-        "timing": 60,
-        "multiSource": 30,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / University Research Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-high-yield-feedstock-crops-domestic.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/turning-high-yield-fee.jpg",
-      "mediaCredit": "Phys.org / B-CDN Network",
-      "headline": "The Green Refinery: Crops Re-Engineered as Living Oil Wells",
-      "plainEnglish": "Scientists have figured out how to make plants grow industrial fuel inside their leaves instead of just seeds. This means we could grow oil in a field like corn rather than drilling for it.",
-      "publicRecord": "Researchers have successfully engineered high-biomass feedstock crops to synthesize energy-dense vegetable oils directly in vegetative tissues. This breakthrough aims to meet rising U.S. demand for aviation and maritime fuels without relying on traditional oilseeds.",
-      "altHypothesis": "This biological pivot suggests a move toward 'patented nature' where energy production is tied to proprietary genetic sequences. The ability to grow fuel in any field complicates international energy sanctions and resource control."
-    },
-    {
-      "id": "auto-49d7abad44-1",
-      "date": "DEC 21, 2026",
-      "region": "AMERICAS",
-      "location": "CINCINNATI",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 55,
-        "timing": 40,
-        "multiSource": 65,
-        "opacity": 80
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "University of Cincinnati / Journal of Environmental Science Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-dna-track-contamination-leaky-septic.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/dna-could-help-track-w-1.jpg",
-      "mediaCredit": "University of Cincinnati / Phys.org",
-      "headline": "Mitochondrial Surveillance: DNA Tags in the Public Water Supply",
-      "plainEnglish": "Researchers are now using DNA testing to find exactly where sewage is leaking into drinking water. It allows them to trace waste back to specific types of sources using genetic markers.",
-      "publicRecord": "A study from the University of Cincinnati demonstrates the use of mitochondrial DNA testing to identify contamination from leaky septic systems. The method provides a high-resolution map of biological pollutants in local aquifers.",
-      "altHypothesis": "While framed as environmental protection, this technology perfects the ability to track individual biological signatures through public infrastructure. It creates a framework for monitoring population health and movement via the 'genetic exhaust' found in wastewater."
-    },
-    {
-      "id": "auto-0a8e2a1346-2",
-      "date": "DEC 21, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "SUMATRA AND JAVA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 90,
-        "multiSource": 50,
-        "opacity": 60
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Indonesian Disaster Management Agency / Phys.org Dec 21, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-indonesia-seeds-clouds-limit-landslides.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/heavy-downpours-floode.jpg",
-      "mediaCredit": "Indonesian Officials / Phys.org",
-      "headline": "Atmospheric Redirection: Indonesia's Massive Cloud Seeding Operation",
-      "plainEnglish": "Planes are flying over Indonesia to force rain to fall over the ocean instead of on land to prevent flooding. They are essentially moving the weather to keep the islands dry.",
-      "publicRecord": "Indonesian officials have deployed aircraft over Sumatra and Java to conduct cloud seeding operations. The goal is to divert heavy rainfall away from flood-prone residential areas and toward the sea following multiple fatalities and property damage.",
-      "altHypothesis": "The normalization of 'moving' weather systems across international borders bypasses natural ecological cycles. This large-scale intervention raises questions about who owns the rain and the long-term consequences of diverting moisture from its natural path."
     }
   ]
 }
