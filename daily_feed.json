@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 22, 2026 12:45 UTC",
+  "updatedAt": "Dec 22, 2026 16:41 UTC",
   "items": [
+    {
+      "id": "auto-6a055ba53f-0",
+      "date": "DEC 22, 2026",
+      "region": "EUROPE",
+      "location": "SANTORINI CALDERA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 95,
+        "multiSource": 84,
+        "opacity": 90
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Geophysical Research Archive / Phys.org DEC 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-seismic-story-thousands-earthquakes-shook.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-seismic-story-behi.jpg",
+      "mediaCredit": "Phys.org / Seismic Research Group",
+      "headline": "THE SANTORINI SILENCE: DECLASSIFYING THE 2025 SEISMIC SWARM",
+      "plainEnglish": "Thousands of small earthquakes hit a Greek island in early 2025, forcing everyone to leave. Scientists are just now releasing the full data on why the ground wouldn't stop shaking for three months.",
+      "publicRecord": "A retrospective analysis confirms that between January and March 2025, Santorini experienced a massive seismic swarm. The intensity of these quakes led to a national state of emergency and the total evacuation of residents and tourists from the volcanic island.",
+      "altHypothesis": "The sheer volume of micro-quakes suggests a massive subterranean displacement that official reports attribute to standard volcanic activity, yet the evacuation scale hints at a predicted structural collapse that was never publicly disclosed."
+    },
+    {
+      "id": "auto-61f48d7dec-1",
+      "date": "DEC 22, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "PACIFIC DISASTER CENTER",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 80,
+        "multiSource": 85,
+        "opacity": 75
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Robotics & Autonomous Systems Journal DEC 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-simulations-drones-typhoons.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/simulations-identify-h.jpg",
+      "mediaCredit": "Phys.org / UAV Simulation Lab",
+      "headline": "SWARM PROTOCOLS: AUTONOMOUS DRONES IN EXTREME WEATHER",
+      "plainEnglish": "New computer models show how fleets of drones can fly into the middle of massive typhoons to deliver supplies. This technology allows machines to operate in conditions that are too dangerous for human pilots.",
+      "publicRecord": "Simulations have successfully identified how unmanned aerial vehicles (UAVs) can be deployed during peak typhoon conditions to conduct damage surveys and deliver emergency medication. The research focuses on maintaining flight stability in high-velocity wind environments.",
+      "altHypothesis": "While framed as a rescue tool, the integration of autonomous swarms into 'unflyable' conditions marks the deployment of a weather-hardened surveillance infrastructure that functions without human oversight during total communication blackouts."
+    },
+    {
+      "id": "auto-0a8036192c-2",
+      "date": "DEC 22, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GENEVA WMO HEADQUARTERS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 96,
+        "timing": 91,
+        "multiSource": 93,
+        "opacity": 88
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "United Nations Weather & Climate Agency DEC 22, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/damage-caused-by-flood.jpg",
+      "mediaCredit": "Phys.org / UN Climate Agency",
+      "headline": "THE PERMANENT PEAK: UN WARNS OF 'VERY STRONG' THERMAL ANOMALY",
+      "plainEnglish": "The UN says the current El Niño weather pattern is going to be incredibly powerful and last much longer than usual. This means record-breaking heat and floods are expected to continue well into next year without a break.",
+      "publicRecord": "The United Nations' weather and climate agency issued a formal warning that El Niño will peak in January 2027 and remain 'very strong' for the following three months. This sustained intensity is expected to cause significant global weather disruptions.",
+      "altHypothesis": "The unprecedented duration and strength of this cycle suggest the climate has hit a 'no-return' feedback loop, or that oceanic thermal signatures are being influenced by non-natural atmospheric heating experiments that the UN is failing to acknowledge."
+    },
     {
       "id": "auto-6670cb9cfb-0",
       "date": "DEC 22, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "Cutting down trees in the Amazon causes more rain in small spots but dries out the rest of the continent.",
       "publicRecord": "Research indicates that Amazonian deforestation creates localized rainfall increases while simultaneously reducing precipitation across larger regional scales. The study details how the loss of trees disrupts the biotic pump that moves water through the atmosphere.",
       "altHypothesis": "The paradoxical increase in local rain following forest loss suggests the atmosphere is attempting a desperate rebalancing act. If the regional water cycle collapses, it could trigger a permanent shift in global air circulation that no current technology can reverse."
-    },
-    {
-      "id": "auto-2708eccb1f-0",
-      "date": "DEC 21, 2026",
-      "region": "AMERICAS",
-      "location": "CHICAGO O’HARE INTERNATIONAL AIRPORT",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 90,
-        "multiSource": 80,
-        "opacity": 95
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault, Dec 21, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The O'Hare Hole-Punch: Unmasking the 2006 Gate C17 Incident",
-      "plainEnglish": "Pilots and airport staff saw a metallic disc hover over a terminal before shooting through the clouds, leaving a perfect blue hole. The government tried to ignore it, but the records show they were watching closely.",
-      "publicRecord": "On November 7, 2006, multiple United Airlines employees reported a saucer-shaped craft over O'Hare. The FAA initially claimed it was a weather phenomenon despite eyewitness accounts of a physical object punching a hole in the cloud deck.",
-      "altHypothesis": "The rapid closure of the investigation suggests a coordinated effort to suppress radar data that likely tracked the object's impossible acceleration. This wasn't just a sighting; it was a breach of restricted airspace that the FAA was ordered to ignore."
-    },
-    {
-      "id": "auto-3690c63599-1",
-      "date": "DEC 21, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UNITED KINGDOM",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 85,
-        "multiSource": 92,
-        "opacity": 90
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "Declassified UK, Dec 21, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/mi5-vetting-of-bbc-was-excessive-official-admitted/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The BBC's Secret Gatekeepers: MI5's Cold War Media Purge",
-      "plainEnglish": "British spies spent years secretly checking the backgrounds of thousands of BBC employees to make sure they weren't too 'left-wing.' Official records now admit this spying was way more intense than it needed to be.",
-      "publicRecord": "Newly declassified files reveal that MI5 conducted extensive vetting of BBC staff during the Cold War, targeting those with perceived radical sympathies. Intelligence officials have now admitted that the scale of this surveillance was excessive and overreached its security mandate.",
-      "altHypothesis": "This wasn't just about security; it was about shaping the national narrative by filtering who was allowed to report the news. The admission of excessive vetting masks the reality of a state-controlled media apparatus operating under the guise of public broadcasting."
-    },
-    {
-      "id": "auto-9ec8ee31b7-2",
-      "date": "DEC 21, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "UNIVERSITY OF EXETER",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 75,
-        "multiSource": 80,
-        "opacity": 70
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily, Dec 17, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Genetic Time Capsules: The 540-Million-Year-Old Blueprint",
-      "plainEnglish": "Scientists found ancient marine worms with DNA that hasn't changed much in half a billion years. This discovery is forcing experts to rethink how all animals, including humans, actually evolved.",
-      "publicRecord": "Research into Priapulida, or 'penis worms,' has uncovered remarkably preserved genomes dating back to the Cambrian explosion. The study challenges the standard model of evolutionary innovation by showing that complex genetic structures were present much earlier than anticipated.",
-      "altHypothesis": "The stasis of this genetic code suggests a pre-programmed biological blueprint rather than a series of random mutations. If these organisms haven't changed in 500 million years, the evolutionary engine we've been taught might be missing a fundamental gear."
     }
   ]
 }
