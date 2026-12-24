@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 24, 2026 04:45 UTC",
+  "updatedAt": "Dec 24, 2026 08:49 UTC",
   "items": [
+    {
+      "id": "auto-47b0bcda9c-0",
+      "date": "DEC 24, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "CENTRAL CHINA EXCAVATION SITE",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 85,
+        "multiSource": 78,
+        "opacity": 80
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / Archaeological Journal Dec 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "ICE AGE INNOVATION: 146,000-YEAR-OLD CHINESE ARTIFACTS SHATTER HUMAN EVOLUTION TIMELINE",
+      "plainEnglish": "Researchers found very advanced stone tools in China that are nearly 150,000 years old. This means ancient people were much smarter and more creative during the Ice Age than we previously thought.",
+      "publicRecord": "A new study reveals sophisticated tool-making techniques in central China dating back to 146,000 years ago. These findings suggest that early humans developed high-level technology to survive extreme environmental stress during a brutal ice age. The discovery challenges the traditional view that such innovation only occurred much later in human history.",
+      "altHypothesis": "The sudden appearance of complex engineering 146 millennia ago suggests a 'technological peak' that doesn't fit the slow, linear crawl of evolution. This discovery hints at a forgotten era of high-intelligence survival that modern records have completely failed to account for."
+    },
     {
       "id": "auto-e976cfb5fc-0",
       "date": "DEC 24, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "In 1957, multiple drivers in Texas reported their car engines and lights died simultaneously as a glowing object passed by. This case remains one of the most famous examples of a UFO physically affecting human technology.",
       "publicRecord": "The Black Vault has released a comprehensive review of the 1957 Levelland UFO encounters, including Project Blue Book's official investigation files. The records document multiple independent witnesses describing a 200-foot-long egg-shaped craft that caused widespread electrical failures across the region.",
       "altHypothesis": "The official 'ball lightning' explanation fails to account for the synchronized engine failures across multiple vehicle types. This suggests a directed electromagnetic pulse capability that predates known human EMP technology by decades."
-    },
-    {
-      "id": "auto-b386e72160-1",
-      "date": "DEC 23, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UK",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 80,
-        "multiSource": 85,
-        "opacity": 95
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK DEC 23, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/when-tony-blair-resisted-an-arms-embargo-on-israel/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Downing Street Blockade: Declassified Resistance to Arms Embargoes",
-      "plainEnglish": "Newly surfaced records show that former UK Prime Minister Tony Blair strongly fought against stopping weapons sales to Israel during his time in office. This happened even when other officials were pushing for a ban due to conflict concerns.",
-      "publicRecord": "Archival documents reveal that Tony Blair was 'adamantly opposed' to blocking arms exports to Israel during his premiership. The report highlights the internal friction within the UK government regarding military support and diplomatic pressure in the Middle East.",
-      "altHypothesis": "The intensity of Blair's opposition suggests commitments that went beyond standard bilateral trade. It points to a deep-state alignment where military industrial exports were prioritized over the advice of peace-keeping boards and human rights observers."
     }
   ]
 }
