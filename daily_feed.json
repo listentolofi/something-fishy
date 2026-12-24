@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 24, 2026 16:40 UTC",
+  "updatedAt": "Dec 24, 2026 20:31 UTC",
   "items": [
+    {
+      "id": "auto-30f0911297-0",
+      "date": "DEC 24, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 45,
+        "timing": 92,
+        "multiSource": 78,
+        "opacity": 96
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault DEC 24, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Nuclear Stockpile Oversight Compromised in SharePoint Exploitation",
+      "plainEnglish": "Hackers broke into the computer systems used by the agency that manages America's nuclear weapons. The government released some documents about it but blacked out the most important details about what was actually stolen.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages detailing a July 2025 breach involving Microsoft SharePoint vulnerabilities. The records confirm that the Department of Energy's nuclear weapons oversight branch was directly impacted by the exploitation.",
+      "altHypothesis": "The heavy redactions in the 'investigative findings' section suggest that the breach was not a simple software exploit, but a successful exfiltration of sensitive nuclear logistics by a sophisticated state actor."
+    },
+    {
+      "id": "auto-fe202ce20c-1",
+      "date": "DEC 24, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 80,
+        "multiSource": 89,
+        "opacity": 75
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault DEC 24, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Radar Logs Confirm Massive Craft Pursuit of JAL Flight 1628",
+      "plainEnglish": "A cargo plane over Alaska was followed by a giant UFO that was twice the size of an aircraft carrier. New analysis of the pilot's sketches and radar data shows the object moved in ways no human plane can.",
+      "publicRecord": "Archival review of the 1986 Alaska encounter includes Captain Terauchi’s original sketches and FAA documentation. The logs detail a multi-minute encounter where both military and civilian radar tracked an unidentified object shadowing a Boeing 747.",
+      "altHypothesis": "Despite the FAA's official dismissal of the event as a radar glitch, the synchronized visual confirmation from the entire crew and the specific heat signatures recorded suggest a physical craft using advanced propulsion."
+    },
+    {
+      "id": "auto-ab93029a94-2",
+      "date": "DEC 24, 2026",
+      "region": "EUROPE",
+      "location": "LONDON",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 40,
+        "timing": 85,
+        "multiSource": 91,
+        "opacity": 82
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK DEC 24, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Intelligence Dossier: The Unseen Operations of the UK in 2026",
+      "plainEnglish": "An investigative group has compiled a list of the most secretive government activities they uncovered this year. These stories reveal how the UK is secretly involved in foreign conflicts and surveillance that the public isn't told about.",
+      "publicRecord": "Declassified UK released a retrospective of their 2026 investigative findings, focusing on British intelligence operations and foreign policy. The report synthesizes multiple FOIA-driven stories regarding military secrets and undisclosed diplomatic maneuvers.",
+      "altHypothesis": "The recurring theme of 'wild rides' in the summary masks a deeper pattern of the UK bypassing parliamentary oversight to conduct joint operations with private military contractors in contested regions."
+    },
+    {
+      "id": "auto-e0bcfcabd5-3",
+      "date": "DEC 24, 2026",
+      "region": "ASIA-PACIFIC",
+      "location": "SHIZUOKA UNIVERSITY",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 83,
+      "breakdown": {
+        "deviation": 90,
+        "timing": 72,
+        "multiSource": 68,
+        "opacity": 45
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org DEC 24, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
+      "mediaCredit": "Hirofumi Yanagisawa / Shizuoka University",
+      "headline": "Quantum Steering: Light Frequency Alone Redirects Electrons",
+      "plainEnglish": "Scientists discovered they can change the direction an electron moves just by changing the color of a laser beam. They don't have to move the laser at all; the light's color acts like a steering wheel for the tiny particles.",
+      "publicRecord": "Researchers at Shizuoka University and the RIKEN Center for Quantum Computing demonstrated that electron emission from a single molecule can be controlled by laser wavelength. The team successfully redirected electrons without physically shifting the laser beam's focus.",
+      "altHypothesis": "This discovery suggests that the fundamental trajectory of matter can be manipulated through frequency alone, potentially allowing for the 'reprogramming' of molecular structures using specific light spectra."
+    },
     {
       "id": "auto-c4fad6ade1-0",
       "date": "DEC 24, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "The George W. Bush Library just released files about UFOs and Area 51. However, many other related files are being held back for another 12 years.",
       "publicRecord": "The library released correspondence and reports involving unidentified objects and National Security Council materials. These documents include inquiries into Roswell and congressional investigations into UAPs.",
       "altHypothesis": "The selective release of minor memos while slapping a 12-year extension on 'sensitive' files suggests a strategic slow-roll of the most incriminating evidence."
-    },
-    {
-      "id": "auto-a3af975219-1",
-      "date": "DEC 23, 2026",
-      "region": "EUROPE",
-      "location": "EUROPEAN NANOTECHNOLOGY CENTRE",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 75,
-        "multiSource": 88,
-        "opacity": 81
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org DEC 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-quantum-light-sys.jpg",
-      "mediaCredit": "Phys.org / B-CDN",
-      "headline": "THE INVISIBLE MADE VISIBLE: QUANTUM CHIP DECODES HIDDEN LIGHT PHASES",
-      "plainEnglish": "Scientists built a tiny chip that can see parts of light that are normally invisible to the human eye. This allows us to see through transparent objects like they are solid.",
-      "publicRecord": "Physicists have developed a microscopic quantum device capable of converting phase information in light into visible images. This system is small enough to be integrated onto a standard silicon chip, replacing bulky optical components.",
-      "altHypothesis": "If we can now 'see' the invisible phase-shifts of light on a chip, we are one step closer to detecting cloaked objects or entities operating just outside our visual spectrum."
-    },
-    {
-      "id": "auto-834b0ccd15-2",
-      "date": "DEC 23, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "BRISBANE, AUSTRALIA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 84,
-        "multiSource": 79,
-        "opacity": 85
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Griffith University / Phys.org DEC 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/detector-that-misses-a.jpg",
-      "mediaCredit": "Griffith University / Phys.org",
-      "headline": "EINSTEIN'S NIGHTMARE CONFIRMED: CHEAT-PROOF TEST PROVES 'SPOOKY ACTION'",
-      "plainEnglish": "Researchers proved that particles can influence each other instantly across long distances, even when the equipment isn't perfect. This confirms that the universe doesn't follow normal rules of distance.",
-      "publicRecord": "Griffith University physicists successfully conducted the simplest cheat-proof test of quantum steering. By closing a loophole that existed since 2012, they demonstrated 'spooky action at a distance' using detectors that miss nearly half their photons.",
-      "altHypothesis": "Proving non-local influence with 'leaky' detectors implies that the fabric of reality is even more interconnected than previously feared, suggesting physical distance is an illusion."
-    },
-    {
-      "id": "auto-32d49207b9-3",
-      "date": "DEC 23, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "BEIJING, CHINA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 78,
-        "multiSource": 91,
-        "opacity": 74
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Institute of Geology and Geophysics CAS DEC 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-oceans-left-earth-mantle.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-study-traces-how-v.jpg",
-      "mediaCredit": "IGGCAS / Phys.org",
-      "headline": "THE GHOST OCEANS: ANCIENT SEAS DISCOVERED BURIED IN EARTH'S MANTLE",
-      "plainEnglish": "Scientists found evidence that ancient, long-lost oceans are actually stuck deep inside the Earth's middle layer. These 'ghost' oceans are still affecting how volcanoes and minerals form today.",
-      "publicRecord": "Researchers at the Chinese Academy of Sciences have traced how the vanished Tethys oceans left chemical signatures in the Earth's mantle. This review shows these ancient waters dictate modern magma production and mineral deposits.",
-      "altHypothesis": "The discovery that 'vanished' surface features remain active in the mantle suggests the Earth's interior is a graveyard of previous planetary cycles still driving current geological shifts."
-    },
-    {
-      "id": "auto-3231ac952a-4",
-      "date": "DEC 23, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PACIFIC COAST, USA",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 96,
-        "multiSource": 84,
-        "opacity": 70
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org / NOAA DEC 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-tides-dec-pacific-coast.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2025/california-coast.jpg",
-      "mediaCredit": "Phys.org / B-CDN",
-      "headline": "GRAVITATIONAL ANOMALY: NEAR-RECORD 'KING TIDES' BATTER PACIFIC SHORELINE",
-      "plainEnglish": "Massive tides are hitting the West Coast because the sun, moon, and Earth are aligning perfectly. These are some of the highest water levels ever recorded for this time of year.",
-      "publicRecord": "Near-record tides are predicted for the U.S. Pacific Coast through December 26, 2026. These 'king tides' result from a specific alignment of celestial bodies and follow a series of high-wave events in November.",
-      "altHypothesis": "While officially attributed to celestial alignment, the sheer frequency and intensity of these 'near-record' events point to a deeper destabilization of planetary gravitational resonance."
     }
   ]
 }
