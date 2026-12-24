@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 24, 2026 00:42 UTC",
+  "updatedAt": "Dec 24, 2026 04:45 UTC",
   "items": [
+    {
+      "id": "auto-e976cfb5fc-0",
+      "date": "DEC 24, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PENTAGON, WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 90,
+        "multiSource": 78,
+        "opacity": 95
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / US Air Force Archive DEC 24, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Lost Audio of 1952 Pentagon UFO Briefing Resurfaces",
+      "plainEnglish": "Newly found recordings from 1952 show how the military tried to explain away mysterious objects seen flying over the White House. It captures the exact moment officials scrambled to calm a panicked public.",
+      "publicRecord": "The Black Vault has released restored audio from the July 29, 1952, press conference following the 'Washington Flap.' Major General John Samford addresses radar anomalies and visual sightings reported by commercial pilots and military personnel over two consecutive weekends.",
+      "altHypothesis": "While the official line blamed 'temperature inversions,' the audio reveals a level of internal confusion that contradicts the confident public narrative. The timing of this release suggests certain segments of the original tape were previously withheld to mask the military's inability to intercept the craft."
+    },
+    {
+      "id": "auto-c0692cd752-1",
+      "date": "DEC 24, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UNITED KINGDOM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 84,
+        "multiSource": 91,
+        "opacity": 89
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK DEC 24, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "UK Government Interference in War Crime Arrests Exposed",
+      "plainEnglish": "Secret files show that British leaders stepped in to stop a high-ranking foreign general from being arrested in London. They changed the rules behind the scenes to protect their political allies from facing a judge.",
+      "publicRecord": "Declassified documents from the Tony Blair era detail diplomatic maneuvers to grant 'special mission' immunity to Israeli officials. The files track the legal gymnastics used to bypass universal jurisdiction laws and prevent the Metropolitan Police from executing arrest warrants for alleged war crimes.",
+      "altHypothesis": "This isn't just diplomacy; it's a blueprint for how powerful nations bypass international law to protect a shadow network of military leaders. The records imply a quid-pro-quo arrangement where legal immunity was traded for intelligence cooperation, effectively placing certain individuals above the law."
+    },
     {
       "id": "auto-7be284c8df-0",
       "date": "DEC 24, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "Newly surfaced records show that former UK Prime Minister Tony Blair strongly fought against stopping weapons sales to Israel during his time in office. This happened even when other officials were pushing for a ban due to conflict concerns.",
       "publicRecord": "Archival documents reveal that Tony Blair was 'adamantly opposed' to blocking arms exports to Israel during his premiership. The report highlights the internal friction within the UK government regarding military support and diplomatic pressure in the Middle East.",
       "altHypothesis": "The intensity of Blair's opposition suggests commitments that went beyond standard bilateral trade. It points to a deep-state alignment where military industrial exports were prioritized over the advice of peace-keeping boards and human rights observers."
-    },
-    {
-      "id": "auto-bd4b5df8f8-2",
-      "date": "DEC 23, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "HENAN PROVINCE, CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 94,
-        "timing": 70,
-        "multiSource": 88,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily / University of Science and Technology of China DEC 23, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Ice Age Ingenuity: 146,000-Year-Old Advanced Toolsets Found in Central China",
-      "plainEnglish": "Archaeologists found very complex stone tools in China that are 146,000 years old, which is much earlier than we thought humans could make them. These tools were used during a very cold ice age, showing ancient people were much smarter than we gave them credit for.",
-      "publicRecord": "Researchers have identified sophisticated stone tool assemblages in central China dating back 146,000 years. The study suggests that the harsh environmental pressures of the ice age may have accelerated technological innovation among early human populations in the region.",
-      "altHypothesis": "The sudden appearance of 'sophisticated' tech during a brutal climate shift contradicts the slow-evolution model of human progress. This suggests either an earlier migration of advanced hominids or a lost period of high-functioning civilization that was wiped out by the very ice age it survived."
-    },
-    {
-      "id": "auto-e3b1fd130d-3",
-      "date": "DEC 23, 2026",
-      "region": "MIDDLE EAST & AFRICA",
-      "location": "GUIJA DISTRICT, MOZAMBIQUE",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 75,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 65
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org / AFP DEC 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/mozambique-is-consider.jpg",
-      "mediaCredit": "Phys.org / AFP",
-      "headline": "Atmospheric Asphyxiation: El Niño Parches Southern Mozambique",
-      "plainEnglish": "A massive drought linked to the El Niño weather pattern has stopped all rain in parts of Mozambique for three months. Farmers are losing everything as their crops die in the extreme heat.",
-      "publicRecord": "Government officials in Mozambique's Guija district report a total lack of rainfall for ninety days, attributing the crisis to the current El Niño cycle. The drought is severely impacting small-scale agriculture and regional food security.",
-      "altHypothesis": "While El Niño is the official culprit, the total cessation of rain for exactly 90 days in a specific corridor suggests a more rigid atmospheric blockage. This level of precision in weather patterns often masks underlying shifts in the Earth's magnetic influence on the jet stream."
     }
   ]
 }
