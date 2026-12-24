@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Dec 24, 2026 12:45 UTC",
+  "updatedAt": "Dec 24, 2026 16:40 UTC",
   "items": [
+    {
+      "id": "auto-c4fad6ade1-0",
+      "date": "DEC 24, 2026",
+      "region": "AMERICAS",
+      "location": "LEVELLAND, TEXAS",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 95,
+        "opacity": 90
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault - DEC 24, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-the-levelland-ufo-incident-1957",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Levelland Shutdowns: Re-Evaluating the 1957 Electromagnetic Interference Case",
+      "plainEnglish": "In 1957, several drivers in Texas reported their car engines and lights suddenly died as a strange glowing object passed over the road. The government claimed it was just a thunderstorm, but the witnesses saw a solid craft that seemed to shut down electronics on purpose.",
+      "publicRecord": "Archival records from Project Blue Book detail a series of engine failures and electrical disturbances reported by multiple independent witnesses in Levelland, Texas. While official conclusions attributed the events to 'ball lightning' or 'wet ignitions,' the files include civilian and scientific pushback regarding the lack of storm activity at the time.",
+      "altHypothesis": "The simultaneous failure of independent electrical systems across a wide area suggests a localized EMP effect. The proximity to nuclear-sensitive sites and the specific 'egg-shaped' description of the craft point toward a technology that remains officially unacknowledged by the Air Force."
+    },
+    {
+      "id": "auto-f9efae3dcc-1",
+      "date": "DEC 24, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GLOBAL RESEARCH NETWORK",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 85,
+        "multiSource": 70,
+        "opacity": 82
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Journal of Geophysical Research - DEC 24, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physics-guided-machine.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "AI-Driven Carbon Sequestration: Bypassing Traditional Physics Simulations",
+      "plainEnglish": "Scientists have created a new computer model that can predict how carbon dioxide stays trapped underground much faster than before. It uses artificial intelligence to skip the slow, complicated math usually needed to understand how the Earth's crust behaves.",
+      "publicRecord": "A physics-guided machine learning framework has been developed to screen geological CO2 storage scenarios, significantly reducing the computational cost compared to full-physics reservoir simulations. This model aims to predict the long-term stability of injected carbon, specifically how much becomes mineralized or residually trapped.",
+      "altHypothesis": "By relying on AI to 'approximate' physics rather than simulate it, we may be overlooking subtle geological anomalies that lead to catastrophic gas leaks. This push for speed over precision could be a way to greenlight storage projects that haven't been fully vetted for seismic safety."
+    },
+    {
+      "id": "auto-6f47ddeed7-2",
+      "date": "DEC 24, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "COASTAL INFRASTRUCTURE COMMAND",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 85,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 80,
+        "multiSource": 90,
+        "opacity": 88
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org / Engineering Reports - DEC 24, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/experts-call-for-proac.jpg",
+      "mediaCredit": "Phys.org / B-CDN",
+      "headline": "The Reactive Barrier Crisis: Global Levee Failure and the 2-Billion Person Risk",
+      "plainEnglish": "Experts are warning that the walls built to protect our cities from floods are old and failing. Instead of fixing them now, governments are waiting for a disaster to happen before they take any action.",
+      "publicRecord": "Global assessments indicate that the number of people exposed to major floods will reach 1.9 billion by 2100 as aging levees struggle against rising sea levels and extreme weather. The report criticizes current adaptation efforts as being 'largely reactive,' triggered only by catastrophic breaches rather than proactive engineering.",
+      "altHypothesis": "The systemic refusal to fund proactive maintenance suggests a 'managed retreat' policy that has not been publicly disclosed. By allowing infrastructure to decay, authorities may be engineering a forced migration away from coastal zones without having to pay for relocation costs."
+    },
     {
       "id": "auto-b8a9a5a7f3-0",
       "date": "DEC 24, 2026",
@@ -504,78 +576,6 @@
       "plainEnglish": "Massive tides are hitting the West Coast because the sun, moon, and Earth are aligning perfectly. These are some of the highest water levels ever recorded for this time of year.",
       "publicRecord": "Near-record tides are predicted for the U.S. Pacific Coast through December 26, 2026. These 'king tides' result from a specific alignment of celestial bodies and follow a series of high-wave events in November.",
       "altHypothesis": "While officially attributed to celestial alignment, the sheer frequency and intensity of these 'near-record' events point to a deeper destabilization of planetary gravitational resonance."
-    },
-    {
-      "id": "auto-0a6aebaf89-5",
-      "date": "DEC 23, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UK",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 85,
-        "multiSource": 90,
-        "opacity": 94
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Declassified UK DEC 23, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "THE 2026 DECLASSIFIED DOSSIER: UNMASKING A YEAR OF COVERT OPERATIONS",
-      "plainEnglish": "Investigative journalists have compiled their top findings of government secrets and hidden agendas from the past year. These stories highlight things the public wasn't supposed to know about.",
-      "publicRecord": "Declassified UK has released its annual summary of investigative reports for 2026. The collection focuses on government accountability, military secrets, and international intelligence activities uncovered throughout the year.",
-      "altHypothesis": "The concentration of 'wild' stories in a single year suggests a breakdown in the traditional mechanisms of state secrecy, or perhaps a controlled leak to distract from even larger operations."
-    },
-    {
-      "id": "auto-6d3fd453e3-0",
-      "date": "DEC 23, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON D.C.",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 95,
-        "multiSource": 78,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / NNSA FOIA Release DEC 23, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Nuclear Weapons Data Compromised in SharePoint Exploitation",
-      "plainEnglish": "Hackers broke into a system used by the agency that manages America's nuclear bombs. The government released documents about it but hid the most important parts of what they found.",
-      "publicRecord": "The NNSA released 148 pages regarding a July 2025 security breach involving Microsoft SharePoint vulnerabilities. The documents confirm that the Department of Energy's nuclear oversight division was impacted by the exploitation.",
-      "altHypothesis": "The heavy redaction of 'key investigative findings' suggests the intruders may have accessed sensitive warhead telemetry or strategic deployment protocols rather than just administrative files."
-    },
-    {
-      "id": "auto-b181159339-1",
-      "date": "DEC 23, 2026",
-      "region": "AMERICAS",
-      "location": "ANCHORAGE",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 96,
-        "timing": 75,
-        "multiSource": 92,
-        "opacity": 88
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault Case Files DEC 23, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Re-Examining the 1986 JAL Flight 1628 Encounter",
-      "plainEnglish": "A Japanese cargo plane was followed by massive unidentified objects over Alaska in 1986. New visual reconstructions based on pilot sketches show just how huge and strange these crafts were.",
-      "publicRecord": "Archive files detail the encounter where Captain Terauchi and his crew reported being trailed by two small objects and one massive 'mothership' twice the size of a carrier. FAA radar confirmed the presence of primary targets near the Boeing 747.",
-      "altHypothesis": "The FAA's initial confirmation followed by sudden silence from federal authorities points to a coordinated effort to suppress radar data that proved the objects were not atmospheric phenomena."
     }
   ]
 }
