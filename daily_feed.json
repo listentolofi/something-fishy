@@ -1,29 +1,149 @@
 {
-  "updatedAt": "Dec 24, 2026 20:31 UTC",
+  "updatedAt": "Dec 25, 2026 04:48 UTC",
   "items": [
     {
-      "id": "auto-30f0911297-0",
-      "date": "DEC 24, 2026",
+      "id": "auto-d9423963fe-0",
+      "date": "DEC 25, 2026",
       "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON D.C.",
+      "location": "COLLEGE STATION, TX",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 90,
+        "multiSource": 78,
+        "opacity": 95
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "George W. Bush Presidential Library / The Black Vault DEC 25, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&utm_medium=rss&utm_campaign=bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Bush Library Dumps UAP Files While Triggering Decade-Long FOIA Freeze",
+      "plainEnglish": "The Bush Presidential Library released a batch of UFO-related documents, but officials say other related files won't be available for another 12 years. These papers include high-level discussions about Area 51 and mysterious objects seen by the National Security Council.",
+      "publicRecord": "The George W. Bush Presidential Library has declassified records concerning unidentified anomalous phenomena (UAP), including White House correspondence and National Security Council materials. The release covers congressional inquiries into Roswell and reports of unidentified aircraft, though significant portions of the archive remain under a 12-year processing delay.",
+      "altHypothesis": "The strategic release of 'soft' UFO correspondence while locking down the National Security Council's technical data for another decade suggests a coordinated effort to bury specific sensor telemetry. This timing effectively pushes the most sensitive evidence past the statute of relevance for the current generation of investigators."
+    },
+    {
+      "id": "auto-2984c3fde2-1",
+      "date": "DEC 25, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON, D.C.",
       "subject": "BLACK VAULTS & SECRET BASES",
       "coincidenceLevel": 88,
       "breakdown": {
-        "deviation": 45,
-        "timing": 92,
-        "multiSource": 78,
-        "opacity": 96
+        "deviation": 70,
+        "timing": 94,
+        "multiSource": 82,
+        "opacity": 97
       },
       "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault DEC 24, 2026",
+      "citationSource": "National Nuclear Security Administration / The Black Vault DEC 25, 2026",
       "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
       "mediaType": "image",
       "mediaUrl": null,
       "mediaCredit": null,
-      "headline": "Nuclear Stockpile Oversight Compromised in SharePoint Exploitation",
-      "plainEnglish": "Hackers broke into the computer systems used by the agency that manages America's nuclear weapons. The government released some documents about it but blacked out the most important details about what was actually stolen.",
-      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages detailing a July 2025 breach involving Microsoft SharePoint vulnerabilities. The records confirm that the Department of Energy's nuclear weapons oversight branch was directly impacted by the exploitation.",
-      "altHypothesis": "The heavy redactions in the 'investigative findings' section suggest that the breach was not a simple software exploit, but a successful exfiltration of sensitive nuclear logistics by a sophisticated state actor."
+      "headline": "Nuclear Agency Redacts Key Findings in Major SharePoint Data Breach",
+      "plainEnglish": "The agency that looks after America's nuclear weapons admitted their computer systems were hacked through a Microsoft vulnerability. They released 148 pages about it, but they hid the most important parts about what the hackers actually found.",
+      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages detailing a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy's nuclear weapons oversight branch, but the agency has withheld the core investigative findings regarding the extent of the data exfiltration.",
+      "altHypothesis": "The refusal to disclose what was taken from the agency responsible for the nuclear stockpile implies the 'vulnerability' was more than a software bug. The level of redaction suggests that the integrity of the nation's nuclear launch or storage protocols may have been compromised by a sophisticated actor."
+    },
+    {
+      "id": "auto-2d47273e88-2",
+      "date": "DEC 25, 2026",
+      "region": "EUROPE",
+      "location": "CAMBRIDGE, MA",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 95,
+      "breakdown": {
+        "deviation": 97,
+        "timing": 80,
+        "multiSource": 88,
+        "opacity": 75
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "MIT / Phys.org DEC 25, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg",
+      "mediaCredit": "MIT Physicists",
+      "headline": "Quantum Ghost Imaging: Seeing Atoms Without Using Light",
+      "plainEnglish": "Scientists have found a way to detect and 'see' an atom even when they don't shine any light on it. It is like finding an object in a dark room without ever touching it with a flashlight beam.",
+      "publicRecord": "MIT physicists have demonstrated a quantum scale phenomenon where an object can be observed without direct illumination. By utilizing quantum entanglement and non-local interactions, the team successfully mapped an atom's presence while it remained entirely outside the path of the light source.",
+      "altHypothesis": "This discovery validates the possibility of 'passive surveillance' at the quantum level, where information is extracted from a system without leaving a trace of interaction. It challenges the fundamental 'observer effect' and suggests that reality can be recorded without being disturbed, opening the door to undetectable spying on quantum encrypted data."
+    },
+    {
+      "id": "auto-9d1d53e136-3",
+      "date": "DEC 25, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "CENTRAL CHINA",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 84,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 75,
+        "multiSource": 85,
+        "opacity": 80
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily DEC 25, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Ice Age Genius: 146,000-Year-Old Advanced Tools Found in China",
+      "plainEnglish": "Archaeologists found very advanced stone tools in China that are 146,000 years old. This means humans were much smarter and more technological during the brutal Ice Age than we previously thought.",
+      "publicRecord": "New findings in central China reveal sophisticated stone tool technology dating back 146,000 years. These artifacts suggest that ancient humans possessed advanced cognitive and technical abilities during extreme climatic shifts, challenging the traditional timeline of human innovation.",
+      "altHypothesis": "The sudden appearance of 'advanced' tech during a period of environmental collapse suggests we are missing a massive chapter of human history. These tools may not be a 'burst of innovation' but rather the remnants of a more established, high-functioning society that was wiped out by the very ice age researchers are studying."
+    },
+    {
+      "id": "auto-c73bd16db1-4",
+      "date": "DEC 25, 2026",
+      "region": "EUROPE",
+      "location": "LONDON, UK",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 91,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 90,
+        "opacity": 96
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "Declassified UK DEC 25, 2026",
+      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Shadow Diplomacy: How the UK Government Shielded Foreign Generals from Arrest",
+      "plainEnglish": "Newly released files show that the UK government worked behind the scenes to stop an Israeli general from being arrested for war crimes in London. It reveals how high-level politicians can bypass the law to protect their allies.",
+      "publicRecord": "Archival files from the Tony Blair administration reveal a concerted effort by the UK government to protect Israeli officials from arrest warrants related to war crimes. The documents detail the legal maneuvers used to shield foreign military leaders from the jurisdiction of British courts.",
+      "altHypothesis": "The existence of these 'shielding protocols' confirms that international law is secondary to a private tier of diplomatic immunity managed by the executive branch. This suggests a 'Black Ops' legal framework exists to ensure that high-value military assets are never held accountable, regardless of the evidence against them."
+    },
+    {
+      "id": "auto-a6a9913d7a-5",
+      "date": "DEC 25, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE, AK",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 70,
+        "multiSource": 93,
+        "opacity": 88
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "FAA / The Black Vault DEC 25, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Revisiting JAL 1628: The Giant Craft That Shadowed a Cargo Plane",
+      "plainEnglish": "In 1986, a Japanese pilot saw a massive UFO over Alaska that was twice the size of an aircraft carrier. New interpretations of the radar data and pilot sketches continue to baffle investigators decades later.",
+      "publicRecord": "The 1986 encounter involving Japan Air Lines Flight 1628 remains one of the most significant UAP cases in FAA history. Captain Terauchi reported a massive, walnut-shaped craft that followed his Boeing 747 for 50 minutes, a sighting confirmed by both military and civilian radar returns.",
+      "altHypothesis": "The fact that the craft was described as 'twice the size of an aircraft carrier' yet could accelerate instantly suggests a mass-canceling technology. The discrepancy between the pilot's visual description and the specific radar signatures recorded by the FAA points to a craft that can manipulate how it is perceived by electronic sensors."
     },
     {
       "id": "auto-fe202ce20c-1",
@@ -242,30 +362,6 @@
       "altHypothesis": "The normalization of synthetic-to-organic conversion marks a radical departure from natural food systems. This technology potentially prepares the population for a future where traditional agriculture is replaced by industrial waste recycling, fundamentally altering human biology."
     },
     {
-      "id": "auto-47b0bcda9c-0",
-      "date": "DEC 24, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "CENTRAL CHINA EXCAVATION SITE",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 85,
-        "multiSource": 78,
-        "opacity": 80
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily / Archaeological Journal Dec 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "ICE AGE INNOVATION: 146,000-YEAR-OLD CHINESE ARTIFACTS SHATTER HUMAN EVOLUTION TIMELINE",
-      "plainEnglish": "Researchers found very advanced stone tools in China that are nearly 150,000 years old. This means ancient people were much smarter and more creative during the Ice Age than we previously thought.",
-      "publicRecord": "A new study reveals sophisticated tool-making techniques in central China dating back to 146,000 years ago. These findings suggest that early humans developed high-level technology to survive extreme environmental stress during a brutal ice age. The discovery challenges the traditional view that such innovation only occurred much later in human history.",
-      "altHypothesis": "The sudden appearance of complex engineering 146 millennia ago suggests a 'technological peak' that doesn't fit the slow, linear crawl of evolution. This discovery hints at a forgotten era of high-intelligence survival that modern records have completely failed to account for."
-    },
-    {
       "id": "auto-e976cfb5fc-0",
       "date": "DEC 24, 2026",
       "region": "GLOBAL / ORBITAL",
@@ -290,30 +386,6 @@
       "altHypothesis": "While the official line blamed 'temperature inversions,' the audio reveals a level of internal confusion that contradicts the confident public narrative. The timing of this release suggests certain segments of the original tape were previously withheld to mask the military's inability to intercept the craft."
     },
     {
-      "id": "auto-c0692cd752-1",
-      "date": "DEC 24, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UNITED KINGDOM",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 72,
-        "timing": 84,
-        "multiSource": 91,
-        "opacity": 89
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Declassified UK DEC 24, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "UK Government Interference in War Crime Arrests Exposed",
-      "plainEnglish": "Secret files show that British leaders stepped in to stop a high-ranking foreign general from being arrested in London. They changed the rules behind the scenes to protect their political allies from facing a judge.",
-      "publicRecord": "Declassified documents from the Tony Blair era detail diplomatic maneuvers to grant 'special mission' immunity to Israeli officials. The files track the legal gymnastics used to bypass universal jurisdiction laws and prevent the Metropolitan Police from executing arrest warrants for alleged war crimes.",
-      "altHypothesis": "This isn't just diplomacy; it's a blueprint for how powerful nations bypass international law to protect a shadow network of military leaders. The records imply a quid-pro-quo arrangement where legal immunity was traded for intelligence cooperation, effectively placing certain individuals above the law."
-    },
-    {
       "id": "auto-7be284c8df-0",
       "date": "DEC 24, 2026",
       "region": "AMERICAS",
@@ -336,30 +408,6 @@
       "plainEnglish": "Pilots and airport workers saw a metallic saucer hover over a terminal before shooting straight up and leaving a hole in the clouds. The government claimed it was just a weather phenomenon, but witnesses disagree.",
       "publicRecord": "On November 7, 2006, multiple United Airlines employees reported a disc-shaped craft hovering over Gate C17. Despite numerous eyewitness accounts, the FAA declined to investigate, attributing the event to a 'hole-punch cloud.'",
       "altHypothesis": "The rapid vertical ascent and physical displacement of the cloud layer suggest a propulsion system that ignores inertia. The FAA’s refusal to log the event despite radar-capable witnesses points to a coordinated suppression of civilian-sector UAP encounters."
-    },
-    {
-      "id": "auto-4669e9a55d-1",
-      "date": "DEC 24, 2026",
-      "region": "EUROPE",
-      "location": "MASSACHUSETTS INSTITUTE OF TECHNOLOGY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 94,
-        "timing": 85,
-        "multiSource": 78,
-        "opacity": 82
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / MIT - DEC 24, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg",
-      "mediaCredit": "MIT / Phys.org",
-      "headline": "Ghostly Observation: Seeing Matter Without Light Interaction",
-      "plainEnglish": "Scientists found a way to see an atom without actually hitting it with light. It is like knowing what is in a dark room without ever turning on a flashlight.",
-      "publicRecord": "MIT physicists have demonstrated a quantum measurement technique that allows for the detection of an atom without direct photon interaction. This 'interaction-free' measurement utilizes the wave-particle duality of light to infer the presence of matter.",
-      "altHypothesis": "If we can observe matter without interacting with it, the fundamental 'observer effect' of quantum mechanics is bypassed. This suggests a loophole in the fabric of reality where information can be extracted from a system without leaving a trace."
     },
     {
       "id": "auto-1811290e8f-2",
@@ -528,54 +576,6 @@
       "plainEnglish": "A fossil site in Spain shows exactly what happened to the Earth the last time it was this warm. It reveals a world where the North Pole had no ice and ecosystems were completely different.",
       "publicRecord": "Excavations at Camp dels Ninots provide a high-resolution look at the Pliocene epoch, a period of global warming 4.5 million years ago. The site reveals how European ecosystems transitioned during a time when temperatures were significantly higher than modern levels.",
       "altHypothesis": "The data from this site suggests that 'global warming' is a cyclical planetary reset rather than a modern anomaly. The records show a rapid transformation that implies the Earth's operating system has a built-in purge mechanism."
-    },
-    {
-      "id": "auto-f64dcb2108-4",
-      "date": "DEC 23, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "NORTH SEA BENTHIC ZONE",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 85,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 77,
-        "multiSource": 90,
-        "opacity": 82
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Phys.org / Carbon Cycle Journal Dec 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-view-of-a-fishing-ne.jpg",
-      "mediaCredit": "Phys.org / Marine Science Archive",
-      "headline": "Stirring the Abyss: The Hidden Carbon Cost of Deep-Sea Trawling",
-      "plainEnglish": "Dragging heavy fishing nets across the ocean floor is stirring up massive amounts of carbon stored in the mud. This might be making climate change worse in ways we didn't realize.",
-      "publicRecord": "A new study highlights the complex impact of bottom trawling on the global carbon cycle. By disturbing marine sediment—one of Earth's largest organic carbon reservoirs—fishing activities may be releasing sequestered carbon back into the water column.",
-      "altHypothesis": "The massive scale of sediment disturbance suggests we are unintentionally terraforming the ocean floor. By releasing 'ancient carbon,' we are effectively unearthing a chemical ghost that hasn't been part of the atmosphere for millennia."
-    },
-    {
-      "id": "auto-a5a6fc385d-0",
-      "date": "DEC 23, 2026",
-      "region": "AMERICAS",
-      "location": "COLLEGE STATION, TEXAS",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 95,
-        "multiSource": 82,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "Bush Presidential Library Archive DEC 23, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&utm_medium=rss&utm_campaign=bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "THE BUSH ARCHIVE DUMP: UAP RECORDS RELEASED AMIDST DECADE-LONG DELAYS",
-      "plainEnglish": "The George W. Bush Library just released files about UFOs and Area 51. However, many other related files are being held back for another 12 years.",
-      "publicRecord": "The library released correspondence and reports involving unidentified objects and National Security Council materials. These documents include inquiries into Roswell and congressional investigations into UAPs.",
-      "altHypothesis": "The selective release of minor memos while slapping a 12-year extension on 'sensitive' files suggests a strategic slow-roll of the most incriminating evidence."
     }
   ]
 }
