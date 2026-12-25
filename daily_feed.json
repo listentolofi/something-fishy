@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 25, 2026 16:37 UTC",
+  "updatedAt": "Dec 25, 2026 23:43 UTC",
   "items": [
+    {
+      "id": "auto-827b50e49d-0",
+      "date": "DEC 25, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "UNIVERSITY OF EXETER GENOMICS LAB",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 92,
+      "breakdown": {
+        "deviation": 94,
+        "timing": 85,
+        "multiSource": 88,
+        "opacity": 90
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / University of Exeter - DEC 17, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "THE CAMBRIAN BLUEPRINT: 540-MILLION-YEAR-OLD GENOMES DEFY EVOLUTIONARY DECAY",
+      "plainEnglish": "Scientists found that ancient marine worms have DNA that has stayed almost exactly the same for over 500 million years. This discovery suggests that the basic instructions for life were much more complex and stable from the very start than we ever thought.",
+      "publicRecord": "Genomic analysis of Priapulida, or 'penis worms,' has revealed a startling level of genetic conservation dating back to the Cambrian explosion. The study indicates that these organisms possess a remarkably stable genome that has resisted significant mutation for over 540 million years, challenging traditional models of evolutionary innovation.",
+      "altHypothesis": "The extreme stability of these genetic sequences suggests a 'static' biological architecture that resists the very mutations supposed to drive evolution. This points toward a pre-programmed biological operating system that appeared fully formed rather than through gradual, random trial-and-error."
+    },
     {
       "id": "auto-a391b1ad39-0",
       "date": "DEC 25, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "Satellite photos show that as sea ice melts, the rivers in the Arctic are changing their paths in ways we didn't expect. These changes are making the area warm up even faster.",
       "publicRecord": "Researchers at Penn State utilized satellite imagery to track morphological changes in Arctic river systems linked to sea ice loss. The data indicates a feedback loop where landscape changes accelerate the thawing of permafrost and regional warming.",
       "altHypothesis": "The focus on 'natural' river patterns masks the detection of thermal anomalies that don't align with standard melting models. The rapid reconfiguration of Arctic waterways suggests a deeper tectonic or sub-glacial heat source that is being ignored in favor of surface-level climate narratives."
-    },
-    {
-      "id": "auto-cc747fab81-0",
-      "date": "DEC 23, 2026",
-      "region": "EUROPE",
-      "location": "OKINAWA INSTITUTE OF SCIENCE AND TECHNOLOGY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 85,
-        "opacity": 90
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / OIST Dec 23, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
-      "mediaCredit": "Okinawa Institute of Science and Technology",
-      "headline": "The Fiber-Optic Ghost: 100 Atoms Tethered to a Single Thread",
-      "plainEnglish": "Scientists found a way to hook up 100 individual atoms to a single tiny glass wire. This lets them control each atom perfectly, which is a huge step toward building a massive quantum internet.",
-      "publicRecord": "Researchers at the Okinawa Institute of Science and Technology developed a quantum interface using an optical nanofiber. By cooling cesium atoms and using laser traps, they successfully coupled over 100 addressable units to a single fiber, maintaining individual accessibility.",
-      "altHypothesis": "If 100 atoms can be perfectly synchronized across a single fiber, we aren't just building a network; we are creating a singular, distributed consciousness for matter. This level of granular control could eventually allow for the real-time rewriting of physical properties."
     }
   ]
 }
