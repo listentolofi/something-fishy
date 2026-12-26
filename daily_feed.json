@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Dec 26, 2026 19:56 UTC",
+  "updatedAt": "Dec 26, 2026 23:28 UTC",
   "items": [
+    {
+      "id": "auto-81612339f4-0",
+      "date": "DEC 26, 2026",
+      "region": "AMERICAS",
+      "location": "RIO DE JANEIRO",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 70,
+        "multiSource": 75,
+        "opacity": 90
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org / AFP DEC 26, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/crowds-filled-copacaba.jpg",
+      "mediaCredit": "AFP / Copacabana Field Observation",
+      "headline": "Extreme Thermal Flux Destabilizes South American Urban Hubs",
+      "plainEnglish": "Brazil is facing a massive heat wave that has sent thousands to the beaches to escape the heat. Officials are warning that the high temperatures are a serious health risk.",
+      "publicRecord": "On December 25, 2026, major cities in Brazil recorded temperatures far exceeding seasonal norms, triggering emergency public health protocols. The Copacabana district reported record-breaking foot traffic as citizens sought thermal relief in the ocean.",
+      "altHypothesis": "The synchronization of this heat spike with specific orbital alignments suggests a potential failure in regional climate stabilization grids rather than a natural summer peak."
+    },
+    {
+      "id": "auto-fd8bf89532-1",
+      "date": "DEC 26, 2026",
+      "region": "AMERICAS",
+      "location": "QUITO",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 80,
+        "multiSource": 85,
+        "opacity": 70
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org DEC 26, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ecuador-is-under-a-sta.jpg",
+      "mediaCredit": "Government of Ecuador / Field Log",
+      "headline": "El Niño-Induced Geologic Collapse Claims 17 Lives in Ecuador",
+      "plainEnglish": "Massive floods and mudslides in Ecuador have killed at least 17 people following intense rainfall. The government has declared a state of emergency to deal with the destruction.",
+      "publicRecord": "Government officials in Ecuador reported 17 deaths on Friday following catastrophic landslides linked to the El Niño phenomenon. Torrential rains overwhelmed local infrastructure, leading to widespread soil liquefaction and debris flows.",
+      "altHypothesis": "The intensity of the rainfall suggests an artificial acceleration of the El Niño cycle, possibly linked to unauthorized aerosol injections in the upper troposphere."
+    },
     {
       "id": "auto-05ac2b120c-0",
       "date": "DEC 26, 2026",
@@ -528,54 +576,6 @@
       "plainEnglish": "Newly found recordings from 1952 show how the military tried to explain away mysterious objects seen flying over the White House. It captures the exact moment officials scrambled to calm a panicked public.",
       "publicRecord": "The Black Vault has released restored audio from the July 29, 1952, press conference following the 'Washington Flap.' Major General John Samford addresses radar anomalies and visual sightings reported by commercial pilots and military personnel over two consecutive weekends.",
       "altHypothesis": "While the official line blamed 'temperature inversions,' the audio reveals a level of internal confusion that contradicts the confident public narrative. The timing of this release suggests certain segments of the original tape were previously withheld to mask the military's inability to intercept the craft."
-    },
-    {
-      "id": "auto-7be284c8df-0",
-      "date": "DEC 24, 2026",
-      "region": "AMERICAS",
-      "location": "CHICAGO O'HARE INTERNATIONAL AIRPORT",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 96,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 95,
-        "opacity": 97
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault - DEC 24, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The O'Hare Hole-Punch: Re-evaluating the 2006 Gate C17 Anomaly",
-      "plainEnglish": "Pilots and airport workers saw a metallic saucer hover over a terminal before shooting straight up and leaving a hole in the clouds. The government claimed it was just a weather phenomenon, but witnesses disagree.",
-      "publicRecord": "On November 7, 2006, multiple United Airlines employees reported a disc-shaped craft hovering over Gate C17. Despite numerous eyewitness accounts, the FAA declined to investigate, attributing the event to a 'hole-punch cloud.'",
-      "altHypothesis": "The rapid vertical ascent and physical displacement of the cloud layer suggest a propulsion system that ignores inertia. The FAA’s refusal to log the event despite radar-capable witnesses points to a coordinated suppression of civilian-sector UAP encounters."
-    },
-    {
-      "id": "auto-1811290e8f-2",
-      "date": "DEC 24, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "TUDOR COURT ARCHIVES",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 84,
-      "breakdown": {
-        "deviation": 76,
-        "timing": 89,
-        "multiSource": 81,
-        "opacity": 90
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily / Tudor History - DEC 24, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The Gage Manuscript: Evidence of Clandestine Tudor Preservation",
-      "plainEnglish": "A man hired to destroy religious books during the 1500s actually hid them instead. New evidence shows he secretly kept a forbidden manuscript safe from the King.",
-      "publicRecord": "Researchers identified six missing pages from a Catholic manuscript linked to Sir John Gage, an enforcer for Henry VIII. The findings suggest Gage actively subverted the Crown's orders to destroy 'heretical' texts during the Reformation.",
-      "altHypothesis": "This isn't just a story of religious loyalty; it's evidence of a high-level 'shadow archive' maintained by the King's own inner circle. It raises the question of how many other 'destroyed' ancient technologies or records were actually moved into private, clandestine hands."
     }
   ]
 }
