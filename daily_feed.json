@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 26, 2026 14:42 UTC",
+  "updatedAt": "Dec 26, 2026 19:56 UTC",
   "items": [
+    {
+      "id": "auto-05ac2b120c-0",
+      "date": "DEC 26, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "MUSEUM ARCHIVE",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 92,
+        "multiSource": 78,
+        "opacity": 90
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily / December 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Hidden Bloom: Century-Old Museum Specimen Reveals 100-Million-Year-Old Botanical Secret",
+      "plainEnglish": "Scientists found a perfectly preserved flower from the dinosaur age hiding inside a rock that had been sitting in a museum for over 130 years. They only saw it because they used a high-tech X-ray scanner on what they thought was just a plain stone.",
+      "publicRecord": "A 100-million-year-old fossilized flower, Tomlinsoniella pedicellata, was identified within a rock specimen collected in the late 19th century. The discovery was made using non-invasive X-ray micro-computed tomography, revealing intricate botanical structures previously invisible to the naked eye. This finding provides a rare glimpse into the Cretaceous period's ecosystem.",
+      "altHypothesis": "The fact that such a significant biological artifact sat unnoticed for 130 years raises questions about how many other 'anomalous' fossils are intentionally or accidentally ignored in public archives. The sudden 'accidental' discovery using advanced scanning suggests a rush to re-examine old collections for data that doesn't fit current evolutionary timelines."
+    },
     {
       "id": "auto-e7187406d3-0",
       "date": "DEC 26, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "A man hired to destroy religious books during the 1500s actually hid them instead. New evidence shows he secretly kept a forbidden manuscript safe from the King.",
       "publicRecord": "Researchers identified six missing pages from a Catholic manuscript linked to Sir John Gage, an enforcer for Henry VIII. The findings suggest Gage actively subverted the Crown's orders to destroy 'heretical' texts during the Reformation.",
       "altHypothesis": "This isn't just a story of religious loyalty; it's evidence of a high-level 'shadow archive' maintained by the King's own inner circle. It raises the question of how many other 'destroyed' ancient technologies or records were actually moved into private, clandestine hands."
-    },
-    {
-      "id": "auto-7f8ea58ac4-3",
-      "date": "DEC 24, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "GLOBAL AGRICULTURAL SITES",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 79,
-      "breakdown": {
-        "deviation": 72,
-        "timing": 75,
-        "multiSource": 88,
-        "opacity": 80
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / Geochemistry - DEC 24, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
-      "mediaCredit": "Phys.org / Research Team",
-      "headline": "Lithic Sequestration: The Basalt Solution to Atmospheric Carbon",
-      "plainEnglish": "Spreading crushed rock on farm fields can suck carbon out of the air and help crops grow. It mimics a natural process but does it much faster to help the environment.",
-      "publicRecord": "A study on enhanced rock weathering demonstrates that applying silicate rocks like basalt to agricultural land can sequester CO2. The process accelerates natural chemical weathering, turning farm fields into active carbon sinks without increasing emissions.",
-      "altHypothesis": "While presented as a climate fix, the massive-scale redistribution of lithic minerals could be a cover for geoengineering. The sudden push for 'basalt spreading' may be altering soil conductivity on a global scale for reasons not yet disclosed."
     }
   ]
 }
