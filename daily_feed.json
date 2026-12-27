@@ -1,6 +1,30 @@
 {
-  "updatedAt": "Dec 26, 2026 23:28 UTC",
+  "updatedAt": "Dec 27, 2026 04:37 UTC",
   "items": [
+    {
+      "id": "auto-812ad05b38-0",
+      "date": "DEC 27, 2026",
+      "region": "AMERICAS",
+      "location": "CHICAGO O'HARE INTERNATIONAL AIRPORT",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 75,
+        "multiSource": 92,
+        "opacity": 96
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / NARCAP Archive - DEC 27, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The O'Hare Disc: Re-Evaluating the 2006 Gate C17 Incursion Dossier",
+      "plainEnglish": "In 2006, airport workers saw a metal saucer hover over a gate and then shoot up into the sky, leaving a hole in the clouds. Official reports tried to say it was just weather, but witnesses say it was a solid machine.",
+      "publicRecord": "Newly archived FOIA documents and NARCAP reports detail the November 7, 2006, sighting of a metallic, nut-shaped craft over Chicago O'Hare. The FAA officially closed the case without a physical investigation, attributing the event to a 'hole-punch cloud' phenomenon despite multiple pilot and mechanic testimonies. This release consolidates internal communications regarding the safety risks that were ignored by aviation authorities.",
+      "altHypothesis": "The FAA's refusal to investigate a physical object hovering in restricted airspace suggests a directive to suppress data on craft that outperform commercial jets. The 'hole-punch cloud' explanation fails to account for the object's stationary hover and sudden vertical acceleration witnessed by ground crews."
+    },
     {
       "id": "auto-81612339f4-0",
       "date": "DEC 26, 2026",
@@ -552,30 +576,6 @@
       "plainEnglish": "Researchers at MIT have found a way to turn old plastic trash into ingredients that people can actually eat.",
       "publicRecord": "A team of engineers at MIT has developed a process to transform synthetic plastic waste into food-grade ingredients. The project aims to mitigate the 40 million metric tons of plastic waste produced annually in the United States by integrating it back into the food supply chain.",
       "altHypothesis": "The normalization of synthetic-to-organic conversion marks a radical departure from natural food systems. This technology potentially prepares the population for a future where traditional agriculture is replaced by industrial waste recycling, fundamentally altering human biology."
-    },
-    {
-      "id": "auto-e976cfb5fc-0",
-      "date": "DEC 24, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PENTAGON, WASHINGTON D.C.",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 92,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 90,
-        "multiSource": 78,
-        "opacity": 95
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault / US Air Force Archive DEC 24, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Lost Audio of 1952 Pentagon UFO Briefing Resurfaces",
-      "plainEnglish": "Newly found recordings from 1952 show how the military tried to explain away mysterious objects seen flying over the White House. It captures the exact moment officials scrambled to calm a panicked public.",
-      "publicRecord": "The Black Vault has released restored audio from the July 29, 1952, press conference following the 'Washington Flap.' Major General John Samford addresses radar anomalies and visual sightings reported by commercial pilots and military personnel over two consecutive weekends.",
-      "altHypothesis": "While the official line blamed 'temperature inversions,' the audio reveals a level of internal confusion that contradicts the confident public narrative. The timing of this release suggests certain segments of the original tape were previously withheld to mask the military's inability to intercept the craft."
     }
   ]
 }
