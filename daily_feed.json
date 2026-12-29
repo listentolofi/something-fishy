@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 29, 2026 02:47 UTC",
+  "updatedAt": "Dec 29, 2026 12:02 UTC",
   "items": [
+    {
+      "id": "auto-80eb259e12-0",
+      "date": "DEC 29, 2026",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 85,
+        "multiSource": 96,
+        "opacity": 88
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault Dec 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The JAL 1628 Dossier: Re-Evaluating the Alaskan Mothership Encounter",
+      "plainEnglish": "In 1986, a cargo plane over Alaska was followed by a massive UFO twice the size of an aircraft carrier. New analysis of pilot sketches and radar logs shows the object performed maneuvers that no known plane could do.",
+      "publicRecord": "The Black Vault has released a comprehensive review of the 1986 Japan Air Lines Flight 1628 encounter. The archive includes Captain Terauchi’s original sketches and FAA documentation confirming that both visual and radar contact were established with the anomalous craft.",
+      "altHypothesis": "The sudden disappearance of the primary radar data from FAA archives shortly after the incident suggests a coordinated effort to scrub evidence of massive-scale non-human technology. The sheer scale of the craft described by the crew contradicts any known secret military prototype of the era."
+    },
+    {
+      "id": "auto-c443364d63-1",
+      "date": "DEC 29, 2026",
+      "region": "EUROPE",
+      "location": "LONDON",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 70,
+        "timing": 82,
+        "multiSource": 85,
+        "opacity": 95
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK Dec 2026",
+      "sourceUrl": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The 2026 Shadow Files: UK Covert Operations and Intelligence Leaks",
+      "plainEnglish": "A year-end review of secret British operations reveals how the government has been involved in hidden conflicts and surveillance. These reports show a pattern of keeping the public in the dark about where tax money is really going.",
+      "publicRecord": "Declassified UK has published a retrospective of their most impactful investigations from 2026 regarding British intelligence and foreign policy. The report highlights suppressed details on military exports and clandestine diplomatic agreements that bypassed parliamentary oversight.",
+      "altHypothesis": "The recurring themes of 'unaccountable spending' suggest the existence of a parallel financial system for intelligence operations. This archive indicates that official government narratives are often used as a smokescreen for long-term geopolitical engineering."
+    },
+    {
+      "id": "auto-515603690a-2",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "CAMBRIDGE UNIVERSITY",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 70,
+        "multiSource": 88,
+        "opacity": 60
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "ScienceDaily Dec 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Biological Stasis: 540-Million-Year-Old Genomes Challenge Evolution",
+      "plainEnglish": "Scientists found that ancient marine worms have DNA that has barely changed since the dawn of animal life. This discovery is strange because it shows that some life forms don't follow the normal rules of evolution.",
+      "publicRecord": "A study of Priapulida, or 'penis worms,' has revealed remarkably well-preserved genomes dating back 540 million years. Published in ScienceDaily, the research suggests that genetic innovation is not the primary driver of evolutionary change as previously assumed.",
+      "altHypothesis": "This 'genetic stasis' points to a biological blueprint that is resistant to mutation, suggesting life may have been 'seeded' with a fixed code rather than evolving randomly. It raises the question of why certain species are hard-coded to remain unchanged for half a billion years."
+    },
+    {
+      "id": "auto-d5736a4cf8-3",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "LAUSANNE",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 90,
+        "multiSource": 84,
+        "opacity": 72
+      },
+      "evidenceGrade": "Telemetry / Sensor Log",
+      "citationSource": "Phys.org Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/climate-extreme-in-cit.jpg",
+      "mediaCredit": "Frontiers in Science",
+      "headline": "The Urban Collision: Forecasts Predict Extreme Climate Shifts by 2100",
+      "plainEnglish": "New data shows that fast-growing cities in Asia and Africa are headed for a massive weather crisis. Billions of people will soon face heat and rain levels that the current infrastructure simply cannot handle.",
+      "publicRecord": "An article in Frontiers in Science details the projected collision between rapid urban growth and climate extremes. The study warns that by 2100, the burden of extreme heat and rainfall will fall disproportionately on developing urban centers.",
+      "altHypothesis": "The hyper-focus on urban centers in Asia and Africa may be a precursor to justifying international 'climate lockdowns' or the implementation of smart-city surveillance under the guise of disaster prevention. The data models seem to ignore the potential for decentralized technological solutions."
+    },
     {
       "id": "auto-926ddf313f-0",
       "date": "DEC 29, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Scientists found that a massive climate shift 4,200 years ago killed off beavers and forced ancient people to move. This migration is likely why languages like Finnish and Hungarian are spoken where they are today.",
       "publicRecord": "Research into the 4.2 ka climate event suggests a correlation between environmental degradation and the spread of Uralic languages across Eurasia. The study links the disappearance of key species like beavers to the forced migration of ancestral tribes who relied on these ecosystems.",
       "altHypothesis": "The 'vanishing beavers' narrative masks a much more violent and sudden atmospheric shift that displaced entire civilizations in a matter of years. The linguistic mapping hints at a frantic, organized exodus from a specific epicenter that remains classified or ignored in mainstream geological records."
-    },
-    {
-      "id": "auto-81612339f4-0",
-      "date": "DEC 26, 2026",
-      "region": "AMERICAS",
-      "location": "RIO DE JANEIRO",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 75,
-        "opacity": 90
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Phys.org / AFP DEC 26, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/crowds-filled-copacaba.jpg",
-      "mediaCredit": "AFP / Copacabana Field Observation",
-      "headline": "Extreme Thermal Flux Destabilizes South American Urban Hubs",
-      "plainEnglish": "Brazil is facing a massive heat wave that has sent thousands to the beaches to escape the heat. Officials are warning that the high temperatures are a serious health risk.",
-      "publicRecord": "On December 25, 2026, major cities in Brazil recorded temperatures far exceeding seasonal norms, triggering emergency public health protocols. The Copacabana district reported record-breaking foot traffic as citizens sought thermal relief in the ocean.",
-      "altHypothesis": "The synchronization of this heat spike with specific orbital alignments suggests a potential failure in regional climate stabilization grids rather than a natural summer peak."
-    },
-    {
-      "id": "auto-fd8bf89532-1",
-      "date": "DEC 26, 2026",
-      "region": "AMERICAS",
-      "location": "QUITO",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 80,
-        "multiSource": 85,
-        "opacity": 70
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Phys.org DEC 26, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ecuador-is-under-a-sta.jpg",
-      "mediaCredit": "Government of Ecuador / Field Log",
-      "headline": "El Niño-Induced Geologic Collapse Claims 17 Lives in Ecuador",
-      "plainEnglish": "Massive floods and mudslides in Ecuador have killed at least 17 people following intense rainfall. The government has declared a state of emergency to deal with the destruction.",
-      "publicRecord": "Government officials in Ecuador reported 17 deaths on Friday following catastrophic landslides linked to the El Niño phenomenon. Torrential rains overwhelmed local infrastructure, leading to widespread soil liquefaction and debris flows.",
-      "altHypothesis": "The intensity of the rainfall suggests an artificial acceleration of the El Niño cycle, possibly linked to unauthorized aerosol injections in the upper troposphere."
-    },
-    {
-      "id": "auto-05ac2b120c-0",
-      "date": "DEC 26, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "MUSEUM ARCHIVE",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 88,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 92,
-        "multiSource": 78,
-        "opacity": 90
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily / December 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Hidden Bloom: Century-Old Museum Specimen Reveals 100-Million-Year-Old Botanical Secret",
-      "plainEnglish": "Scientists found a perfectly preserved flower from the dinosaur age hiding inside a rock that had been sitting in a museum for over 130 years. They only saw it because they used a high-tech X-ray scanner on what they thought was just a plain stone.",
-      "publicRecord": "A 100-million-year-old fossilized flower, Tomlinsoniella pedicellata, was identified within a rock specimen collected in the late 19th century. The discovery was made using non-invasive X-ray micro-computed tomography, revealing intricate botanical structures previously invisible to the naked eye. This finding provides a rare glimpse into the Cretaceous period's ecosystem.",
-      "altHypothesis": "The fact that such a significant biological artifact sat unnoticed for 130 years raises questions about how many other 'anomalous' fossils are intentionally or accidentally ignored in public archives. The sudden 'accidental' discovery using advanced scanning suggests a rush to re-examine old collections for data that doesn't fit current evolutionary timelines."
-    },
-    {
-      "id": "auto-e7187406d3-0",
-      "date": "DEC 26, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "OKINAWA INSTITUTE OF SCIENCE AND TECHNOLOGY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 92,
-        "multiSource": 78,
-        "opacity": 88
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org / OIST DEC 26, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
-      "mediaCredit": "Okinawa Institute of Science and Technology",
-      "headline": "Quantum Web: 100-Atom Synchronization Achieved via Optical Nanofiber",
-      "plainEnglish": "Scientists have found a way to connect over 100 individual atoms to a single tiny glass wire. This allows them to control each atom separately, which is a major step toward building a massive quantum internet.",
-      "publicRecord": "Researchers at the Okinawa Institute of Science and Technology developed a quantum interface using cesium atoms and optical nanofibers. By exciting specific atoms with laser light, they successfully linked a large array of individual quantum bits into a single communication channel.",
-      "altHypothesis": "The precision required to individually address 100+ atoms suggests a level of control that could be used for 'quantum sniffing' of encrypted data. This level of synchronization may also inadvertently create stable temporal micro-loops within the fiber optic network."
     }
   ]
 }
