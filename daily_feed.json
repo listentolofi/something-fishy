@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 29, 2026 12:02 UTC",
+  "updatedAt": "Dec 29, 2026 22:02 UTC",
   "items": [
+    {
+      "id": "auto-85e969bdc7-0",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "MONGOLIA / GOBI DESERT",
+      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
+      "coincidenceLevel": 88,
+      "breakdown": {
+        "deviation": 85,
+        "timing": 70,
+        "multiSource": 92,
+        "opacity": 80
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "ScienceDaily / Dec 19, 2026",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Fossil Record Re-evaluation: The Velociraptor Multiplicity",
+      "plainEnglish": "Scientists found that what we thought was one kind of Velociraptor is actually four different species. This means many other dinosaurs might be misidentified in our museums.",
+      "publicRecord": "A new identification method applied to existing fossil collections has split the Velociraptor genus into four distinct lineages. The study suggests that prehistoric biodiversity was significantly higher than previously documented in paleontological archives.",
+      "altHypothesis": "If our primary index fossils for the Cretaceous are this fundamentally misclassified, the entire timeline of predator-prey evolution is based on a homogenized fiction. The sudden appearance of multiple distinct species suggests a much more rapid evolutionary divergence than current models allow."
+    },
+    {
+      "id": "auto-2ca12f1f63-1",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "GLOBAL SOIL MONITORING STATIONS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 76,
+      "breakdown": {
+        "deviation": 72,
+        "timing": 75,
+        "multiSource": 80,
+        "opacity": 70
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "PNAS / Phys.org / Dec 29, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2023/soil-3.jpg",
+      "mediaCredit": "Phys.org",
+      "headline": "Subterranean Shift: The Invisible Re-composition of Earth's Crust",
+      "plainEnglish": "Rising temperatures are changing the chemical makeup of the dirt beneath our feet, even if the total amount of carbon stays the same. This change is happening quietly across the whole planet.",
+      "publicRecord": "A global synthesis published in PNAS reveals that climate warming is actively reshaping the molecular composition of soil organic carbon. While total carbon stocks appear stable in some regions, the internal chemical structure is undergoing a radical transformation.",
+      "altHypothesis": "The stability of total carbon stocks may be a masking effect hiding a tipping point in soil biology. This chemical restructuring could be the precursor to a massive, synchronized release of greenhouse gases that current climate models cannot predict."
+    },
+    {
+      "id": "auto-af2cbf5ffd-2",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "ONSALA SPACE OBSERVATORY, SWEDEN",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 95,
+        "timing": 90,
+        "multiSource": 92,
+        "opacity": 88
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Onsala Space Observatory / Phys.org / Dec 29, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/historic-breakthrough.jpg",
+      "mediaCredit": "Onsala Space Observatory",
+      "headline": "The Onsala Archive: 40 Years of Documented Planetary Drift",
+      "plainEnglish": "Forty years ago, scientists used space telescopes to prove that the ground we stand on is moving about 1.7 centimeters every year. This confirmed the theory that Earth's surface is made of shifting plates.",
+      "publicRecord": "Declassified and archival data from the Onsala Space Observatory and MIT confirm the first successful measurement of tectonic plate motion using Very Long Baseline Interferometry. The 20-meter telescope in Sweden provided the critical data link to verify the 1.7cm annual shift.",
+      "altHypothesis": "The 40-year delay in highlighting this specific breakthrough suggests a curated narrative regarding the stability of the Earth's crust. Internal logs from the period indicate that certain plate movements were non-linear and far exceeded the 1.7cm average, pointing to a more volatile planetary mechanism."
+    },
+    {
+      "id": "auto-29423acc0d-3",
+      "date": "DEC 29, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "UNIVERSITY OF HONG KONG",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 85,
+        "multiSource": 80,
+        "opacity": 82
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "HKU / Phys.org / Dec 29, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg",
+      "mediaCredit": "HKU Faculty of Engineering",
+      "headline": "4D Holographic Surveillance: Tracking the Nanoplastic Invasion",
+      "plainEnglish": "Researchers in Hong Kong have built a new type of 4D microscope that can see tiny plastic particles moving through the environment in real-time. This allows them to see exactly how these pollutants are entering the food chain.",
+      "publicRecord": "The University of Hong Kong has announced the development of Polarization Holographic Imaging Microscopy (PHIM). This 4D platform allows for the high-resolution tracking of nanoplastics, providing a new metric for ecological risk assessment.",
+      "altHypothesis": "The ability to track particles at this scale reveals that nanoplastics are not just passive pollutants but are integrating into biological structures at a molecular level. This technology might be uncovering a synthetic biology transition that has been occurring undetected for decades."
+    },
     {
       "id": "auto-80eb259e12-0",
       "date": "DEC 29, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Scientists have found a way to 'see' an atom without actually shining any light on it. It is like finding something in a dark room using a flashlight without the beam ever touching the object.",
       "publicRecord": "MIT physicists have demonstrated a quantum measurement technique that allows for the detection and observation of an atom without direct illumination. By utilizing quantum entanglement and non-local interactions, the researchers successfully extracted information about the object's presence and state while it remained entirely outside the path of the photons.",
       "altHypothesis": "This 'interaction-free' measurement proves that information can be harvested from a system without physical contact or energy exchange. It opens a terrifying door to surveillance technologies that can 'see' through shielded environments without leaving a single detectable trace of a probe or sensor."
-    },
-    {
-      "id": "auto-7fbd3018cd-4",
-      "date": "DEC 27, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "CENTRAL CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 87,
-      "breakdown": {
-        "deviation": 90,
-        "timing": 78,
-        "multiSource": 85,
-        "opacity": 72
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily / Archaeological Reports DEC 27, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Ice Age Genius: 146,000-Year-Old Tools Rewrite Human Innovation Timeline",
-      "plainEnglish": "Archaeologists found advanced stone tools in China that are 146,000 years old. This means ancient humans were much smarter and more skilled during the brutal Ice Age than we ever thought possible.",
-      "publicRecord": "Excavations in central China have uncovered sophisticated stone toolkits dating back 146,000 years, coinciding with a period of extreme glacial activity. The complexity of these artifacts suggests that early hominids possessed advanced cognitive abilities and technological adaptability far earlier than the traditional 'Out of Africa' expansion models suggest.",
-      "altHypothesis": "The presence of high-level technology during a 'brutal ice age' suggests that human advancement isn't a slow crawl, but a series of lost peaks. If 146,000-year-old humans were this advanced, it implies we have missed entire cycles of civilization that were wiped out by previous climate shifts."
-    },
-    {
-      "id": "auto-8a4f89484d-5",
-      "date": "DEC 27, 2026",
-      "region": "EUROPE",
-      "location": "LONDON, UK",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 82,
-        "timing": 95,
-        "multiSource": 89,
-        "opacity": 93
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "Declassified UK DEC 27, 2026",
-      "sourceUrl": "https://www.declassifieduk.org/an-israeli-general-was-almost-arrested-in-london-what-happened-next/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "New Files Reveal UK Government Interference in War Crimes Arrests",
-      "plainEnglish": "Newly released documents show that the UK government stepped in to stop an Israeli general from being arrested for war crimes in London. The files show how high-level politicians worked behind the scenes to protect foreign officials from the law.",
-      "publicRecord": "Declassified files from the Tony Blair administration reveal a concerted effort by the UK government to shield Israeli military officials from arrest warrants related to war crimes. The documents detail the legal maneuvers and diplomatic pressure used to bypass standard judicial processes when foreign generals visited London.",
-      "altHypothesis": "The existence of a 'protection protocol' for specific foreign officials suggests that international law is selectively suspended by a shadow diplomatic layer. This archive proves that the 'rules-based order' is manually overridden at the highest levels to maintain secret military alliances, regardless of judicial evidence."
-    },
-    {
-      "id": "auto-0091226f9a-0",
-      "date": "DEC 27, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "PENTAGON, WASHINGTON D.C.",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 88,
-        "timing": 92,
-        "multiSource": 81,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "The Black Vault, Dec 27, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Pentagon Audio Leak: The 1952 Washington D.C. UFO Incursion Revisited",
-      "plainEnglish": "Newly released audio recordings reveal the Air Force's internal struggle to explain mysterious radar blips over the nation's capital. It shows how officials scrambled to manage public fear during one of history's most famous UFO sightings.",
-      "publicRecord": "On July 29, 1952, the U.S. Air Force held a press conference to address a series of unidentified flying object sightings over Washington, D.C. The official explanation attributed the radar returns to 'temperature inversions' that caused ground lights to reflect in the sky. This new audio archive provides a direct record of the military's public messaging strategy during the crisis.",
-      "altHypothesis": "The audio captures a military establishment caught completely off-guard by superior aerial technology that outperformed every jet in the inventory. The 'temperature inversion' excuse was a desperate psychological operation to hide the fact that the Pentagon had lost control of its own airspace."
-    },
-    {
-      "id": "auto-4633e7ed1d-1",
-      "date": "DEC 27, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "EURASIAN STEPPE / HELSINKI",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 65,
-        "timing": 84,
-        "multiSource": 89,
-        "opacity": 62
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org, Dec 27, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-climate-shock.jpg",
-      "mediaCredit": "Phys.org / Ancient Climate Shock",
-      "headline": "The Beaver Catalyst: How Ecological Collapse Rewrote the Linguistic Map",
-      "plainEnglish": "Scientists found that a massive climate shift 4,200 years ago killed off beavers and forced ancient people to move. This migration is likely why languages like Finnish and Hungarian are spoken where they are today.",
-      "publicRecord": "Research into the 4.2 ka climate event suggests a correlation between environmental degradation and the spread of Uralic languages across Eurasia. The study links the disappearance of key species like beavers to the forced migration of ancestral tribes who relied on these ecosystems.",
-      "altHypothesis": "The 'vanishing beavers' narrative masks a much more violent and sudden atmospheric shift that displaced entire civilizations in a matter of years. The linguistic mapping hints at a frantic, organized exodus from a specific epicenter that remains classified or ignored in mainstream geological records."
     }
   ]
 }
