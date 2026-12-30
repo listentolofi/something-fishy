@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 30, 2026 15:49 UTC",
+  "updatedAt": "Dec 30, 2026 21:50 UTC",
   "items": [
+    {
+      "id": "auto-401d5373b8-0",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WASHINGTON D.C.",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 45,
+        "timing": 80,
+        "multiSource": 60,
+        "opacity": 90
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / FBI Archive DEC 30, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/fbi-files-directors-agents-and-personnel-of-the-central-intelligence-agency-cia/?utm_source=rss&utm_medium=rss&utm_campaign=fbi-files-directors-agents-and-personnel-of-the-central-intelligence-agency-cia",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "FBI Internal Dossiers on CIA Leadership Declassified",
+      "plainEnglish": "The FBI has released old background checks and files they kept on the people running the CIA. It shows how the two biggest spy agencies were watching each other.",
+      "publicRecord": "These files detail the FBI's investigations into CIA directors and personnel since the agency's founding in 1947. The documents include background checks and internal memos regarding the security clearances of high-ranking intelligence officials.",
+      "altHypothesis": "The timing of this release suggests a selective transparency, potentially obscuring more recent inter-agency friction or 'stay-behind' networks. It is highly unusual for background checks on the nation's top spies to be released while current operational files remain buried."
+    },
+    {
+      "id": "auto-0d0beb088e-1",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "COLLEGE STATION",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 70,
+        "timing": 95,
+        "multiSource": 50,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "George W. Bush Presidential Library DEC 30, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&utm_medium=rss&utm_campaign=bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Bush Library Dumps UAP Files Amidst Decade-Long FOIA Gridlock",
+      "plainEnglish": "The George W. Bush library released some UFO-related papers, but officials say other similar requests won't be answered for another 12 years.",
+      "publicRecord": "The release includes White House correspondence and NSC materials regarding Roswell, Area 51, and unidentified aircraft. However, the library simultaneously notified researchers that outstanding FOIA requests for related sensitive materials face a backlog extending into the late 2030s.",
+      "altHypothesis": "This 'limited hangout' provides just enough historical trivia to satisfy the public while legally shielding modern UAP data for another decade. The 12-year delay is a strategic bureaucratic wall designed to outlive the current generation of investigators."
+    },
+    {
+      "id": "auto-23131c624d-2",
+      "date": "DEC 30, 2026",
+      "region": "AMERICAS",
+      "location": "CHICAGO",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 86,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 40,
+        "multiSource": 85,
+        "opacity": 75
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "The Black Vault Case Files DEC 30, 2026",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Re-Examining the 2006 O’Hare Breach: The Hole in the Clouds",
+      "plainEnglish": "New details have been compiled about the 2006 incident where a metallic disc hovered over a busy airport and then shot through the clouds.",
+      "publicRecord": "The archive revisits the November 7, 2006, sighting where United Airlines employees witnessed a saucer-shaped craft over Gate C17. Despite multiple witnesses, the FAA initially claimed it was a 'weather phenomenon' and declined a full investigation until pressured by NARCAP.",
+      "altHypothesis": "The official dismissal of a physical craft hovering over one of the world's busiest airports remains a glaring hole in aviation safety records. The lack of radar data for a craft visible to dozens of ground crew suggests either advanced stealth or a coordinated data scrub."
+    },
+    {
+      "id": "auto-12bad028ce-3",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "PASADENA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 60,
+        "timing": 75,
+        "multiSource": 90,
+        "opacity": 50
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Science Journal DEC 30, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-concepts-of-hy.jpg",
+      "mediaCredit": "Phys.org / Artist Concept",
+      "headline": "Gravity-Driven Volcanism Confirmed for Subsurface Oceans",
+      "plainEnglish": "Scientists found that gravity determines how volcanoes form on the bottom of hidden oceans on moons like Europa. This means these moons might have the right heat and chemicals for alien life.",
+      "publicRecord": "Research published in late 2026 models how gravitational forces from host planets like Jupiter and Saturn shape volcanic activity on the seafloors of icy moons. This geological activity is a primary candidate for sustaining chemosynthetic life in environments shielded from solar radiation.",
+      "altHypothesis": "While framed as theoretical physics, the precision of these models suggests they are being calibrated for upcoming 'direct-detection' missions. The focus on seafloor heat sources may be preparing the public for the discovery of biological signatures in the plumes of Enceladus."
+    },
     {
       "id": "auto-adf59988c2-0",
       "date": "DEC 30, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Scientists found a better way to check if a quantum computer is actually working in multiple states at once. This helps prove that the weird rules of quantum physics are really happening inside these machines.",
       "publicRecord": "Researchers have proposed a novel method for detecting quantum coherence, a state where particles exist in multiple classical states simultaneously. This verification process is critical for the development of stable quantum sensors and computers.",
       "altHypothesis": "If we can now perfectly verify coherence, we are one step closer to proving that our 'classical' reality is merely a filtered projection of a much larger quantum field. The ability to measure this suggests we are learning to see the glitches in the simulation's code."
-    },
-    {
-      "id": "auto-14e29190c6-2",
-      "date": "DEC 28, 2026",
-      "region": "EUROPE",
-      "location": "STUTTGART, GERMANY",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 91,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 88
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "Phys.org - DEC 28, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-approach-to-prepare.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Massive Scale Quantum States: Controlling 10,000 Photons Simultaneously",
-      "plainEnglish": "Researchers are using a lens-like trick to group 10,000 light particles into a single quantum state. This allows for much more powerful measurements and data processing than ever before.",
-      "publicRecord": "A new lens-inspired approach has been developed to prepare giant quantum states involving over 10,000 photons. This technique focuses on creating Fock states with a precise number of particles for high-sensitivity measurement tools.",
-      "altHypothesis": "Controlling 10,000 photons in a single state moves quantum manipulation from the microscopic to the macroscopic level. This breakthrough could be the precursor to 'phasing' large objects or even biological matter out of standard space-time."
-    },
-    {
-      "id": "auto-6ac7f2862a-3",
-      "date": "DEC 28, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "SOUTHWEST CHINA",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 80,
-        "multiSource": 85,
-        "opacity": 90
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "ScienceDaily - DEC 28, 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Hybrid Ancestry: 140,000-Year-Old Bone Challenges Human Evolution",
-      "plainEnglish": "A forearm bone found in a Chinese cave belongs to a Denisovan, a mysterious relative of humans. It looks like a mix of different ancient species, making our family tree much more complicated.",
-      "publicRecord": "Archaeologists discovered a 140,000-year-old Denisovan forearm bone in Southwest China alongside other fossils. The bone exhibits a unique blend of Neanderthal and modern human physical characteristics.",
-      "altHypothesis": "The 'surprising blend' of features suggests that ancient hominids were far more integrated—or perhaps genetically manipulated—than the standard 'out of Africa' model allows. This fossil might represent a deliberate hybrid lineage rather than a random evolutionary branch."
-    },
-    {
-      "id": "auto-374cedfba4-4",
-      "date": "DEC 28, 2026",
-      "region": "ASIA-PACIFIC",
-      "location": "OKINAWA TROUGH, JAPAN",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 96,
-        "timing": 78,
-        "multiSource": 82,
-        "opacity": 85
-      },
-      "evidenceGrade": "Telemetry / Sensor Log",
-      "citationSource": "Progress in Earth and Planetary Science - DEC 28, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-initial-stages-of.jpg",
-      "mediaCredit": "AIST / Progress in Earth and Planetary Science",
-      "headline": "Paradigm Shift: Seafloor Spreading Occurring Without Magmatic Heat",
-      "plainEnglish": "Scientists discovered that the ocean floor can pull apart and grow even when there isn't hot magma underneath. This goes against what we've been taught about how the Earth's crust moves.",
-      "publicRecord": "Seismic surveys in the Okinawa Trough have demonstrated that seafloor spreading can proceed with limited magmatic activity. This finding challenges the long-held belief that high heat flow is a requirement for the initial stages of crustal separation.",
-      "altHypothesis": "If the Earth's crust is expanding without heat, the standard 'conveyor belt' model of plate tectonics is fundamentally flawed. This suggests a different mechanism for planetary expansion that doesn't rely on internal thermal pressure."
-    },
-    {
-      "id": "auto-b77792e78f-5",
-      "date": "DEC 28, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON, D.C.",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 92,
-        "multiSource": 88,
-        "opacity": 75
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Phys.org - DEC 28, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/more-than-70-of-the-ra.jpg",
-      "mediaCredit": "Phys.org",
-      "headline": "Strategic Abundance: 70% of Rare Earths Found in Industrial Waste",
-      "plainEnglish": "Researchers found that most of the rare minerals needed for high-tech gadgets are hidden in the trash from aluminum factories. We might not need to mine new areas if we just clean up our old waste.",
-      "publicRecord": "A study reveals that over 70% of rare earth elements (REEs) found in aluminum refinery waste are recoverable. These elements are vital for defense systems and clean energy but are currently mostly imported to the U.S.",
-      "altHypothesis": "The sudden 'discovery' of cost-effective extraction methods for domestic waste coincides perfectly with escalating global trade tensions. It raises the question of whether these resources were kept 'in reserve' as waste until the geopolitical climate necessitated their 'discovery'."
     }
   ]
 }
