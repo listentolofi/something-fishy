@@ -1,6 +1,102 @@
 {
-  "updatedAt": "Dec 29, 2026 22:02 UTC",
+  "updatedAt": "Dec 30, 2026 15:49 UTC",
   "items": [
+    {
+      "id": "auto-adf59988c2-0",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "THE PENTAGON",
+      "subject": "BLACK VAULTS & SECRET BASES",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 91,
+        "timing": 88,
+        "multiSource": 82,
+        "opacity": 97
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault DEC 30, 2026",
+      "sourceUrl": "https://www.theblackvault.com/documentarchive/newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference/?utm_source=rss&utm_medium=rss&utm_campaign=newly-released-audio-revisits-the-air-forces-historic-1952-ufo-press-conference",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Declassified 1952 Pentagon Audio Reopens Washington D.C. UFO Incursion Case",
+      "plainEnglish": "Newly released recordings from a 1952 press conference show how the Air Force tried to explain away mysterious objects seen over the nation's capital.",
+      "publicRecord": "The U.S. Air Force held a historic press conference on July 29, 1952, to address radar and visual sightings of unidentified objects over Washington, D.C. The newly surfaced audio provides a direct record of the military's attempt to manage public concern during a period of intense aerial anomalies.",
+      "altHypothesis": "While the official line blamed temperature inversions, the audio reveals a frantic attempt to downplay radar returns that outperformed every known aircraft of the era."
+    },
+    {
+      "id": "auto-6d65ba141d-1",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "WORLD BANK HEADQUARTERS",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 72,
+      "breakdown": {
+        "deviation": 40,
+        "timing": 55,
+        "multiSource": 85,
+        "opacity": 60
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Phys.org DEC 30, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2024/flood.jpg",
+      "mediaCredit": "Phys.org / News Archive",
+      "headline": "Global Financial Risk Models Shift as Environmental Instability Destabilizes Lending",
+      "plainEnglish": "Banks are finding it harder to lend money to people in poor countries because extreme weather is making it impossible to predict if they can pay it back.",
+      "publicRecord": "A report highlights how intensifying floods, wildfires, and droughts are complicating micro-lending and international aid to vulnerable populations. Financial institutions are struggling to adjust risk assessments as climate-driven disasters become more frequent and severe.",
+      "altHypothesis": "The tightening of credit suggests that the global financial system is quietly pricing in a total collapse of traditional agriculture in equatorial zones."
+    },
+    {
+      "id": "auto-c5b0799902-2",
+      "date": "DEC 30, 2026",
+      "region": "GLOBAL / ORBITAL",
+      "location": "JET PROPULSION LABORATORY",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 78,
+        "timing": 82,
+        "multiSource": 90,
+        "opacity": 50
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org DEC 30, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-gravity-shapes-seafloor-volcanoes-ocean-worlds.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-concepts-of-hy.jpg",
+      "mediaCredit": "Phys.org / NASA Artist Concept",
+      "headline": "Gravity-Driven Volcanism Identified as Key Life-Support Mechanism on Subsurface Ocean Moons",
+      "plainEnglish": "Scientists discovered that gravity from giant planets shapes volcanoes on the bottom of hidden oceans on moons like Europa, potentially creating heat for life.",
+      "publicRecord": "Research into planetary bodies like Jupiter's moon Europa suggests that gravity plays a primary role in shaping seafloor volcanic activity. These subsurface oceans are now considered primary candidates for finding extraterrestrial life due to these internal heat sources.",
+      "altHypothesis": "If gravity alone can sustain volcanic ecosystems for billions of years, our definition of a habitable zone is dangerously narrow and excludes the most common life-bearing environments in the galaxy."
+    },
+    {
+      "id": "auto-be497c0799-3",
+      "date": "DEC 30, 2026",
+      "region": "AMERICAS",
+      "location": "SACRAMENTO, CALIFORNIA",
+      "subject": "EARTH PARADIGMS & COSMOLOGY",
+      "coincidenceLevel": 78,
+      "breakdown": {
+        "deviation": 65,
+        "timing": 95,
+        "multiSource": 70,
+        "opacity": 30
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Phys.org DEC 30, 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/california-has-been-ba.jpg",
+      "mediaCredit": "Phys.org / AFP",
+      "headline": "Atmospheric River Sequence to Trigger Extreme Weather Emergency Across California",
+      "plainEnglish": "A series of massive storms fueled by El Niño is about to hit California with dangerous wind, rain, and snow.",
+      "publicRecord": "Meteorological reports indicate that a sequence of unrelenting storms is set to impact California, driven by powerful El Niño conditions. The forecast includes intense rainfall, violent winds, and heavy mountain snow, threatening infrastructure across the state.",
+      "altHypothesis": "The increasing frequency of these unrelenting sequences points to a permanent shift in atmospheric moisture transport that current drainage systems were never designed to handle."
+    },
     {
       "id": "auto-85e969bdc7-0",
       "date": "DEC 29, 2026",
@@ -480,102 +576,6 @@
       "plainEnglish": "Researchers found that most of the rare minerals needed for high-tech gadgets are hidden in the trash from aluminum factories. We might not need to mine new areas if we just clean up our old waste.",
       "publicRecord": "A study reveals that over 70% of rare earth elements (REEs) found in aluminum refinery waste are recoverable. These elements are vital for defense systems and clean energy but are currently mostly imported to the U.S.",
       "altHypothesis": "The sudden 'discovery' of cost-effective extraction methods for domestic waste coincides perfectly with escalating global trade tensions. It raises the question of whether these resources were kept 'in reserve' as waste until the geopolitical climate necessitated their 'discovery'."
-    },
-    {
-      "id": "auto-7acfc8106d-0",
-      "date": "DEC 27, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "DALLAS, TX",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 75,
-        "timing": 90,
-        "multiSource": 82,
-        "opacity": 95
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "George W. Bush Presidential Library / The Black Vault DEC 27, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years/?utm_source=rss&utm_medium=rss&utm_campaign=bush-presidential-library-releases-uap-records-as-outstanding-foia-requests-face-delays-of-up-to-12-more-years",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Bush Library Releases UAP Files While Extending FOIA Deadlines to 2038",
-      "plainEnglish": "The Bush Presidential Library released some old UFO documents but told researchers they might have to wait another 12 years for the rest. The files include notes on Roswell, Area 51, and high-level national security meetings about unidentified objects.",
-      "publicRecord": "The George W. Bush Presidential Library has declassified records involving White House correspondence and National Security Council materials regarding unidentified anomalous phenomena (UAP). While some reports on Roswell and congressional inquiries were released, the library notified requesters that outstanding FOIA items face processing delays extending into the late 2030s.",
-      "altHypothesis": "The selective release of decades-old 'safe' UAP data serves as a distraction while the most sensitive National Security Council records are effectively buried behind a 12-year administrative wall. This suggests the truly transformative data remains shielded by a rolling window of classification that outpaces public inquiry."
-    },
-    {
-      "id": "auto-0abf130657-1",
-      "date": "DEC 27, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "WASHINGTON, D.C.",
-      "subject": "BLACK VAULTS & SECRET BASES",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 80,
-        "timing": 88,
-        "multiSource": 70,
-        "opacity": 97
-      },
-      "evidenceGrade": "Declassified Gov File",
-      "citationSource": "National Nuclear Security Administration / The Black Vault DEC 27, 2026",
-      "sourceUrl": "https://www.theblackvault.com/documentarchive/nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings/?utm_source=rss&utm_medium=rss&utm_campaign=nnsa-releases-148-pages-on-sharepoint-breach-withholds-key-investigative-findings",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Nuclear Security Agency Withholds Key Findings in Massive SharePoint Breach",
-      "plainEnglish": "The agency that looks after America's nuclear weapons admitted their computer systems were hacked in 2025. They released 148 pages about it, but they blacked out the most important parts about what the hackers actually found.",
-      "publicRecord": "The National Nuclear Security Administration (NNSA) released 148 pages regarding a July 2025 exploitation of Microsoft SharePoint vulnerabilities. The breach affected the Department of Energy and the agency responsible for the U.S. nuclear stockpile, yet the released documents redact critical investigative conclusions and the full extent of the data compromised.",
-      "altHypothesis": "The refusal to disclose the 'investigative findings' suggests the breach may have accessed sensitive weapon design data or personnel clearance levels rather than just administrative files. The timing of the release, heavily redacted, masks whether the vulnerability was a foreign intelligence operation or an internal failure in nuclear data compartmentalization."
-    },
-    {
-      "id": "auto-89290ec9ef-2",
-      "date": "DEC 27, 2026",
-      "region": "AMERICAS",
-      "location": "CHICAGO, IL",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 85,
-        "timing": 70,
-        "multiSource": 92,
-        "opacity": 80
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault / NARCAP Archive DEC 27, 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-2006-ohare-international-airport-ufo-sighting/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-2006-ohare-international-airport-ufo-sighting",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Revisiting the O'Hare Hole-in-the-Cloud: Physical Evidence vs. Official Silence",
-      "plainEnglish": "In 2006, a metallic saucer hovered over a busy Chicago airport gate before shooting up and leaving a perfect hole in the clouds. Despite many pilots seeing it, the government called it a weather trick and refused to investigate.",
-      "publicRecord": "Archival review of the November 7, 2006, O’Hare International Airport sighting confirms multiple United Airlines employees and pilots observed a disc-shaped craft hovering over Gate C17. The object reportedly accelerated vertically at high speeds, creating a distinct circular hole in the overcast cloud layer, yet the FAA declined a formal investigation, attributing the event to a 'weather phenomenon.'",
-      "altHypothesis": "The FAA's immediate dismissal of a physical craft in highly regulated Class B airspace contradicts standard safety protocols, suggesting a directive to ignore the event. The 'hole-in-the-cloud' effect indicates a localized thermal or propulsion-based displacement of atmospheric moisture that no known aircraft of that era could replicate."
-    },
-    {
-      "id": "auto-6739b7e89b-3",
-      "date": "DEC 27, 2026",
-      "region": "EUROPE",
-      "location": "CAMBRIDGE, MA",
-      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
-      "coincidenceLevel": 96,
-      "breakdown": {
-        "deviation": 97,
-        "timing": 85,
-        "multiSource": 88,
-        "opacity": 75
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "MIT / Phys.org DEC 27, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-use-light-t.jpg",
-      "mediaCredit": "MIT Physicists",
-      "headline": "Quantum Breakthrough: Physicists Observe Objects Without Using Light",
-      "plainEnglish": "Scientists have found a way to 'see' an atom without actually shining any light on it. It is like finding something in a dark room using a flashlight without the beam ever touching the object.",
-      "publicRecord": "MIT physicists have demonstrated a quantum measurement technique that allows for the detection and observation of an atom without direct illumination. By utilizing quantum entanglement and non-local interactions, the researchers successfully extracted information about the object's presence and state while it remained entirely outside the path of the photons.",
-      "altHypothesis": "This 'interaction-free' measurement proves that information can be harvested from a system without physical contact or energy exchange. It opens a terrifying door to surveillance technologies that can 'see' through shielded environments without leaving a single detectable trace of a probe or sensor."
     }
   ]
 }
