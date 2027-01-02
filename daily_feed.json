@@ -1,6 +1,54 @@
 {
-  "updatedAt": "Jan 02, 2027 05:03 UTC",
+  "updatedAt": "Jan 02, 2027 15:08 UTC",
   "items": [
+    {
+      "id": "auto-ff20e204fc-0",
+      "date": "JAN 02, 2027",
+      "region": "AMERICAS",
+      "location": "ANCHORAGE, ALASKA",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 88,
+        "timing": 92,
+        "multiSource": 95,
+        "opacity": 85
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault / FAA Archive JAN 02, 2027",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "Revisiting the JAL 1628 Encounter: New Visualizations of the Alaska Giant UAP",
+      "plainEnglish": "In 1986, a Japanese cargo plane was followed by massive unidentified objects over Alaska. This new report uses pilot sketches and official flight records to show exactly what the crew saw.",
+      "publicRecord": "The Black Vault has released a comprehensive case file on Japan Air Lines Flight 1628, integrating FAA documentation and Captain Kenju Terauchi’s testimony. The records detail a multi-object encounter that lasted over 50 minutes and was confirmed by military radar.",
+      "altHypothesis": "While the FAA officially dismissed the radar returns as weather, the synchronized movement and scale described by the crew suggest a physical craft far beyond 1980s technology. The sudden disappearance of specific radar tapes remains a point of contention among investigators."
+    },
+    {
+      "id": "auto-f640e922e4-1",
+      "date": "JAN 02, 2027",
+      "region": "EUROPE",
+      "location": "LONDON, UNITED KINGDOM",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 80,
+        "multiSource": 85,
+        "opacity": 90
+      },
+      "evidenceGrade": "Historical Press & Field Log",
+      "citationSource": "Declassified UK JAN 02, 2027",
+      "sourceUrl": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The 2026 Intelligence Audit: Declassified UK Exposes Hidden State Operations",
+      "plainEnglish": "A major investigative group has compiled their top findings from the past year regarding secret government activities. These reports highlight how intelligence agencies operate behind the scenes in ways the public rarely sees.",
+      "publicRecord": "Declassified UK issued a retrospective report summarizing their 2026 investigations into British foreign policy and intelligence services. The archive focuses on military transparency and the legal frameworks governing covert operations.",
+      "altHypothesis": "The concentration of these 'favourite' stories reveals a pattern of systematic avoidance of parliamentary oversight. The recurring theme of redacted documents suggests a coordinated effort to keep the true scope of 2026's black ops hidden from public record."
+    },
     {
       "id": "auto-fa2e0d2ed4-0",
       "date": "JAN 02, 2027",
@@ -528,54 +576,6 @@
       "plainEnglish": "Rising temperatures are changing the chemical makeup of the dirt beneath our feet, even if the total amount of carbon stays the same. This change is happening quietly across the whole planet.",
       "publicRecord": "A global synthesis published in PNAS reveals that climate warming is actively reshaping the molecular composition of soil organic carbon. While total carbon stocks appear stable in some regions, the internal chemical structure is undergoing a radical transformation.",
       "altHypothesis": "The stability of total carbon stocks may be a masking effect hiding a tipping point in soil biology. This chemical restructuring could be the precursor to a massive, synchronized release of greenhouse gases that current climate models cannot predict."
-    },
-    {
-      "id": "auto-af2cbf5ffd-2",
-      "date": "DEC 29, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "ONSALA SPACE OBSERVATORY, SWEDEN",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 90,
-        "multiSource": 92,
-        "opacity": 88
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "Onsala Space Observatory / Phys.org / Dec 29, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/historic-breakthrough.jpg",
-      "mediaCredit": "Onsala Space Observatory",
-      "headline": "The Onsala Archive: 40 Years of Documented Planetary Drift",
-      "plainEnglish": "Forty years ago, scientists used space telescopes to prove that the ground we stand on is moving about 1.7 centimeters every year. This confirmed the theory that Earth's surface is made of shifting plates.",
-      "publicRecord": "Declassified and archival data from the Onsala Space Observatory and MIT confirm the first successful measurement of tectonic plate motion using Very Long Baseline Interferometry. The 20-meter telescope in Sweden provided the critical data link to verify the 1.7cm annual shift.",
-      "altHypothesis": "The 40-year delay in highlighting this specific breakthrough suggests a curated narrative regarding the stability of the Earth's crust. Internal logs from the period indicate that certain plate movements were non-linear and far exceeded the 1.7cm average, pointing to a more volatile planetary mechanism."
-    },
-    {
-      "id": "auto-29423acc0d-3",
-      "date": "DEC 29, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "UNIVERSITY OF HONG KONG",
-      "subject": "EARTH PARADIGMS & COSMOLOGY",
-      "coincidenceLevel": 82,
-      "breakdown": {
-        "deviation": 78,
-        "timing": 85,
-        "multiSource": 80,
-        "opacity": 82
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "HKU / Phys.org / Dec 29, 2026",
-      "sourceUrl": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
-      "mediaType": "image",
-      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-4d-1.jpg",
-      "mediaCredit": "HKU Faculty of Engineering",
-      "headline": "4D Holographic Surveillance: Tracking the Nanoplastic Invasion",
-      "plainEnglish": "Researchers in Hong Kong have built a new type of 4D microscope that can see tiny plastic particles moving through the environment in real-time. This allows them to see exactly how these pollutants are entering the food chain.",
-      "publicRecord": "The University of Hong Kong has announced the development of Polarization Holographic Imaging Microscopy (PHIM). This 4D platform allows for the high-resolution tracking of nanoplastics, providing a new metric for ecological risk assessment.",
-      "altHypothesis": "The ability to track particles at this scale reveals that nanoplastics are not just passive pollutants but are integrating into biological structures at a molecular level. This technology might be uncovering a synthetic biology transition that has been occurring undetected for decades."
     }
   ]
 }
