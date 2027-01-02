@@ -1,6 +1,78 @@
 {
-  "updatedAt": "Jan 01, 2027 01:14 UTC",
+  "updatedAt": "Jan 02, 2027 05:03 UTC",
   "items": [
+    {
+      "id": "auto-fa2e0d2ed4-0",
+      "date": "JAN 02, 2027",
+      "region": "AMERICAS",
+      "location": "LEVELLAND, TEXAS",
+      "subject": "UAPs, APOLLO & OFF-WORLD",
+      "coincidenceLevel": 94,
+      "breakdown": {
+        "deviation": 92,
+        "timing": 88,
+        "multiSource": 95,
+        "opacity": 85
+      },
+      "evidenceGrade": "Declassified Gov File",
+      "citationSource": "The Black Vault, Jan 02, 2027",
+      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-the-levelland-ufo-incident-1957/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-the-levelland-ufo-incident-1957",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Levelland Interference: Re-evaluating the 1957 Electromagnetic Shutdown",
+      "plainEnglish": "In 1957, multiple drivers in Texas reported their car engines and lights died as a glowing object passed by. This file looks at how the government tried to explain away these simultaneous mechanical failures.",
+      "publicRecord": "The Black Vault has compiled records regarding the Levelland UFO encounters, which involved Project Blue Book investigations into widespread electrical disturbances. Official explanations often cited ball lightning or weather phenomena despite dozens of independent witnesses reporting identical vehicle failures.",
+      "altHypothesis": "The systematic failure of internal combustion engines suggests a localized EMP effect far beyond 1950s terrestrial technology. The proximity to nuclear weapon systems during these events hints at a surveillance pattern targeting US atomic infrastructure."
+    },
+    {
+      "id": "auto-d206a06a0a-1",
+      "date": "JAN 02, 2027",
+      "region": "EUROPE",
+      "location": "LONDON, UK",
+      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
+      "coincidenceLevel": 82,
+      "breakdown": {
+        "deviation": 75,
+        "timing": 80,
+        "multiSource": 85,
+        "opacity": 90
+      },
+      "evidenceGrade": "Primary Literature & Archive",
+      "citationSource": "Declassified UK, Jan 02, 2027",
+      "sourceUrl": "https://www.declassifieduk.org/when-tony-blair-resisted-an-arms-embargo-on-israel/",
+      "mediaType": "image",
+      "mediaUrl": null,
+      "mediaCredit": null,
+      "headline": "The Downing Street Resistance: Declassified Files on Israel Arms Policy",
+      "plainEnglish": "Newly surfaced documents show that former UK Prime Minister Tony Blair actively fought against stopping weapons sales to Israel. He remained a firm supporter of these exports even when his own advisors raised concerns.",
+      "publicRecord": "Declassified UK reports on archival findings showing Tony Blair's adamant opposition to arms embargoes during his tenure. These records detail internal government debates and the prioritization of strategic defense partnerships over humanitarian warnings.",
+      "altHypothesis": "This rigid stance suggests deep-seated geopolitical commitments that bypassed standard ethical oversight. The refusal to halt exports despite mounting pressure points to a state-within-a-state policy regarding defense contracts."
+    },
+    {
+      "id": "auto-d5dad24ffe-2",
+      "date": "JAN 02, 2027",
+      "region": "ASIA-PACIFIC",
+      "location": "SHIZUOKA UNIVERSITY, JAPAN",
+      "subject": "PHYSICS, CERN & TEMPORAL ANOMALIES",
+      "coincidenceLevel": 89,
+      "breakdown": {
+        "deviation": 94,
+        "timing": 70,
+        "multiSource": 82,
+        "opacity": 60
+      },
+      "evidenceGrade": "Peer-Reviewed DOI",
+      "citationSource": "Phys.org / Shizuoka University, Dec 2026",
+      "sourceUrl": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+      "mediaType": "image",
+      "mediaUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-the-color-of.jpg",
+      "mediaCredit": "Hirofumi Yanagisawa / Shizuoka University",
+      "headline": "Quantum Steering: Light Frequency Manipulation of Molecular Electron Ejection",
+      "plainEnglish": "Scientists found they can change where an electron flies out of a molecule just by changing the color of a laser beam. They don't even have to move the laser; the color itself acts like a steering wheel for subatomic particles.",
+      "publicRecord": "Researchers at Shizuoka University and RIKEN have demonstrated a method to control electron escape trajectories from single molecules using laser frequency. This discovery allows for precise quantum manipulation without mechanical movement of the light source.",
+      "altHypothesis": "If light frequency can dictate the physical path of matter at the molecular level, it implies a programmable reality where color is a fundamental control code. This could lead to technologies that reconfigure physical matter using nothing but specific light spectrums."
+    },
     {
       "id": "auto-fa2bd83f29-0",
       "date": "JAN 01, 2027",
@@ -504,78 +576,6 @@
       "plainEnglish": "Researchers in Hong Kong have built a new type of 4D microscope that can see tiny plastic particles moving through the environment in real-time. This allows them to see exactly how these pollutants are entering the food chain.",
       "publicRecord": "The University of Hong Kong has announced the development of Polarization Holographic Imaging Microscopy (PHIM). This 4D platform allows for the high-resolution tracking of nanoplastics, providing a new metric for ecological risk assessment.",
       "altHypothesis": "The ability to track particles at this scale reveals that nanoplastics are not just passive pollutants but are integrating into biological structures at a molecular level. This technology might be uncovering a synthetic biology transition that has been occurring undetected for decades."
-    },
-    {
-      "id": "auto-80eb259e12-0",
-      "date": "DEC 29, 2026",
-      "region": "AMERICAS",
-      "location": "ANCHORAGE",
-      "subject": "UAPs, APOLLO & OFF-WORLD",
-      "coincidenceLevel": 94,
-      "breakdown": {
-        "deviation": 92,
-        "timing": 85,
-        "multiSource": 96,
-        "opacity": 88
-      },
-      "evidenceGrade": "Historical Press & Field Log",
-      "citationSource": "The Black Vault Dec 2026",
-      "sourceUrl": "https://www.theblackvault.com/casefiles/the-vault-files-1986-alaska-jal-flight-1628/?utm_source=rss&utm_medium=rss&utm_campaign=the-vault-files-1986-alaska-jal-flight-1628",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The JAL 1628 Dossier: Re-Evaluating the Alaskan Mothership Encounter",
-      "plainEnglish": "In 1986, a cargo plane over Alaska was followed by a massive UFO twice the size of an aircraft carrier. New analysis of pilot sketches and radar logs shows the object performed maneuvers that no known plane could do.",
-      "publicRecord": "The Black Vault has released a comprehensive review of the 1986 Japan Air Lines Flight 1628 encounter. The archive includes Captain Terauchi’s original sketches and FAA documentation confirming that both visual and radar contact were established with the anomalous craft.",
-      "altHypothesis": "The sudden disappearance of the primary radar data from FAA archives shortly after the incident suggests a coordinated effort to scrub evidence of massive-scale non-human technology. The sheer scale of the craft described by the crew contradicts any known secret military prototype of the era."
-    },
-    {
-      "id": "auto-c443364d63-1",
-      "date": "DEC 29, 2026",
-      "region": "EUROPE",
-      "location": "LONDON",
-      "subject": "BLACK OPS, MIND CONTROL & SOCIETIES",
-      "coincidenceLevel": 78,
-      "breakdown": {
-        "deviation": 70,
-        "timing": 82,
-        "multiSource": 85,
-        "opacity": 95
-      },
-      "evidenceGrade": "Primary Literature & Archive",
-      "citationSource": "Declassified UK Dec 2026",
-      "sourceUrl": "https://www.declassifieduk.org/our-favourite-stories-from-2026/",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "The 2026 Shadow Files: UK Covert Operations and Intelligence Leaks",
-      "plainEnglish": "A year-end review of secret British operations reveals how the government has been involved in hidden conflicts and surveillance. These reports show a pattern of keeping the public in the dark about where tax money is really going.",
-      "publicRecord": "Declassified UK has published a retrospective of their most impactful investigations from 2026 regarding British intelligence and foreign policy. The report highlights suppressed details on military exports and clandestine diplomatic agreements that bypassed parliamentary oversight.",
-      "altHypothesis": "The recurring themes of 'unaccountable spending' suggest the existence of a parallel financial system for intelligence operations. This archive indicates that official government narratives are often used as a smokescreen for long-term geopolitical engineering."
-    },
-    {
-      "id": "auto-515603690a-2",
-      "date": "DEC 29, 2026",
-      "region": "GLOBAL / ORBITAL",
-      "location": "CAMBRIDGE UNIVERSITY",
-      "subject": "ANCIENT MYSTERIES & LOST ORIGINS",
-      "coincidenceLevel": 89,
-      "breakdown": {
-        "deviation": 95,
-        "timing": 70,
-        "multiSource": 88,
-        "opacity": 60
-      },
-      "evidenceGrade": "Peer-Reviewed DOI",
-      "citationSource": "ScienceDaily Dec 2026",
-      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-      "mediaType": "image",
-      "mediaUrl": null,
-      "mediaCredit": null,
-      "headline": "Biological Stasis: 540-Million-Year-Old Genomes Challenge Evolution",
-      "plainEnglish": "Scientists found that ancient marine worms have DNA that has barely changed since the dawn of animal life. This discovery is strange because it shows that some life forms don't follow the normal rules of evolution.",
-      "publicRecord": "A study of Priapulida, or 'penis worms,' has revealed remarkably well-preserved genomes dating back 540 million years. Published in ScienceDaily, the research suggests that genetic innovation is not the primary driver of evolutionary change as previously assumed.",
-      "altHypothesis": "This 'genetic stasis' points to a biological blueprint that is resistant to mutation, suggesting life may have been 'seeded' with a fixed code rather than evolving randomly. It raises the question of why certain species are hard-coded to remain unchanged for half a billion years."
     }
   ]
 }
